@@ -1021,6 +1021,36 @@
     "Mata Tajam": "Pilot V Board Master whiteboard marker, bullet tip, medium\nBest seller, made from 91% recycled materials (BeGreen series)\nTwin pipe feeder system: consistent ink flow from start to finish\nXylene-free alcohol-based ink, low odour. Cartridge refill system (WBS-VBM)",
     "Mata Serong": "Pilot V Board Master whiteboard marker, chisel tip, medium\nBest seller, made from 91% recycled materials (BeGreen series)\nTwin pipe feeder system: consistent ink flow from start to finish\nXylene-free alcohol-based ink, low odour. Cartridge refill system (WBS-VBM)"
    }
+  },
+  "05-06": {
+   "n": "Refill Marker Whiteboard",
+   "ne": "Whiteboard Marker Refill Ink",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red"
+   },
+   "br": "Pilot",
+   "oimg": {
+    "Merah": "e8461116982d135481e43ffdcfe0190e",
+    "Biru": "dab1aaf46d77524a7a39b1765791f0dc",
+    "Hitam": "3d48fcf2c99d11f2d04ad117b50d84f8"
+   },
+   "od": {
+    "Hitam": "Kartrij dakwat isi semula untuk marker papan putih Pilot V Board Master\nDakwat cecair, selitkan terus ke dalam badan marker bila dakwat habis, kurangkan sampah plastik\nKod WBSVBM, sesuai untuk Pilot V Board Master (WBMAVBMM, WBMAVBMMC)",
+    "Biru": "Kartrij dakwat isi semula untuk marker papan putih Pilot V Board Master\nDakwat cecair, selitkan terus ke dalam badan marker bila dakwat habis, kurangkan sampah plastik\nKod WBSVBM, sesuai untuk Pilot V Board Master (WBMAVBMM, WBMAVBMMC)",
+    "Merah": "Kartrij dakwat isi semula untuk marker papan putih Pilot V Board Master\nDakwat cecair, selitkan terus ke dalam badan marker bila dakwat habis, kurangkan sampah plastik\nKod WBSVBM, sesuai untuk Pilot V Board Master (WBMAVBMM, WBMAVBMMC)"
+   },
+   "ode": {
+    "Hitam": "Refill ink cartridge for the Pilot V Board Master whiteboard marker\nLiquid ink, slides into the marker body when the ink runs out, reduces plastic waste\nCode WBSVBM, fits Pilot V Board Master (WBMAVBMM, WBMAVBMMC)",
+    "Biru": "Refill ink cartridge for the Pilot V Board Master whiteboard marker\nLiquid ink, slides into the marker body when the ink runs out, reduces plastic waste\nCode WBSVBM, fits Pilot V Board Master (WBMAVBMM, WBMAVBMMC)",
+    "Merah": "Refill ink cartridge for the Pilot V Board Master whiteboard marker\nLiquid ink, slides into the marker body when the ink runs out, reduces plastic waste\nCode WBSVBM, fits Pilot V Board Master (WBMAVBMM, WBMAVBMMC)"
+   }
   }
  },
  "newitems": {
