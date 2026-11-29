@@ -1002,7 +1002,25 @@
     "Merah": "Red"
    },
    "l1": "Model",
-   "at": 1795917696514
+   "at": 1795917696514,
+   "oimg": {
+    "Mata Tajam": "9387c49c1f09eb7b1cd553b28021ce53",
+    "Mata Serong": "ae100d46a3ffbc7b5db2d0be703e7345",
+    "Mata Tajam|Hitam": "9387c49c1f09eb7b1cd553b28021ce53",
+    "Mata Serong|Hitam": "ae100d46a3ffbc7b5db2d0be703e7345",
+    "Mata Tajam|Biru": "f4166e781c65e66bf0d666442f8ee1ff",
+    "Mata Serong|Biru": "1a61cd20ae197b09760dcfb81e2c33e2",
+    "Mata Tajam|Merah": "6d6f0e18f4f3fc2e9482e4bdd699551e",
+    "Mata Serong|Merah": "747a03fa79131baaef7772c018621143"
+   },
+   "od": {
+    "Mata Tajam": "Marker papan putih Pilot V Board Master, mata tajam (bullet), saiz sederhana\nDakwat cecair, boleh diisi semula dengan kartrij\nGaris dakwat konsisten hingga habis, boleh dilihat sehingga 10 m",
+    "Mata Serong": "Marker papan putih Pilot V Board Master, mata serong (chisel), saiz sederhana\nDakwat cecair, boleh diisi semula dengan kartrij\nGaris dakwat konsisten hingga habis, boleh dilihat sehingga 10 m"
+   },
+   "ode": {
+    "Mata Tajam": "Pilot V Board Master whiteboard marker, bullet tip, medium\nLiquid ink, refillable with cartridge\nInk consistent to finish, visible up to 10 m",
+    "Mata Serong": "Pilot V Board Master whiteboard marker, chisel tip, medium\nLiquid ink, refillable with cartridge\nInk consistent to finish, visible up to 10 m"
+   }
   }
  },
  "newitems": {
