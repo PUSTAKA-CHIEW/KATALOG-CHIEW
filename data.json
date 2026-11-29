@@ -973,6 +973,38 @@
    },
    "br": "Artline",
    "at": 1795917374169
+  },
+  "05-22": {
+   "n": "Marker Whiteboard V Board Master Mata Tajam",
+   "ne": "V Board Master Whiteboard Marker (Bullet Tip)",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red"
+   },
+   "br": "Pilot",
+   "at": 1795917438542
+  },
+  "05-23": {
+   "n": "Marker Whiteboard V Board Master Mata Serong",
+   "ne": "V Board Master Whiteboard Marker (Chisel Tip)",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red"
+   },
+   "br": "Pilot",
+   "at": 1795917438542
   }
  },
  "newitems": {
@@ -1088,6 +1120,26 @@
    ],
    "cat": "marker",
    "at": 1795917374169
+  },
+  "05-22": {
+   "n": "Marker Whiteboard V Board Master Mata Tajam",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "cat": "marker",
+   "at": 1795917438542
+  },
+  "05-23": {
+   "n": "Marker Whiteboard V Board Master Mata Serong",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "cat": "marker",
+   "at": 1795917438542
   }
  },
  "layout": {
@@ -1162,6 +1214,8 @@
      "05-19",
      "05-20",
      "05-21",
+     "05-22",
+     "05-23",
      "05-05",
      "05-06",
      "05-07",
