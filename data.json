@@ -1051,6 +1051,71 @@
     "Biru": "Refill ink cartridge for the Pilot V Board Master whiteboard marker\nLiquid ink, slides into the marker body when the ink runs out, reduces plastic waste\nCode WBSVBM, fits Pilot V Board Master (WBMAVBMM, WBMAVBMMC)",
     "Merah": "Refill ink cartridge for the Pilot V Board Master whiteboard marker\nLiquid ink, slides into the marker body when the ink runs out, reduces plastic waste\nCode WBSVBM, fits Pilot V Board Master (WBMAVBMM, WBMAVBMMC)"
    }
+  },
+  "05-07": {
+   "n": "Stamp Pad",
+   "ne": "Stamp Pad",
+   "br": "Artline",
+   "o": [
+    "No 00 (EHJ-1)",
+    "No 0 (EHJ-2)",
+    "No 1 (EHJ-3)",
+    "No 2 (EHJ-4)"
+   ],
+   "oen": {},
+   "o2": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "o2en": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red"
+   },
+   "oimg": {
+    "No 00 (EHJ-1)": "2aeb9b1f5cefc0a2d953f7a11cd32812",
+    "No 00 (EHJ-1)|Hitam": "2aeb9b1f5cefc0a2d953f7a11cd32812",
+    "No 00 (EHJ-1)|Biru": "8e71c4eb940f262382ced45aa3434197",
+    "No 00 (EHJ-1)|Merah": "f66356977dfc0484ad7f33ac1d36aca2",
+    "No 0 (EHJ-2)": "f0365e94cbf78d96123bc051b6be7319",
+    "No 0 (EHJ-2)|Hitam": "f0365e94cbf78d96123bc051b6be7319",
+    "No 0 (EHJ-2)|Merah": "858d27543f343409e514c7f94792ae54",
+    "No 1 (EHJ-3)": "820cbc24fe6c5d9003cffae44c21f54a",
+    "No 1 (EHJ-3)|Hitam": "820cbc24fe6c5d9003cffae44c21f54a",
+    "No 1 (EHJ-3)|Merah": "d31962b1f48afcbb09321b2d741b86a4",
+    "No 2 (EHJ-4)": "4ffa47e0c82d31e514b7022c9f816e46",
+    "No 2 (EHJ-4)|Hitam": "4ffa47e0c82d31e514b7022c9f816e46",
+    "No 2 (EHJ-4)|Biru": "75cf26d5c234cde7619ef5a4bb84c9fd"
+   },
+   "od": {
+    "No 00 (EHJ-1)": "Artline Stamp Pad No 00 (EHJ-1), saiz pad 40 x 63 mm\nDakwat celup berasaskan air pada pad kapas halus, cap jelas dan tahan lama\nTidak cepat kering walaupun dibiarkan terbuka. Boleh diisi semula dengan dakwat",
+    "No 0 (EHJ-2)": "Artline Stamp Pad No 0 (EHJ-2), saiz pad 56 x 90 mm\nDakwat celup berasaskan air pada pad kapas halus, cap jelas dan tahan lama\nTidak cepat kering walaupun dibiarkan terbuka. Boleh diisi semula dengan dakwat",
+    "No 1 (EHJ-3)": "Artline Stamp Pad No 1 (EHJ-3), saiz pad 67 x 106 mm\nDakwat celup berasaskan air pada pad kapas halus, cap jelas dan tahan lama\nTidak cepat kering walaupun dibiarkan terbuka. Boleh diisi semula dengan dakwat",
+    "No 2 (EHJ-4)": "Artline Stamp Pad No 2 (EHJ-4), saiz pad 87 x 143 mm\nDakwat celup berasaskan air pada pad kapas halus, cap jelas dan tahan lama\nTidak cepat kering walaupun dibiarkan terbuka. Boleh diisi semula dengan dakwat"
+   },
+   "ode": {
+    "No 00 (EHJ-1)": "Artline Stamp Pad No 00 (EHJ-1), pad size 40 x 63 mm\nWater-based dye ink on a fine cotton pad, clear long-lasting impressions\nWon't dry out when left open. Re-inkable with refill ink",
+    "No 0 (EHJ-2)": "Artline Stamp Pad No 0 (EHJ-2), pad size 56 x 90 mm\nWater-based dye ink on a fine cotton pad, clear long-lasting impressions\nWon't dry out when left open. Re-inkable with refill ink",
+    "No 1 (EHJ-3)": "Artline Stamp Pad No 1 (EHJ-3), pad size 67 x 106 mm\nWater-based dye ink on a fine cotton pad, clear long-lasting impressions\nWon't dry out when left open. Re-inkable with refill ink",
+    "No 2 (EHJ-4)": "Artline Stamp Pad No 2 (EHJ-4), pad size 87 x 143 mm\nWater-based dye ink on a fine cotton pad, clear long-lasting impressions\nWon't dry out when left open. Re-inkable with refill ink"
+   },
+   "at": 1795921658948
+  },
+  "05-08": {
+   "n": "Artline Stamp Pad",
+   "deleted": true,
+   "at": 1795921658948
+  },
+  "05-09": {
+   "n": "Artline Stamp Pad",
+   "deleted": true,
+   "at": 1795921658948
+  },
+  "05-10": {
+   "n": "Artline Stamp Pad",
+   "deleted": true,
+   "at": 1795921658948
   }
  },
  "newitems": {
@@ -1213,9 +1278,6 @@
     ],
     "marker": [
      "05-07",
-     "05-08",
-     "05-09",
-     "05-10",
      "05-11",
      "05-12",
      "05-13",
