@@ -847,164 +847,102 @@
    "br": "Boho"
   },
   "05-01": {
-   "n": "Marker Mata Tajam 70",
-   "ne": "Bullet Tip Marker 70",
+   "n": "Marker",
+   "ne": "Marker",
+   "br": "Faster",
    "o": [
+    "70 Mata Tajam",
+    "90 Mata Serong",
+    "500 Mata Tajam",
+    "509 Mata Serong"
+   ],
+   "oen": {
+    "70 Mata Tajam": "70 Bullet Tip",
+    "90 Mata Serong": "90 Chisel Tip",
+    "500 Mata Tajam": "500 Bullet Tip",
+    "509 Mata Serong": "509 Chisel Tip"
+   },
+   "o2": [
     "Hitam",
     "Biru",
     "Merah"
    ],
-   "oen": {
+   "o2en": {
     "Hitam": "Black",
     "Biru": "Blue",
     "Merah": "Red"
    },
-   "br": "Faster",
-   "at": 1795917374169
+   "l1": "Model",
+   "at": 1795917696514
   },
   "05-18": {
-   "n": "Marker Mata Tajam 70",
-   "ne": "Bullet Tip Marker 70",
+   "n": "Marker",
+   "ne": "Marker",
+   "br": "Artline",
    "o": [
+    "70 Mata Tajam",
+    "90 Mata Serong",
+    "500 Mata Tajam",
+    "509 Mata Serong"
+   ],
+   "oen": {
+    "70 Mata Tajam": "70 Bullet Tip",
+    "90 Mata Serong": "90 Chisel Tip",
+    "500 Mata Tajam": "500 Bullet Tip",
+    "509 Mata Serong": "509 Chisel Tip"
+   },
+   "o2": [
     "Hitam",
     "Biru",
     "Merah"
    ],
-   "oen": {
+   "o2en": {
     "Hitam": "Black",
     "Biru": "Blue",
     "Merah": "Red"
    },
-   "br": "Artline",
-   "at": 1795917374169
+   "l1": "Model",
+   "at": 1795917696514
   },
   "05-02": {
    "n": "Marker Mata Serong 90",
-   "ne": "Chisel Tip Marker 90",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Faster",
-   "at": 1795917374169
-  },
-  "05-19": {
-   "n": "Marker Mata Serong 90",
-   "ne": "Chisel Tip Marker 90",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Artline",
-   "at": 1795917374169
+   "deleted": true,
+   "at": 1795917696514
   },
   "05-03": {
    "n": "Marker Mata Tajam 500",
-   "ne": "Bullet Tip Marker 500",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Faster",
-   "at": 1795917374169
-  },
-  "05-20": {
-   "n": "Marker Mata Tajam 500",
-   "ne": "Bullet Tip Marker 500",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Artline",
-   "at": 1795917374169
+   "deleted": true,
+   "at": 1795917696514
   },
   "05-04": {
    "n": "Marker Mata Serong 509",
-   "ne": "Chisel Tip Marker 509",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Faster",
-   "at": 1795917374169
-  },
-  "05-21": {
-   "n": "Marker Mata Serong 509",
-   "ne": "Chisel Tip Marker 509",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Artline",
-   "at": 1795917374169
+   "deleted": true,
+   "at": 1795917696514
   },
   "05-22": {
-   "n": "Marker Whiteboard V Board Master Mata Tajam",
-   "ne": "V Board Master Whiteboard Marker (Bullet Tip)",
+   "n": "Marker Whiteboard V Board Master",
+   "ne": "Whiteboard Marker V Board Master",
+   "br": "Pilot",
    "o": [
+    "Mata Tajam",
+    "Mata Serong"
+   ],
+   "oen": {
+    "Mata Tajam": "Bullet Tip",
+    "Mata Serong": "Chisel Tip"
+   },
+   "o2": [
     "Hitam",
     "Biru",
     "Merah"
    ],
-   "oen": {
+   "o2en": {
     "Hitam": "Black",
     "Biru": "Blue",
     "Merah": "Red"
    },
-   "br": "Pilot",
-   "at": 1795917438542
-  },
-  "05-23": {
-   "n": "Marker Whiteboard V Board Master Mata Serong",
-   "ne": "V Board Master Whiteboard Marker (Chisel Tip)",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "oen": {
-    "Hitam": "Black",
-    "Biru": "Blue",
-    "Merah": "Red"
-   },
-   "br": "Pilot",
-   "at": 1795917438542
+   "l1": "Model",
+   "at": 1795917696514
   }
  },
  "newitems": {
@@ -1082,37 +1020,7 @@
    "at": 1795862344710
   },
   "05-18": {
-   "n": "Marker Mata Tajam 70",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "cat": "marker",
-   "at": 1795917374169
-  },
-  "05-19": {
-   "n": "Marker Mata Serong 90",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "cat": "marker",
-   "at": 1795917374169
-  },
-  "05-20": {
-   "n": "Marker Mata Tajam 500",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "cat": "marker",
-   "at": 1795917374169
-  },
-  "05-21": {
-   "n": "Marker Mata Serong 509",
+   "n": "Marker",
    "o": [
     "Hitam",
     "Biru",
@@ -1122,17 +1030,7 @@
    "at": 1795917374169
   },
   "05-22": {
-   "n": "Marker Whiteboard V Board Master Mata Tajam",
-   "o": [
-    "Hitam",
-    "Biru",
-    "Merah"
-   ],
-   "cat": "marker",
-   "at": 1795917438542
-  },
-  "05-23": {
-   "n": "Marker Whiteboard V Board Master Mata Serong",
+   "n": "Marker Whiteboard V Board Master",
    "o": [
     "Hitam",
     "Biru",
@@ -1207,15 +1105,8 @@
     ],
     "marker": [
      "05-01",
-     "05-02",
-     "05-03",
-     "05-04",
      "05-18",
-     "05-19",
-     "05-20",
-     "05-21",
      "05-22",
-     "05-23",
      "05-05",
      "05-06",
      "05-07",
