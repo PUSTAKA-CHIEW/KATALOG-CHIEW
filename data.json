@@ -873,7 +873,37 @@
     "Merah": "Red"
    },
    "l1": "Model",
-   "at": 1795917696514
+   "at": 1795917696514,
+   "oimg": {
+    "509 Mata Serong": "d594b8cb48ec9e98fee8053a01ed4141",
+    "509 Mata Serong|Hitam": "6c04fd376fdb5c8db3f83c83bc8b4cb8",
+    "509 Mata Serong|Biru": "5180e4e15a706731a88b0b538e0f7bad",
+    "509 Mata Serong|Merah": "5935057bbcb56e635f474791a20e4813",
+    "500 Mata Tajam": "a7cd48a9931ae86b2dbcb76afb553a28",
+    "500 Mata Tajam|Hitam": "1438d342460e595f5d5023c4d00dbca0",
+    "500 Mata Tajam|Biru": "0e6f58a79a567eb55927a38061a7b218",
+    "500 Mata Tajam|Merah": "762979746767b1f3f760e0be41fcefbd",
+    "70 Mata Tajam": "ffd491806d02aa3aa2b411b94a0b000b",
+    "70 Mata Tajam|Hitam": "e5118e49202d70894010c684302e8f3d",
+    "70 Mata Tajam|Biru": "ffd491806d02aa3aa2b411b94a0b000b",
+    "70 Mata Tajam|Merah": "35d46617aa2e51a2aab595688416e9f9",
+    "90 Mata Serong": "253d641ab474ec81dafd9b3f383af657",
+    "90 Mata Serong|Hitam": "88f7111eb14a52d2f666b71427f5ff1c",
+    "90 Mata Serong|Biru": "253d641ab474ec81dafd9b3f383af657",
+    "90 Mata Serong|Merah": "33c7e0934575ce37151d7ca9b40c73f4"
+   },
+   "od": {
+    "500 Mata Tajam": "Marker papan putih Faster 500, mata tajam (bullet)",
+    "509 Mata Serong": "Marker papan putih Faster 509, mata serong (chisel)",
+    "70 Mata Tajam": "Marker kekal Faster 70, mata tajam (bullet)",
+    "90 Mata Serong": "Marker kekal Faster 90, mata serong (chisel)"
+   },
+   "ode": {
+    "500 Mata Tajam": "Faster 500 whiteboard marker, bullet tip",
+    "509 Mata Serong": "Faster 509 whiteboard marker, chisel tip",
+    "70 Mata Tajam": "Faster 70 permanent marker, bullet tip",
+    "90 Mata Serong": "Faster 90 permanent marker, chisel tip"
+   }
   },
   "05-18": {
    "n": "Marker",
