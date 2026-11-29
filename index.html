@@ -372,6 +372,7 @@ const ICON={
  clip:'<path transform="translate(12 12) rotate(-45) scale(.74) translate(-12 -12)" vector-effect="non-scaling-stroke" d="m16 6-8.414 8.586a2 2 0 0 0 2.828 2.828l8.414-8.586a4 4 0 0 0-5.656-5.656l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/>',
  pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
  file:'<path d="M3 6h7l2 2h9v11H3z"/>',
+ book:'<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
  tape:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>'
 };
 const svg=(k,s=40)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
@@ -456,7 +457,7 @@ const CATS=[
   {"k":"06-09","ne":"Envelope 10\" × 13\"","n":"Sampul Surat 10\" × 13\"","o":["Putih","Coklat","Pcs","Kotak"]},
   {"k":"06-10","ne":"Envelope 10\" × 15\"","n":"Sampul Surat 10\" × 15\"","o":["Putih","Coklat","Pcs","Kotak"]},
   {"k":"06-11","ne":"Envelope 12\" × 16\"","n":"Sampul Surat 12\" × 16\"","o":["Putih","Coklat","Pcs","Kotak"]}]},
- {"id":"pejabat","no":"07","name":"Alat Pejabat","desc":"Stapler, punch, klip, gunting, bendera dan kapur","icon":"clip",items:[
+ {"id":"pejabat","no":"07","name":"Alat Pejabat","desc":"Stapler, punch, klip, gunting, gam, cutter, bendera dan kapur","icon":"clip",items:[
   {"k":"07-01","ne":"Chalk","n":"Kapur","o":["Putih","Warna"]},
   {"k":"07-02","ne":"Whiteboard Duster","n":"White Board Duster","o":[]},
   {"k":"07-03","n":"Date Stamp","o":["Nyatakan saiz"]},
@@ -476,7 +477,7 @@ const CATS=[
   {"k":"07-17","ne":"State Flags (Set)","n":"Bendera Negeri (Set)","o":["Biasa","Kain","2×4","3×6","2×8"]},
   {"k":"07-18","ne":"White Sticker Labels","n":"Sticker Putih","o":["Nyatakan saiz"]},
   {"k":"07-19","ne":"Colour Sticker Labels","n":"Sticker Warna","o":["Nyatakan saiz"]}]},
- {"id":"alat-tulis","no":"08","name":"Alat Tulis & Buku Rekod","desc":"Pen, pensel, marker, pembaris dan buku rekod sekolah","icon":"pen",items:[
+ {"id":"alat-tulis","no":"08","name":"Alat Tulis & Marker","desc":"Pen, pensel, marker, pemadam, pembaris dan correction","icon":"pen",items:[
   {"k":"08-01","ne":"Foolscap Hard Cover Book","n":"Foolscap Hard Cover","o":["120ms","200ms","300ms","400ms"]},
   {"k":"08-02","ne":"Square Hard Cover Book","n":"Square Hard Cover","o":["120ms","200ms","300ms","400ms"]},
   {"k":"08-03","ne":"Memo Pad","n":"Memo","o":["Stick","Paper"]},
@@ -510,7 +511,8 @@ const CATS=[
   {"k":"08-31","ne":"Class Timetable","n":"Jadual Waktu Kelas","o":[]},
   {"k":"08-32","ne":"Book Wrapper (Ringkasan)","n":"Pembalut Buku Ringkasan","o":[]},
   {"k":"08-33","ne":"Plastic Table Cover (Roll)","n":"Lapik Meja Plastik Roll","o":["Tebal","Nipis"]}]},
- {"id":"fail","no":"09","name":"Fail & Folder","desc":"Ring file, lever file, folder plastik dan letter tray","icon":"file",items:[
+ {"id":"buku","no":"09","name":"Buku & Rekod","desc":"Buku rekod sekolah, buku surat, resit book dan jadual waktu","icon":"book",items:[]},
+ {"id":"fail","no":"10","name":"Fail & Folder","desc":"Ring file, lever file, folder plastik dan letter tray","icon":"file",items:[
   {"k":"09-01","n":"2D Ring File","o":["25mm","40mm","50mm","65mm","80mm"]},
   {"k":"09-02","ne":"Black Lever Arch File","n":"Lever File Hitam","o":["2 inci","3 inci"]},
   {"k":"09-03","n":"Voucher File","o":[]},
@@ -525,7 +527,7 @@ const CATS=[
   {"k":"09-12","ne":"A4 Plastic Folder","n":"A4 Plastik Folder","o":["L","U","C"]},
   {"k":"09-13","ne":"F4 Plastic Folder","n":"F4 Plastik Folder","o":["L","U","C"]},
   {"k":"09-14","ne":"Sheet Protector Refill","n":"Protector Sheet Refill","o":[]}]},
- {"id":"tape","no":"10","name":"Tape & Kad","desc":"Selotape, double side, masking, binding tape dan kad","icon":"tape",items:[
+ {"id":"tape","no":"11","name":"Tape & Kad","desc":"Selotape, double side, masking, binding tape dan kad","icon":"tape",items:[
   {"k":"10-01","ne":"Sellotape","n":"Selotape","o":["12mm","18mm","24mm"]},
   {"k":"10-02","ne":"Double-Sided Tape","n":"Double Side Tape","o":["12mm","18mm","24mm","36mm"]},
   {"k":"10-03","n":"Masking Tape","o":["12mm","18mm","24mm","36mm"]},
@@ -642,7 +644,7 @@ const T={
   st_menu:'Open category menu',st_tag:'School &amp; Office Supplies Provider',st_cats:'Categories',st_drawer:'Category menu',st_closeMenu:'Close menu',st_cart:'Order cart',st_closeCart:'Close cart',st_editbar:'<b>Edit mode.</b> Upload photos, rename items, or rearrange items and categories.',st_done:'Done',st_addr:'Address',st_email:'Email',st_scan:'Scan for WhatsApp',st_qr:'Pustaka Chiew WhatsApp QR code',langBtn:'BM',langAria:'Tukar ke Bahasa Melayu',tagBARU:'NEW'}
 };
 const t=(k,...a)=>{const v=(T[LANG][k]!==undefined?T[LANG][k]:T.ms[k]);return typeof v==='function'?v(...a):v;};
-const CAT_EN={kebersihan:{name:'Cleaning Supplies',desc:'Brooms, mops, bins and baskets, brushes'},kertas:{name:'Paper & Laminating',desc:'A4, A3, colour paper, certificate, foolscap, graph paper and laminating film'},bateri:{name:'Batteries',desc:'Energizer and Eveready batteries'},komputer:{name:'Computer & Cartridges',desc:'Pen drives, mice, keyboards, CDs and DVDs, printer cartridges and ink',note:'For cartridges, please state the printer brand and model when ordering.'},marker:{name:'Stamps & Ink Pads',desc:'COLOP self-inking stamps, rubber stamps and Artline stamp pads'},sampul:{name:'Envelopes',desc:'White and brown, sizes 4" × 9" to 12" × 16"'},pejabat:{name:'Office Supplies',desc:'Staplers, punches, clips, scissors, flags and chalk'},'alat-tulis':{name:'Stationery & Record Books',desc:'Pens, pencils, markers, rulers and school record books'},fail:{name:'Files & Folders',desc:'Ring files, lever files, plastic folders and letter trays'},tape:{name:'Tapes & Cards',desc:'Sellotape, double-sided, masking, binding tape and cards'}};
+const CAT_EN={kebersihan:{name:'Cleaning Supplies',desc:'Brooms, mops, bins and baskets, brushes'},kertas:{name:'Paper & Laminating',desc:'A4, A3, colour paper, certificate, foolscap, graph paper and laminating film'},bateri:{name:'Batteries',desc:'Energizer and Eveready batteries'},komputer:{name:'Computer & Cartridges',desc:'Pen drives, mice, keyboards, CDs and DVDs, printer cartridges and ink',note:'For cartridges, please state the printer brand and model when ordering.'},marker:{name:'Stamps & Ink Pads',desc:'COLOP self-inking stamps, rubber stamps and Artline stamp pads'},sampul:{name:'Envelopes',desc:'White and brown, sizes 4" × 9" to 12" × 16"'},pejabat:{name:'Office Supplies',desc:'Staplers, punches, clips, scissors, glue, cutters, flags and chalk'},'alat-tulis':{name:'Stationery & Markers',desc:'Pens, pencils, markers, erasers, rulers and correction'},buku:{name:'Books & Records',desc:'School record books, letter books, receipt books and timetables'},fail:{name:'Files & Folders',desc:'Ring files, lever files, plastic folders and letter trays'},tape:{name:'Tapes & Cards',desc:'Sellotape, double-sided, masking, binding tape and cards'}};
 const cN=c=>{const o=(curLayout().names||{})[c.id];if(o&&o[LANG])return o[LANG];return LANG==='en'?CAT_EN[c.id].name:c.name;}, cD=c=>LANG==='en'?CAT_EN[c.id].desc:c.desc, cNote=c=>LANG==='en'?(CAT_EN[c.id].note||''):(c.note||'');
 const OPT_EN={'Rim/Box':'Ream/Box','Bulat':'Round','Empat segi':'Square','Hitam besar':'Large black','Bakul sampah':'Bin liner','Bujur':'Oval','Lengkung':'Curved','Sabut':'Coir','Hitam':'Black','Besi':'Metal','Plastik':'Plastic','Rim':'Ream','Biru':'Blue','Hijau':'Green','Kuning':'Yellow','Emas':'Gold','Oren':'Orange','Merah':'Red','Ungu':'Purple','Bintang':'With star','Tiada bintang':'No star','12 warna':'12 colours','Saiz C':'Size C','Saiz D':'Size D','Nyatakan model':'State model','Wayar':'Wired','Putih':'White','Coklat':'Brown','Kotak':'Box','Warna':'Colour','Nyatakan saiz':'State size','One hole':'One hole','Two hole':'Two hole','Biasa':'Standard','Kain':'Fabric','Keluar':'Outgoing','Diterima':'Incoming','Tebal':'Thick','Nipis':'Thin','Besar':'Large','Kecil':'Small','Kayu':'Wood','Jernih':'Clear','2 inci':'2 inch','3 inci':'3 inch','Nyatakan warna':'State colour','No 1':'No. 1','No 4':'No. 4','No 6':'No. 6','No 10':'No. 10','No 3':'No. 3'};
 const odOf=(it,o)=>{if(!it||!o)return '';const k=o.indexOf('|')>0?o.slice(0,o.indexOf('|')):o;const b=objF(it,'od')[k]||'';return LANG==='en'?(objF(it,'ode')[k]||b):b;};
