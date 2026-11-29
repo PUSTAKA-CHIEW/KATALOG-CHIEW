@@ -94,7 +94,7 @@
    "asset": "7543dfe917e42981e79d7e609443b046"
   },
   "06-01": {
-   "asset": "21282298b5fb2a4494224f2631c1c8e4"
+   "asset": "b7a601a90066022070cade90cf54819f"
   },
   "06-02": {
    "asset": "1acac6938c75cd6a29efe2eb6b50364d"
@@ -104,6 +104,15 @@
   },
   "06-04": {
    "asset": "7984b2dc2cedfd56767abe512187f526"
+  },
+  "06-05": {
+   "asset": "68bca0a0542f902948181a19044b7c25"
+  },
+  "06-06": {
+   "asset": "fd28b031eb2873e68261c36a6c842bb7"
+  },
+  "06-07": {
+   "asset": "43fbedc882c082a05ad41da7b873ebb3"
   }
  },
  "items": {
@@ -1160,9 +1169,9 @@
    "oimg": {
     "4\" × 6\"|Coklat": "25c755afdb26e6c7620114842b1a4e46",
     "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
-    "6.4\" × 4.5\" (C6)|Putih": "21282298b5fb2a4494224f2631c1c8e4",
-    "6.4\" × 4.5\" (C6)|Coklat": "ae755e000b94536ff067c1ae5863114d",
-    "6.4\" × 4.5\" (C6)": "21282298b5fb2a4494224f2631c1c8e4"
+    "6.4\" × 4.5\" (C6)|Putih": "b7a601a90066022070cade90cf54819f",
+    "6.4\" × 4.5\" (C6)|Coklat": "cb1230ba13e137124ba72415a2278144",
+    "6.4\" × 4.5\" (C6)": "b7a601a90066022070cade90cf54819f"
    },
    "at": 1795942094495,
    "o3": [
@@ -1355,19 +1364,44 @@
    "l3": "Unit"
   },
   "06-05": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
+   "n": "Sampul Surat Biru 6\" × 3.5\"",
+   "ne": "Blue Envelope 6\" × 3.5\"",
+   "o": [
+    "Pek (50 keping)",
+    "Kotak (500 keping)"
+   ],
+   "oen": {
+    "Pek (50 keping)": "Pack (50 pcs)",
+    "Kotak (500 keping)": "Box (500 pcs)"
+   },
+   "bc": "ENVBL6X35",
+   "at": 1795943179454
   },
   "06-06": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
+   "n": "Sampul Surat Merah Jambu 70gsm",
+   "ne": "Pink Envelope 70gsm",
+   "o": [
+    "Pek (50 keping)"
+   ],
+   "oen": {
+    "Pek (50 keping)": "Pack (50 pcs)"
+   },
+   "bc": "9213",
+   "at": 1795943179454
   },
   "06-07": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
+   "n": "Library Pocket",
+   "ne": "Library Pocket",
+   "o": [
+    "Pek (100 keping)",
+    "Kotak (1000 keping)"
+   ],
+   "oen": {
+    "Pek (100 keping)": "Pack (100 pcs)",
+    "Kotak (1000 keping)": "Box (1000 pcs)"
+   },
+   "bc": "90134",
+   "at": 1795943179454
   },
   "06-08": {
    "n": "Sampul Surat",
@@ -1562,7 +1596,10 @@
      "06-01",
      "06-02",
      "06-03",
-     "06-04"
+     "06-04",
+     "06-05",
+     "06-06",
+     "06-07"
     ],
     "pejabat": [
      "07-01",
