@@ -94,7 +94,16 @@
    "asset": "7543dfe917e42981e79d7e609443b046"
   },
   "06-01": {
+   "asset": "21282298b5fb2a4494224f2631c1c8e4"
+  },
+  "06-02": {
    "asset": "1acac6938c75cd6a29efe2eb6b50364d"
+  },
+  "06-03": {
+   "asset": "966e2e03ea14acdb029ba749182ae051"
+  },
+  "06-04": {
+   "asset": "ffe91e8d8859f1df373d0a93fe374070"
   }
  },
  "items": {
@@ -1124,25 +1133,58 @@
    "at": 1795921658948
   },
   "06-01": {
-   "n": "Sampul Surat",
-   "ne": "Envelope",
+   "n": "Sampul Surat Kecil",
+   "ne": "Small Envelope",
    "o": [
     "4\" × 6\"",
-    "6.4\" × 4.5\" (C6)",
+    "6.4\" × 4.5\" (C6)"
+   ],
+   "o2": [
+    "Putih Pek",
+    "Putih Kotak",
+    "Coklat Pek",
+    "Coklat Kotak"
+   ],
+   "o2en": {
+    "Putih Pek": "White (per pack)",
+    "Putih Kotak": "White (per box)",
+    "Coklat Pek": "Brown (per pack)",
+    "Coklat Kotak": "Brown (per box)"
+   },
+   "l1": "Saiz / Size",
+   "l2": "Warna & unit / Colour & unit",
+   "oc": {
+    "4\" × 6\"|Coklat Pek": "E8M4060",
+    "4\" × 6\"|Coklat Kotak": "E8M4060",
+    "6.4\" × 4.5\" (C6)|Putih Pek": "E1W6445",
+    "6.4\" × 4.5\" (C6)|Coklat Pek": "E7M6445",
+    "6.4\" × 4.5\" (C6)|Putih Kotak": "E1W6445",
+    "6.4\" × 4.5\" (C6)|Coklat Kotak": "E7M6445"
+   },
+   "ox": [
+    "4\" × 6\"|Putih Pek",
+    "4\" × 6\"|Putih Kotak"
+   ],
+   "oimg": {
+    "4\" × 6\"|Coklat Pek": "25c755afdb26e6c7620114842b1a4e46",
+    "4\" × 6\"|Coklat Kotak": "25c755afdb26e6c7620114842b1a4e46",
+    "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
+    "6.4\" × 4.5\" (C6)|Putih Pek": "21282298b5fb2a4494224f2631c1c8e4",
+    "6.4\" × 4.5\" (C6)|Putih Kotak": "21282298b5fb2a4494224f2631c1c8e4",
+    "6.4\" × 4.5\" (C6)|Coklat Pek": "ae755e000b94536ff067c1ae5863114d",
+    "6.4\" × 4.5\" (C6)|Coklat Kotak": "ae755e000b94536ff067c1ae5863114d",
+    "6.4\" × 4.5\" (C6)": "21282298b5fb2a4494224f2631c1c8e4"
+   },
+   "at": 1795941168168
+  },
+  "06-02": {
+   "n": "Sampul Surat Panjang",
+   "ne": "Long Envelope",
+   "o": [
     "4\" × 9\"",
-    "4\" × 9\" Bertingkap",
     "4½\" × 9½\"",
-    "4½\" × 9½\" Bertingkap",
-    "6\" × 9\"",
-    "6⅜\" × 9\"",
-    "7\" × 10\"",
-    "8\" × 11\"",
-    "9\" × 12¾\" (A4)",
-    "9\" × 14\"",
-    "10\" × 12\"",
-    "10\" × 13\"",
-    "10\" × 15\"",
-    "12\" × 16\""
+    "4\" × 9\" Bertingkap",
+    "4½\" × 9½\" Bertingkap"
    ],
    "oen": {
     "4\" × 9\" Bertingkap": "4\" × 9\" Window",
@@ -1162,24 +1204,7 @@
    },
    "l1": "Saiz / Size",
    "l2": "Warna & unit / Colour & unit",
-   "at": 1795940550175,
-   "ox": [
-    "4\" × 6\"|Putih Pek",
-    "4\" × 6\"|Putih Kotak",
-    "6\" × 9\"|Putih Pek",
-    "6\" × 9\"|Putih Kotak",
-    "4\" × 9\" Bertingkap|Coklat Pek",
-    "4\" × 9\" Bertingkap|Coklat Kotak",
-    "4½\" × 9½\" Bertingkap|Coklat Pek",
-    "4½\" × 9½\" Bertingkap|Coklat Kotak"
-   ],
    "oc": {
-    "4\" × 6\"|Coklat Pek": "E8M4060",
-    "4\" × 6\"|Coklat Kotak": "E8M4060",
-    "6.4\" × 4.5\" (C6)|Putih Pek": "E1W6445",
-    "6.4\" × 4.5\" (C6)|Coklat Pek": "E7M6445",
-    "6.4\" × 4.5\" (C6)|Putih Kotak": "E1W6445",
-    "6.4\" × 4.5\" (C6)|Coklat Kotak": "E7M6445",
     "4\" × 9\"|Putih Pek": "E1W4090S",
     "4\" × 9\"|Coklat Pek": "E7M4090",
     "4\" × 9\"|Putih Kotak": "E1W4090S",
@@ -1191,7 +1216,58 @@
     "4½\" × 9½\"|Putih Kotak": "E1W4595S",
     "4½\" × 9½\"|Coklat Kotak": "E8M4595",
     "4½\" × 9½\" Bertingkap|Putih Pek": "E1W4595WS",
-    "4½\" × 9½\" Bertingkap|Putih Kotak": "E1W4595WS",
+    "4½\" × 9½\" Bertingkap|Putih Kotak": "E1W4595WS"
+   },
+   "ox": [
+    "4\" × 9\" Bertingkap|Coklat Pek",
+    "4\" × 9\" Bertingkap|Coklat Kotak",
+    "4½\" × 9½\" Bertingkap|Coklat Pek",
+    "4½\" × 9½\" Bertingkap|Coklat Kotak"
+   ],
+   "oimg": {
+    "4\" × 9\"|Putih Pek": "1acac6938c75cd6a29efe2eb6b50364d",
+    "4\" × 9\"|Putih Kotak": "1acac6938c75cd6a29efe2eb6b50364d",
+    "4\" × 9\"|Coklat Pek": "693622020ba91edf9d234d842c4f69c9",
+    "4\" × 9\"|Coklat Kotak": "693622020ba91edf9d234d842c4f69c9",
+    "4\" × 9\"": "1acac6938c75cd6a29efe2eb6b50364d",
+    "4\" × 9\" Bertingkap|Putih Pek": "36b8be81125cef916817cdb2dbdaf274",
+    "4\" × 9\" Bertingkap|Putih Kotak": "36b8be81125cef916817cdb2dbdaf274",
+    "4\" × 9\" Bertingkap": "36b8be81125cef916817cdb2dbdaf274",
+    "4½\" × 9½\"|Putih Pek": "b90a7f3b5dfe19d335d07fc84a19fd4c",
+    "4½\" × 9½\"|Putih Kotak": "b90a7f3b5dfe19d335d07fc84a19fd4c",
+    "4½\" × 9½\"|Coklat Pek": "9dbda305535ac037266b01d2d968e2d2",
+    "4½\" × 9½\"|Coklat Kotak": "9dbda305535ac037266b01d2d968e2d2",
+    "4½\" × 9½\"": "b90a7f3b5dfe19d335d07fc84a19fd4c",
+    "4½\" × 9½\" Bertingkap|Putih Pek": "ff92370852acb243a5db83ac90d9a3d9",
+    "4½\" × 9½\" Bertingkap|Putih Kotak": "ff92370852acb243a5db83ac90d9a3d9",
+    "4½\" × 9½\" Bertingkap": "ff92370852acb243a5db83ac90d9a3d9"
+   },
+   "at": 1795941168168
+  },
+  "06-03": {
+   "n": "Sampul Surat Sederhana",
+   "ne": "Medium Envelope",
+   "o": [
+    "6\" × 9\"",
+    "6⅜\" × 9\"",
+    "7\" × 10\"",
+    "8\" × 11\""
+   ],
+   "o2": [
+    "Putih Pek",
+    "Putih Kotak",
+    "Coklat Pek",
+    "Coklat Kotak"
+   ],
+   "o2en": {
+    "Putih Pek": "White (per pack)",
+    "Putih Kotak": "White (per box)",
+    "Coklat Pek": "Brown (per pack)",
+    "Coklat Kotak": "Brown (per box)"
+   },
+   "l1": "Saiz / Size",
+   "l2": "Warna & unit / Colour & unit",
+   "oc": {
     "6\" × 9\"|Coklat Pek": "5X10889",
     "6\" × 9\"|Coklat Kotak": "5X10889",
     "6⅜\" × 9\"|Putih Pek": "E1W6390",
@@ -1205,7 +1281,60 @@
     "8\" × 11\"|Putih Pek": "E1W8011",
     "8\" × 11\"|Coklat Pek": "E8M8011",
     "8\" × 11\"|Putih Kotak": "E1W8011",
-    "8\" × 11\"|Coklat Kotak": "E8M8011",
+    "8\" × 11\"|Coklat Kotak": "E8M8011"
+   },
+   "ox": [
+    "6\" × 9\"|Putih Pek",
+    "6\" × 9\"|Putih Kotak"
+   ],
+   "oimg": {
+    "6\" × 9\"|Coklat Pek": "028087fda7557292191b6ff6bf5a08fc",
+    "6\" × 9\"|Coklat Kotak": "028087fda7557292191b6ff6bf5a08fc",
+    "6\" × 9\"": "028087fda7557292191b6ff6bf5a08fc",
+    "6⅜\" × 9\"|Putih Pek": "966e2e03ea14acdb029ba749182ae051",
+    "6⅜\" × 9\"|Putih Kotak": "966e2e03ea14acdb029ba749182ae051",
+    "6⅜\" × 9\"|Coklat Pek": "2482f132eedce938d082dff33d3d6ccf",
+    "6⅜\" × 9\"|Coklat Kotak": "2482f132eedce938d082dff33d3d6ccf",
+    "6⅜\" × 9\"": "966e2e03ea14acdb029ba749182ae051",
+    "7\" × 10\"|Putih Pek": "c39be0d6fe48e9b33b5ca777bd8a8f39",
+    "7\" × 10\"|Putih Kotak": "c39be0d6fe48e9b33b5ca777bd8a8f39",
+    "7\" × 10\"|Coklat Pek": "8be7ea0ba608cb0562d05bf67f6a88f3",
+    "7\" × 10\"|Coklat Kotak": "8be7ea0ba608cb0562d05bf67f6a88f3",
+    "7\" × 10\"": "c39be0d6fe48e9b33b5ca777bd8a8f39",
+    "8\" × 11\"|Putih Pek": "ea1d0fb714e8049a5adf88ef46dccc1e",
+    "8\" × 11\"|Putih Kotak": "ea1d0fb714e8049a5adf88ef46dccc1e",
+    "8\" × 11\"|Coklat Pek": "5313321226df213b7b93cc0be83688bd",
+    "8\" × 11\"|Coklat Kotak": "5313321226df213b7b93cc0be83688bd",
+    "8\" × 11\"": "ea1d0fb714e8049a5adf88ef46dccc1e"
+   },
+   "at": 1795941168168
+  },
+  "06-04": {
+   "n": "Sampul Surat Besar",
+   "ne": "Large Envelope",
+   "o": [
+    "9\" × 12¾\" (A4)",
+    "9\" × 14\"",
+    "10\" × 12\"",
+    "10\" × 13\"",
+    "10\" × 15\"",
+    "12\" × 16\""
+   ],
+   "o2": [
+    "Putih Pek",
+    "Putih Kotak",
+    "Coklat Pek",
+    "Coklat Kotak"
+   ],
+   "o2en": {
+    "Putih Pek": "White (per pack)",
+    "Putih Kotak": "White (per box)",
+    "Coklat Pek": "Brown (per pack)",
+    "Coklat Kotak": "Brown (per box)"
+   },
+   "l1": "Saiz / Size",
+   "l2": "Warna & unit / Colour & unit",
+   "oc": {
     "9\" × 12¾\" (A4)|Putih Pek": "E1W9123",
     "9\" × 12¾\" (A4)|Coklat Pek": "E8M9123",
     "9\" × 12¾\" (A4)|Putih Kotak": "E1W9123",
@@ -1232,48 +1361,6 @@
     "12\" × 16\"|Coklat Kotak": "E8M1216"
    },
    "oimg": {
-    "4\" × 6\"|Coklat Pek": "25c755afdb26e6c7620114842b1a4e46",
-    "4\" × 6\"|Coklat Kotak": "25c755afdb26e6c7620114842b1a4e46",
-    "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
-    "6.4\" × 4.5\" (C6)|Putih Pek": "21282298b5fb2a4494224f2631c1c8e4",
-    "6.4\" × 4.5\" (C6)|Putih Kotak": "21282298b5fb2a4494224f2631c1c8e4",
-    "6.4\" × 4.5\" (C6)|Coklat Pek": "ae755e000b94536ff067c1ae5863114d",
-    "6.4\" × 4.5\" (C6)|Coklat Kotak": "ae755e000b94536ff067c1ae5863114d",
-    "6.4\" × 4.5\" (C6)": "21282298b5fb2a4494224f2631c1c8e4",
-    "4\" × 9\"|Putih Pek": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\"|Putih Kotak": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\"|Coklat Pek": "693622020ba91edf9d234d842c4f69c9",
-    "4\" × 9\"|Coklat Kotak": "693622020ba91edf9d234d842c4f69c9",
-    "4\" × 9\"": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\" Bertingkap|Putih Pek": "36b8be81125cef916817cdb2dbdaf274",
-    "4\" × 9\" Bertingkap|Putih Kotak": "36b8be81125cef916817cdb2dbdaf274",
-    "4\" × 9\" Bertingkap": "36b8be81125cef916817cdb2dbdaf274",
-    "4½\" × 9½\"|Putih Pek": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\"|Putih Kotak": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\"|Coklat Pek": "9dbda305535ac037266b01d2d968e2d2",
-    "4½\" × 9½\"|Coklat Kotak": "9dbda305535ac037266b01d2d968e2d2",
-    "4½\" × 9½\"": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\" Bertingkap|Putih Pek": "ff92370852acb243a5db83ac90d9a3d9",
-    "4½\" × 9½\" Bertingkap|Putih Kotak": "ff92370852acb243a5db83ac90d9a3d9",
-    "4½\" × 9½\" Bertingkap": "ff92370852acb243a5db83ac90d9a3d9",
-    "6\" × 9\"|Coklat Pek": "028087fda7557292191b6ff6bf5a08fc",
-    "6\" × 9\"|Coklat Kotak": "028087fda7557292191b6ff6bf5a08fc",
-    "6\" × 9\"": "028087fda7557292191b6ff6bf5a08fc",
-    "6⅜\" × 9\"|Putih Pek": "966e2e03ea14acdb029ba749182ae051",
-    "6⅜\" × 9\"|Putih Kotak": "966e2e03ea14acdb029ba749182ae051",
-    "6⅜\" × 9\"|Coklat Pek": "2482f132eedce938d082dff33d3d6ccf",
-    "6⅜\" × 9\"|Coklat Kotak": "2482f132eedce938d082dff33d3d6ccf",
-    "6⅜\" × 9\"": "966e2e03ea14acdb029ba749182ae051",
-    "7\" × 10\"|Putih Pek": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "7\" × 10\"|Putih Kotak": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "7\" × 10\"|Coklat Pek": "8be7ea0ba608cb0562d05bf67f6a88f3",
-    "7\" × 10\"|Coklat Kotak": "8be7ea0ba608cb0562d05bf67f6a88f3",
-    "7\" × 10\"": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "8\" × 11\"|Putih Pek": "ea1d0fb714e8049a5adf88ef46dccc1e",
-    "8\" × 11\"|Putih Kotak": "ea1d0fb714e8049a5adf88ef46dccc1e",
-    "8\" × 11\"|Coklat Pek": "5313321226df213b7b93cc0be83688bd",
-    "8\" × 11\"|Coklat Kotak": "5313321226df213b7b93cc0be83688bd",
-    "8\" × 11\"": "ea1d0fb714e8049a5adf88ef46dccc1e",
     "9\" × 12¾\" (A4)|Putih Pek": "ffe91e8d8859f1df373d0a93fe374070",
     "9\" × 12¾\" (A4)|Putih Kotak": "ffe91e8d8859f1df373d0a93fe374070",
     "9\" × 12¾\" (A4)|Coklat Pek": "6889970a8527a20fd3f397d13b47297b",
@@ -1304,22 +1391,8 @@
     "12\" × 16\"|Coklat Pek": "4960602b5ebfda1df6eccaf6e540399d",
     "12\" × 16\"|Coklat Kotak": "4960602b5ebfda1df6eccaf6e540399d",
     "12\" × 16\"": "bf69b164127bb6a10ac0031e2df7a866"
-   }
-  },
-  "06-02": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
-  },
-  "06-03": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
-  },
-  "06-04": {
-   "n": "Sampul Surat",
-   "deleted": true,
-   "at": 1795935027442
+   },
+   "at": 1795941168168
   },
   "06-05": {
    "n": "Sampul Surat",
@@ -1526,7 +1599,10 @@
      "05-17"
     ],
     "sampul": [
-     "06-01"
+     "06-01",
+     "06-02",
+     "06-03",
+     "06-04"
     ],
     "pejabat": [
      "07-01",
