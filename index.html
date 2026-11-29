@@ -181,6 +181,7 @@ a.img{text-decoration:none}
 .opt-list label{cursor:pointer}
 .opt-list input{position:absolute;opacity:0;width:1px;height:1px}
 .opt-list span{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:4px;font-size:14px;background:var(--field)}
+.opt-list input:disabled+span{opacity:.35;text-decoration:line-through;cursor:not-allowed}
 .opt-list input:checked+span{border-color:var(--red);background:var(--tint);color:var(--red-ink);font-weight:600}
 .opt-list input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
 .field{display:flex;flex-direction:column;gap:6px}
@@ -900,7 +901,8 @@ function curCombo(){const a=document.querySelector('input[name="opt"]:checked'),
 function syncCode(it){const pc=document.getElementById('pdCode');if(pc&&it)pc.textContent=codeFor(it,curCombo().combo);}
 app.addEventListener('change',e=>{const r=e.target.closest('input[name="opt"],input[name="opt2"]');if(!r)return;const it=findByCode((location.hash.slice(3)))?.[0];
   syncCode(it);
-  if(it&&r.name==='opt'){const od=document.getElementById('odesc');if(od)od.textContent=odOf(it,r.value);}
+  if(it&&r.name==='opt'){const od=document.getElementById('odesc');if(od)od.textContent=odOf(it,r.value);
+    const oc=objF(it,'oc');if(Object.keys(oc).length)document.querySelectorAll('input[name="opt2"]').forEach(x=>{const no=!oc[r.value+SEP+x.value];x.disabled=no;if(no&&x.checked)x.checked=false;});syncCode(it);}
   const be=document.getElementById('buyErr');if(be)be.textContent='';
   if(it){const cc=curCombo().combo;const src=optImg(it,cc)||(r.name==='opt2'?o2Img(it,r.value):null);if(src)showGal(src);}});
 app.addEventListener('click',e=>{const tb=e.target.closest('.thumbs button');if(!tb)return;showGal(tb.dataset.src,tb.dataset.o);
