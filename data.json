@@ -1140,42 +1140,40 @@
     "6.4\" × 4.5\" (C6)"
    ],
    "o2": [
-    "Putih Pek",
-    "Putih Kotak",
-    "Coklat Pek",
-    "Coklat Kotak"
+    "Putih",
+    "Coklat"
    ],
    "o2en": {
-    "Putih Pek": "White (per pack)",
-    "Putih Kotak": "White (per box)",
-    "Coklat Pek": "Brown (per pack)",
-    "Coklat Kotak": "Brown (per box)"
+    "Putih": "White",
+    "Coklat": "Brown"
    },
    "l1": "Saiz / Size",
-   "l2": "Warna & unit / Colour & unit",
+   "l2": "Warna / Colour",
    "oc": {
-    "4\" × 6\"|Coklat Pek": "E8M4060",
-    "4\" × 6\"|Coklat Kotak": "E8M4060",
-    "6.4\" × 4.5\" (C6)|Putih Pek": "E1W6445",
-    "6.4\" × 4.5\" (C6)|Coklat Pek": "E7M6445",
-    "6.4\" × 4.5\" (C6)|Putih Kotak": "E1W6445",
-    "6.4\" × 4.5\" (C6)|Coklat Kotak": "E7M6445"
+    "4\" × 6\"|Coklat": "E8M4060",
+    "6.4\" × 4.5\" (C6)|Putih": "E1W6445",
+    "6.4\" × 4.5\" (C6)|Coklat": "E7M6445"
    },
    "ox": [
-    "4\" × 6\"|Putih Pek",
-    "4\" × 6\"|Putih Kotak"
+    "4\" × 6\"|Putih"
    ],
    "oimg": {
-    "4\" × 6\"|Coklat Pek": "25c755afdb26e6c7620114842b1a4e46",
-    "4\" × 6\"|Coklat Kotak": "25c755afdb26e6c7620114842b1a4e46",
+    "4\" × 6\"|Coklat": "25c755afdb26e6c7620114842b1a4e46",
     "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
-    "6.4\" × 4.5\" (C6)|Putih Pek": "21282298b5fb2a4494224f2631c1c8e4",
-    "6.4\" × 4.5\" (C6)|Putih Kotak": "21282298b5fb2a4494224f2631c1c8e4",
-    "6.4\" × 4.5\" (C6)|Coklat Pek": "ae755e000b94536ff067c1ae5863114d",
-    "6.4\" × 4.5\" (C6)|Coklat Kotak": "ae755e000b94536ff067c1ae5863114d",
+    "6.4\" × 4.5\" (C6)|Putih": "21282298b5fb2a4494224f2631c1c8e4",
+    "6.4\" × 4.5\" (C6)|Coklat": "ae755e000b94536ff067c1ae5863114d",
     "6.4\" × 4.5\" (C6)": "21282298b5fb2a4494224f2631c1c8e4"
    },
-   "at": 1795941168168
+   "at": 1795942094495,
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
+   "l3": "Unit"
   },
   "06-02": {
    "n": "Sampul Surat Panjang",
@@ -1191,58 +1189,49 @@
     "4½\" × 9½\" Bertingkap": "4½\" × 9½\" Window"
    },
    "o2": [
-    "Putih Pek",
-    "Putih Kotak",
-    "Coklat Pek",
-    "Coklat Kotak"
+    "Putih",
+    "Coklat"
    ],
    "o2en": {
-    "Putih Pek": "White (per pack)",
-    "Putih Kotak": "White (per box)",
-    "Coklat Pek": "Brown (per pack)",
-    "Coklat Kotak": "Brown (per box)"
+    "Putih": "White",
+    "Coklat": "Brown"
    },
    "l1": "Saiz / Size",
-   "l2": "Warna & unit / Colour & unit",
+   "l2": "Warna / Colour",
    "oc": {
-    "4\" × 9\"|Putih Pek": "E1W4090S",
-    "4\" × 9\"|Coklat Pek": "E7M4090",
-    "4\" × 9\"|Putih Kotak": "E1W4090S",
-    "4\" × 9\"|Coklat Kotak": "E7M4090",
-    "4\" × 9\" Bertingkap|Putih Pek": "E1W4090WS",
-    "4\" × 9\" Bertingkap|Putih Kotak": "E1W4090WS",
-    "4½\" × 9½\"|Putih Pek": "E1W4595S",
-    "4½\" × 9½\"|Coklat Pek": "E8M4595",
-    "4½\" × 9½\"|Putih Kotak": "E1W4595S",
-    "4½\" × 9½\"|Coklat Kotak": "E8M4595",
-    "4½\" × 9½\" Bertingkap|Putih Pek": "E1W4595WS",
-    "4½\" × 9½\" Bertingkap|Putih Kotak": "E1W4595WS"
+    "4\" × 9\"|Putih": "E1W4090S",
+    "4\" × 9\"|Coklat": "E7M4090",
+    "4\" × 9\" Bertingkap|Putih": "E1W4090WS",
+    "4½\" × 9½\"|Putih": "E1W4595S",
+    "4½\" × 9½\"|Coklat": "E8M4595",
+    "4½\" × 9½\" Bertingkap|Putih": "E1W4595WS"
    },
    "ox": [
-    "4\" × 9\" Bertingkap|Coklat Pek",
-    "4\" × 9\" Bertingkap|Coklat Kotak",
-    "4½\" × 9½\" Bertingkap|Coklat Pek",
-    "4½\" × 9½\" Bertingkap|Coklat Kotak"
+    "4\" × 9\" Bertingkap|Coklat",
+    "4½\" × 9½\" Bertingkap|Coklat"
    ],
    "oimg": {
-    "4\" × 9\"|Putih Pek": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\"|Putih Kotak": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\"|Coklat Pek": "693622020ba91edf9d234d842c4f69c9",
-    "4\" × 9\"|Coklat Kotak": "693622020ba91edf9d234d842c4f69c9",
+    "4\" × 9\"|Putih": "1acac6938c75cd6a29efe2eb6b50364d",
+    "4\" × 9\"|Coklat": "693622020ba91edf9d234d842c4f69c9",
     "4\" × 9\"": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\" Bertingkap|Putih Pek": "36b8be81125cef916817cdb2dbdaf274",
-    "4\" × 9\" Bertingkap|Putih Kotak": "36b8be81125cef916817cdb2dbdaf274",
+    "4\" × 9\" Bertingkap|Putih": "36b8be81125cef916817cdb2dbdaf274",
     "4\" × 9\" Bertingkap": "36b8be81125cef916817cdb2dbdaf274",
-    "4½\" × 9½\"|Putih Pek": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\"|Putih Kotak": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\"|Coklat Pek": "9dbda305535ac037266b01d2d968e2d2",
-    "4½\" × 9½\"|Coklat Kotak": "9dbda305535ac037266b01d2d968e2d2",
+    "4½\" × 9½\"|Putih": "b90a7f3b5dfe19d335d07fc84a19fd4c",
+    "4½\" × 9½\"|Coklat": "9dbda305535ac037266b01d2d968e2d2",
     "4½\" × 9½\"": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\" Bertingkap|Putih Pek": "ff92370852acb243a5db83ac90d9a3d9",
-    "4½\" × 9½\" Bertingkap|Putih Kotak": "ff92370852acb243a5db83ac90d9a3d9",
+    "4½\" × 9½\" Bertingkap|Putih": "ff92370852acb243a5db83ac90d9a3d9",
     "4½\" × 9½\" Bertingkap": "ff92370852acb243a5db83ac90d9a3d9"
    },
-   "at": 1795941168168
+   "at": 1795942094495,
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
+   "l3": "Unit"
   },
   "06-03": {
    "n": "Sampul Surat Sederhana",
@@ -1254,60 +1243,50 @@
     "8\" × 11\""
    ],
    "o2": [
-    "Putih Pek",
-    "Putih Kotak",
-    "Coklat Pek",
-    "Coklat Kotak"
+    "Putih",
+    "Coklat"
    ],
    "o2en": {
-    "Putih Pek": "White (per pack)",
-    "Putih Kotak": "White (per box)",
-    "Coklat Pek": "Brown (per pack)",
-    "Coklat Kotak": "Brown (per box)"
+    "Putih": "White",
+    "Coklat": "Brown"
    },
    "l1": "Saiz / Size",
-   "l2": "Warna & unit / Colour & unit",
+   "l2": "Warna / Colour",
    "oc": {
-    "6\" × 9\"|Coklat Pek": "5X10889",
-    "6\" × 9\"|Coklat Kotak": "5X10889",
-    "6⅜\" × 9\"|Putih Pek": "E1W6390",
-    "6⅜\" × 9\"|Coklat Pek": "E8M6390",
-    "6⅜\" × 9\"|Putih Kotak": "E1W6390",
-    "6⅜\" × 9\"|Coklat Kotak": "E8M6390",
-    "7\" × 10\"|Putih Pek": "E1W7010",
-    "7\" × 10\"|Coklat Pek": "E8M7010",
-    "7\" × 10\"|Putih Kotak": "E1W7010",
-    "7\" × 10\"|Coklat Kotak": "E8M7010",
-    "8\" × 11\"|Putih Pek": "E1W8011",
-    "8\" × 11\"|Coklat Pek": "E8M8011",
-    "8\" × 11\"|Putih Kotak": "E1W8011",
-    "8\" × 11\"|Coklat Kotak": "E8M8011"
+    "6\" × 9\"|Coklat": "5X10889",
+    "6⅜\" × 9\"|Putih": "E1W6390",
+    "6⅜\" × 9\"|Coklat": "E8M6390",
+    "7\" × 10\"|Putih": "E1W7010",
+    "7\" × 10\"|Coklat": "E8M7010",
+    "8\" × 11\"|Putih": "E1W8011",
+    "8\" × 11\"|Coklat": "E8M8011"
    },
    "ox": [
-    "6\" × 9\"|Putih Pek",
-    "6\" × 9\"|Putih Kotak"
+    "6\" × 9\"|Putih"
    ],
    "oimg": {
-    "6\" × 9\"|Coklat Pek": "028087fda7557292191b6ff6bf5a08fc",
-    "6\" × 9\"|Coklat Kotak": "028087fda7557292191b6ff6bf5a08fc",
+    "6\" × 9\"|Coklat": "028087fda7557292191b6ff6bf5a08fc",
     "6\" × 9\"": "028087fda7557292191b6ff6bf5a08fc",
-    "6⅜\" × 9\"|Putih Pek": "966e2e03ea14acdb029ba749182ae051",
-    "6⅜\" × 9\"|Putih Kotak": "966e2e03ea14acdb029ba749182ae051",
-    "6⅜\" × 9\"|Coklat Pek": "2482f132eedce938d082dff33d3d6ccf",
-    "6⅜\" × 9\"|Coklat Kotak": "2482f132eedce938d082dff33d3d6ccf",
+    "6⅜\" × 9\"|Putih": "966e2e03ea14acdb029ba749182ae051",
+    "6⅜\" × 9\"|Coklat": "2482f132eedce938d082dff33d3d6ccf",
     "6⅜\" × 9\"": "966e2e03ea14acdb029ba749182ae051",
-    "7\" × 10\"|Putih Pek": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "7\" × 10\"|Putih Kotak": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "7\" × 10\"|Coklat Pek": "8be7ea0ba608cb0562d05bf67f6a88f3",
-    "7\" × 10\"|Coklat Kotak": "8be7ea0ba608cb0562d05bf67f6a88f3",
+    "7\" × 10\"|Putih": "c39be0d6fe48e9b33b5ca777bd8a8f39",
+    "7\" × 10\"|Coklat": "8be7ea0ba608cb0562d05bf67f6a88f3",
     "7\" × 10\"": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "8\" × 11\"|Putih Pek": "ea1d0fb714e8049a5adf88ef46dccc1e",
-    "8\" × 11\"|Putih Kotak": "ea1d0fb714e8049a5adf88ef46dccc1e",
-    "8\" × 11\"|Coklat Pek": "5313321226df213b7b93cc0be83688bd",
-    "8\" × 11\"|Coklat Kotak": "5313321226df213b7b93cc0be83688bd",
+    "8\" × 11\"|Putih": "ea1d0fb714e8049a5adf88ef46dccc1e",
+    "8\" × 11\"|Coklat": "5313321226df213b7b93cc0be83688bd",
     "8\" × 11\"": "ea1d0fb714e8049a5adf88ef46dccc1e"
    },
-   "at": 1795941168168
+   "at": 1795942094495,
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
+   "l3": "Unit"
   },
   "06-04": {
    "n": "Sampul Surat Besar",
@@ -1321,78 +1300,59 @@
     "12\" × 16\""
    ],
    "o2": [
-    "Putih Pek",
-    "Putih Kotak",
-    "Coklat Pek",
-    "Coklat Kotak"
+    "Putih",
+    "Coklat"
    ],
    "o2en": {
-    "Putih Pek": "White (per pack)",
-    "Putih Kotak": "White (per box)",
-    "Coklat Pek": "Brown (per pack)",
-    "Coklat Kotak": "Brown (per box)"
+    "Putih": "White",
+    "Coklat": "Brown"
    },
    "l1": "Saiz / Size",
-   "l2": "Warna & unit / Colour & unit",
+   "l2": "Warna / Colour",
    "oc": {
-    "9\" × 12¾\" (A4)|Putih Pek": "E1W9123",
-    "9\" × 12¾\" (A4)|Coklat Pek": "E8M9123",
-    "9\" × 12¾\" (A4)|Putih Kotak": "E1W9123",
-    "9\" × 12¾\" (A4)|Coklat Kotak": "E8M9123",
-    "9\" × 14\"|Putih Pek": "E1W9014",
-    "9\" × 14\"|Coklat Pek": "E8M9014",
-    "9\" × 14\"|Putih Kotak": "E1W9014",
-    "9\" × 14\"|Coklat Kotak": "E8M9014",
-    "10\" × 12\"|Putih Pek": "E1W1012",
-    "10\" × 12\"|Coklat Pek": "E8M1012",
-    "10\" × 12\"|Putih Kotak": "E1W1012",
-    "10\" × 12\"|Coklat Kotak": "E8M1012",
-    "10\" × 13\"|Putih Pek": "E1W1013",
-    "10\" × 13\"|Coklat Pek": "E8M1013",
-    "10\" × 13\"|Putih Kotak": "E1W1013",
-    "10\" × 13\"|Coklat Kotak": "E8M1013",
-    "10\" × 15\"|Putih Pek": "E1W1015",
-    "10\" × 15\"|Coklat Pek": "E8M1015",
-    "10\" × 15\"|Putih Kotak": "E1W1015",
-    "10\" × 15\"|Coklat Kotak": "E8M1015",
-    "12\" × 16\"|Putih Pek": "E1W1216",
-    "12\" × 16\"|Coklat Pek": "E8M1216",
-    "12\" × 16\"|Putih Kotak": "E1W1216",
-    "12\" × 16\"|Coklat Kotak": "E8M1216"
+    "9\" × 12¾\" (A4)|Putih": "E1W9123",
+    "9\" × 12¾\" (A4)|Coklat": "E8M9123",
+    "9\" × 14\"|Putih": "E1W9014",
+    "9\" × 14\"|Coklat": "E8M9014",
+    "10\" × 12\"|Putih": "E1W1012",
+    "10\" × 12\"|Coklat": "E8M1012",
+    "10\" × 13\"|Putih": "E1W1013",
+    "10\" × 13\"|Coklat": "E8M1013",
+    "10\" × 15\"|Putih": "E1W1015",
+    "10\" × 15\"|Coklat": "E8M1015",
+    "12\" × 16\"|Putih": "E1W1216",
+    "12\" × 16\"|Coklat": "E8M1216"
    },
    "oimg": {
-    "9\" × 12¾\" (A4)|Putih Pek": "7984b2dc2cedfd56767abe512187f526",
-    "9\" × 12¾\" (A4)|Putih Kotak": "7984b2dc2cedfd56767abe512187f526",
-    "9\" × 12¾\" (A4)|Coklat Pek": "5754c26ce92998b0a8125f4d8fda97ac",
-    "9\" × 12¾\" (A4)|Coklat Kotak": "5754c26ce92998b0a8125f4d8fda97ac",
+    "9\" × 12¾\" (A4)|Putih": "7984b2dc2cedfd56767abe512187f526",
+    "9\" × 12¾\" (A4)|Coklat": "5754c26ce92998b0a8125f4d8fda97ac",
     "9\" × 12¾\" (A4)": "7984b2dc2cedfd56767abe512187f526",
-    "9\" × 14\"|Putih Pek": "8437d4793b22a14127d94b9ec988b34b",
-    "9\" × 14\"|Putih Kotak": "8437d4793b22a14127d94b9ec988b34b",
-    "9\" × 14\"|Coklat Pek": "dfcd2282d00a337fa8d03a04ae34e046",
-    "9\" × 14\"|Coklat Kotak": "dfcd2282d00a337fa8d03a04ae34e046",
+    "9\" × 14\"|Putih": "8437d4793b22a14127d94b9ec988b34b",
+    "9\" × 14\"|Coklat": "dfcd2282d00a337fa8d03a04ae34e046",
     "9\" × 14\"": "8437d4793b22a14127d94b9ec988b34b",
-    "10\" × 12\"|Putih Pek": "78a48bd64fb638cdc7198aee9b08cdbd",
-    "10\" × 12\"|Putih Kotak": "78a48bd64fb638cdc7198aee9b08cdbd",
-    "10\" × 12\"|Coklat Pek": "6e63c8aef53ddf1047bf67d21febcf37",
-    "10\" × 12\"|Coklat Kotak": "6e63c8aef53ddf1047bf67d21febcf37",
+    "10\" × 12\"|Putih": "78a48bd64fb638cdc7198aee9b08cdbd",
+    "10\" × 12\"|Coklat": "6e63c8aef53ddf1047bf67d21febcf37",
     "10\" × 12\"": "78a48bd64fb638cdc7198aee9b08cdbd",
-    "10\" × 13\"|Putih Pek": "61a378be1c0f40947b32388527d98502",
-    "10\" × 13\"|Putih Kotak": "61a378be1c0f40947b32388527d98502",
-    "10\" × 13\"|Coklat Pek": "04f79833528ecad1040cc36b45b5995e",
-    "10\" × 13\"|Coklat Kotak": "04f79833528ecad1040cc36b45b5995e",
+    "10\" × 13\"|Putih": "61a378be1c0f40947b32388527d98502",
+    "10\" × 13\"|Coklat": "04f79833528ecad1040cc36b45b5995e",
     "10\" × 13\"": "61a378be1c0f40947b32388527d98502",
-    "10\" × 15\"|Putih Pek": "bf49d72a719d5e70861405aa2daa9158",
-    "10\" × 15\"|Putih Kotak": "bf49d72a719d5e70861405aa2daa9158",
-    "10\" × 15\"|Coklat Pek": "a9bc27330b65b86220cc27aba4554fdb",
-    "10\" × 15\"|Coklat Kotak": "a9bc27330b65b86220cc27aba4554fdb",
+    "10\" × 15\"|Putih": "bf49d72a719d5e70861405aa2daa9158",
+    "10\" × 15\"|Coklat": "a9bc27330b65b86220cc27aba4554fdb",
     "10\" × 15\"": "bf49d72a719d5e70861405aa2daa9158",
-    "12\" × 16\"|Putih Pek": "bf69b164127bb6a10ac0031e2df7a866",
-    "12\" × 16\"|Putih Kotak": "bf69b164127bb6a10ac0031e2df7a866",
-    "12\" × 16\"|Coklat Pek": "4960602b5ebfda1df6eccaf6e540399d",
-    "12\" × 16\"|Coklat Kotak": "4960602b5ebfda1df6eccaf6e540399d",
+    "12\" × 16\"|Putih": "bf69b164127bb6a10ac0031e2df7a866",
+    "12\" × 16\"|Coklat": "4960602b5ebfda1df6eccaf6e540399d",
     "12\" × 16\"": "bf69b164127bb6a10ac0031e2df7a866"
    },
-   "at": 1795941168168
+   "at": 1795942094495,
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
+   "l3": "Unit"
   },
   "06-05": {
    "n": "Sampul Surat",
