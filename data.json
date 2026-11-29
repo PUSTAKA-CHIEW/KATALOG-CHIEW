@@ -902,7 +902,25 @@
     "Merah": "Red"
    },
    "l1": "Model",
-   "at": 1795917696514
+   "at": 1795917696514,
+   "oimg": {
+    "500 Mata Tajam": "7db730534d94eada1b10467dacb81438",
+    "509 Mata Serong": "7bd639abde0d147f8cbfdf43e681fdc5",
+    "500 Mata Tajam|Hitam": "7db730534d94eada1b10467dacb81438",
+    "500 Mata Tajam|Biru": "fa5197572e941b4c4226e0aee7547567",
+    "500 Mata Tajam|Merah": "410aa38aa1876e38c87e244f2a0dd7c6",
+    "509 Mata Serong|Hitam": "7bd639abde0d147f8cbfdf43e681fdc5",
+    "509 Mata Serong|Biru": "8862dd5ed65a29030f7982f633b419bb",
+    "509 Mata Serong|Merah": "3da7aa6c60892cb3e2785b94b79683ca"
+   },
+   "od": {
+    "500 Mata Tajam": "Marker papan putih Artline 500, mata tajam (bullet)\nTebal garisan 2.0 mm\nWarna pekat dan mudah dipadam, dakwat pigmen\nBoleh diisi semula, badan aluminium",
+    "509 Mata Serong": "Marker papan putih Artline 509, mata serong (chisel)\nTebal garisan 2.0 – 5.0 mm\nWarna pekat dan mudah dipadam, dakwat pigmen\nBoleh diisi semula, badan aluminium"
+   },
+   "ode": {
+    "500 Mata Tajam": "Artline 500 whiteboard marker, bullet tip\nWriting width 2.0 mm\nDense colour, easily erasable, pigment ink\nRefillable, aluminium barrel",
+    "509 Mata Serong": "Artline 509 whiteboard marker, chisel tip\nWriting width 2.0 – 5.0 mm\nDense colour, easily erasable, pigment ink\nRefillable, aluminium barrel"
+   }
   },
   "05-02": {
    "n": "Marker Mata Serong 90",
