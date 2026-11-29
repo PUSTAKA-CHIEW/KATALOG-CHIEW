@@ -911,15 +911,27 @@
     "500 Mata Tajam|Merah": "410aa38aa1876e38c87e244f2a0dd7c6",
     "509 Mata Serong|Hitam": "7bd639abde0d147f8cbfdf43e681fdc5",
     "509 Mata Serong|Biru": "8862dd5ed65a29030f7982f633b419bb",
-    "509 Mata Serong|Merah": "3da7aa6c60892cb3e2785b94b79683ca"
+    "509 Mata Serong|Merah": "3da7aa6c60892cb3e2785b94b79683ca",
+    "70 Mata Tajam": "8e0e7742de26c4d7ff15dd434fff33f1",
+    "70 Mata Tajam|Hitam": "8e0e7742de26c4d7ff15dd434fff33f1",
+    "70 Mata Tajam|Biru": "1ed9dadc7b86661c4e1a6d529a4c4a95",
+    "70 Mata Tajam|Merah": "0db9bc3fdd88b6a69214b9d1624b8515",
+    "90 Mata Serong": "0af56bacb18efff784b0cd3a28dbddbc",
+    "90 Mata Serong|Hitam": "0af56bacb18efff784b0cd3a28dbddbc",
+    "90 Mata Serong|Biru": "bdf000f62011abe5883ecfd3835a6724",
+    "90 Mata Serong|Merah": "1b0023ad34e46e9ac451462274233004"
    },
    "od": {
     "500 Mata Tajam": "Marker papan putih Artline 500, mata tajam (bullet)\nTebal garisan 2.0 mm\nWarna pekat dan mudah dipadam, dakwat pigmen\nBoleh diisi semula, badan aluminium",
-    "509 Mata Serong": "Marker papan putih Artline 509, mata serong (chisel)\nTebal garisan 2.0 – 5.0 mm\nWarna pekat dan mudah dipadam, dakwat pigmen\nBoleh diisi semula, badan aluminium"
+    "509 Mata Serong": "Marker papan putih Artline 509, mata serong (chisel)\nTebal garisan 2.0 – 5.0 mm\nWarna pekat dan mudah dipadam, dakwat pigmen\nBoleh diisi semula, badan aluminium",
+    "70 Mata Tajam": "Marker kekal Artline 70, mata tajam (bullet)\nTebal garisan 1.5 mm\nSesuai untuk permukaan berliang dan tidak berliang: kadbod, kayu, keluli, kaca\nBebas xylene, badan aluminium",
+    "90 Mata Serong": "Marker kekal Artline 90, mata serong (chisel)\nTebal garisan 2.0 – 5.0 mm\nUntuk penandaan am pada kertas, kadbod, kayu, plastik, kaca dan keluli\nBebas xylene, badan aluminium"
    },
    "ode": {
     "500 Mata Tajam": "Artline 500 whiteboard marker, bullet tip\nWriting width 2.0 mm\nDense colour, easily erasable, pigment ink\nRefillable, aluminium barrel",
-    "509 Mata Serong": "Artline 509 whiteboard marker, chisel tip\nWriting width 2.0 – 5.0 mm\nDense colour, easily erasable, pigment ink\nRefillable, aluminium barrel"
+    "509 Mata Serong": "Artline 509 whiteboard marker, chisel tip\nWriting width 2.0 – 5.0 mm\nDense colour, easily erasable, pigment ink\nRefillable, aluminium barrel",
+    "70 Mata Tajam": "Artline 70 permanent marker, bullet tip\nLine width 1.5 mm\nFor porous and non-porous surfaces: cardboard, wood, steel, glass\nXylene free, aluminium barrel",
+    "90 Mata Serong": "Artline 90 permanent marker, chisel tip\nLine width 2.0 – 5.0 mm\nFor general marking on paper, cardboard, wood, plastic, glass and steel\nXylene free, aluminium barrel"
    }
   },
   "05-02": {
