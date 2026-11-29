@@ -1119,6 +1119,89 @@
    "n": "Artline Stamp Pad",
    "deleted": true,
    "at": 1795921658948
+  },
+  "06-01": {
+   "n": "Sampul Surat",
+   "ne": "Envelope",
+   "o": [
+    "4\" × 9\"",
+    "4½\" × 9½\"",
+    "6\" × 9\"",
+    "7\" × 10\"",
+    "8\" × 11\"",
+    "9\" × 12\"",
+    "9\" × 14\"",
+    "10\" × 12\"",
+    "10\" × 13\"",
+    "10\" × 15\"",
+    "12\" × 16\""
+   ],
+   "oen": {},
+   "o2": [
+    "Putih Pcs",
+    "Putih Kotak",
+    "Coklat Pcs",
+    "Coklat Kotak"
+   ],
+   "o2en": {
+    "Putih Pcs": "White (per pc)",
+    "Putih Kotak": "White (per box)",
+    "Coklat Pcs": "Brown (per pc)",
+    "Coklat Kotak": "Brown (per box)"
+   },
+   "l1": "Saiz / Size",
+   "l2": "Warna & unit / Colour & unit",
+   "at": 1795935027442
+  },
+  "06-02": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-03": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-04": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-05": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-06": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-07": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-08": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-09": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-10": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
+  },
+  "06-11": {
+   "n": "Sampul Surat",
+   "deleted": true,
+   "at": 1795935027442
   }
  },
  "newitems": {
@@ -1290,17 +1373,7 @@
      "05-17"
     ],
     "sampul": [
-     "06-01",
-     "06-02",
-     "06-03",
-     "06-04",
-     "06-05",
-     "06-06",
-     "06-07",
-     "06-08",
-     "06-09",
-     "06-10",
-     "06-11"
+     "06-01"
     ],
     "pejabat": [
      "07-01",
