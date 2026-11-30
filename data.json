@@ -1637,6 +1637,58 @@
    "d": "Pita kain (cloth tape) W/B, panjang 7 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 7 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
    "at": 1796000000000
+  },
+  "08-09": {
+   "n": "Glue Stick",
+   "ne": "Glue Stick",
+   "o": [
+    "Artline 8g",
+    "Artline 25g",
+    "Artline 40g",
+    "Unicorn 9g",
+    "Unicorn 21g",
+    "Unicorn 36g"
+   ],
+   "oen": {
+    "Artline 8g": "Artline 8g",
+    "Artline 25g": "Artline 25g",
+    "Artline 40g": "Artline 40g",
+    "Unicorn 9g": "Unicorn 9g",
+    "Unicorn 21g": "Unicorn 21g",
+    "Unicorn 36g": "Unicorn 36g"
+   },
+   "l1": "Jenama & Saiz",
+   "oimg": {
+    "Artline 8g": "d3628796b8e694cf7cc7c694f27c42a8",
+    "Artline 25g": "592f544ed407df2b26b7be26344a914a",
+    "Artline 40g": "a52229b9b7d9b41e6809362fb9a95b3d",
+    "Unicorn 9g": "abb337c2d0daf40bc6b2b00547ae78fc",
+    "Unicorn 21g": "d45bdc85ef7854f963cb16484ffd7fba",
+    "Unicorn 36g": "df4f8444e79910aed1eb69524e0c1150"
+   },
+   "ob": {
+    "Artline 8g": "4974052845642",
+    "Artline 40g": "4974052845666",
+    "Unicorn 21g": "9557368061026",
+    "Unicorn 36g": "9557368061057"
+   },
+   "od": {
+    "Artline 8g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
+    "Artline 25g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
+    "Artline 40g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
+    "Unicorn 9g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
+    "Unicorn 21g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
+    "Unicorn 36g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar"
+   },
+   "ode": {
+    "Artline 8g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
+    "Artline 25g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
+    "Artline 40g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
+    "Unicorn 9g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
+    "Unicorn 21g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
+    "Unicorn 36g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos"
+   },
+   "at": 1796000000000
   }
  },
  "newitems": {
