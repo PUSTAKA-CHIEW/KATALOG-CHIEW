@@ -1424,6 +1424,36 @@
    "n": "Sampul Surat",
    "deleted": true,
    "at": 1795935027442
+  },
+  "05-11": {
+   "n": "Refill Stamp Pad",
+   "ne": "Stamp Pad Refill Ink",
+   "br": "Artline",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Merah"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red"
+   },
+   "oimg": {
+    "Hitam": "673f6394322bfbc01b27f7f4de694bfb",
+    "Merah": "f3715f34f681979a68fe2f55ab8c626d",
+    "Biru": "48b194614eb39d6a66b90ca54c7c8a61"
+   },
+   "od": {
+    "Hitam": "Dakwat isi semula Artline ESA-2N untuk stamp pad, 50 ml\nDakwat celup berasaskan air, sesuai untuk semua stamp pad Artline (EHJ)\nTitiskan sedikit pada pad bila cap mula pudar",
+    "Merah": "Dakwat isi semula Artline ESA-2N untuk stamp pad, 50 ml\nDakwat celup berasaskan air, sesuai untuk semua stamp pad Artline (EHJ)\nTitiskan sedikit pada pad bila cap mula pudar",
+    "Biru": "Dakwat isi semula Artline ESA-2N untuk stamp pad, 50 ml\nDakwat celup berasaskan air, sesuai untuk semua stamp pad Artline (EHJ)\nTitiskan sedikit pada pad bila cap mula pudar"
+   },
+   "ode": {
+    "Hitam": "Artline ESA-2N stamp pad refill ink, 50 ml\nWater-based dye ink, suits all Artline stamp pads (EHJ)\nAdd a few drops to the pad when impressions start to fade",
+    "Merah": "Artline ESA-2N stamp pad refill ink, 50 ml\nWater-based dye ink, suits all Artline stamp pads (EHJ)\nAdd a few drops to the pad when impressions start to fade",
+    "Biru": "Artline ESA-2N stamp pad refill ink, 50 ml\nWater-based dye ink, suits all Artline stamp pads (EHJ)\nAdd a few drops to the pad when impressions start to fade"
+   }
   }
  },
  "newitems": {
