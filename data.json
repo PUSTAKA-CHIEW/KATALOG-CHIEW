@@ -1454,6 +1454,189 @@
     "Merah": "Artline ESA-2N stamp pad refill ink, 50 ml\nWater-based dye ink, suits all Artline stamp pads (EHJ)\nAdd a few drops to the pad when impressions start to fade",
     "Biru": "Artline ESA-2N stamp pad refill ink, 50 ml\nWater-based dye ink, suits all Artline stamp pads (EHJ)\nAdd a few drops to the pad when impressions start to fade"
    }
+  },
+  "10-01": {
+   "n": "Selotape",
+   "ne": "Sellotape",
+   "br": "Loytape",
+   "o": [
+    "12mm",
+    "18mm",
+    "24mm"
+   ],
+   "l1": "Lebar",
+   "o2": [
+    "40m",
+    "15m"
+   ],
+   "l2": "Panjang",
+   "o2en": {
+    "40m": "40m",
+    "15m": "15m"
+   },
+   "oc": {
+    "12mm|40m": "9556104025766",
+    "12mm|15m": "9556104035093",
+    "18mm|40m": "9556104025797",
+    "18mm|15m": "9556104035109",
+    "24mm|40m": "9556104025827",
+    "24mm|15m": "9556104035116"
+   },
+   "d": "Pita selulosa Loytape, jernih dan mudah dikoyak dengan tangan\nFilem selulosa daripada pulpa kayu, gam getah yang melekat pada kebanyakan permukaan\nSesuai untuk balut hadiah, tutup beg plastik, kotak kecil dan kerja pejabat harian",
+   "de": "Loytape cellulose tape, clear and easy to tear by hand\nCellulose film made from wood pulp with a rubber adhesive that sticks to most surfaces\nFor gift wrapping, sealing plastic bags, small boxes and everyday office use",
+   "at": 1796000000000
+  },
+  "10-02": {
+   "n": "Double Side Tape",
+   "ne": "Double-Sided Tape",
+   "o": [
+    "ESI 12mm × 10y",
+    "ESI 18mm × 10y",
+    "ESI 24mm × 10y",
+    "YK 6mm × 8m",
+    "YK 36mm × 8m",
+    "YK 48mm × 8m",
+    "Okada 48mm"
+   ],
+   "oen": {
+    "ESI 12mm × 10y": "ESI 12mm × 10y",
+    "ESI 18mm × 10y": "ESI 18mm × 10y",
+    "ESI 24mm × 10y": "ESI 24mm × 10y",
+    "YK 6mm × 8m": "YK 6mm × 8m",
+    "YK 36mm × 8m": "YK 36mm × 8m",
+    "YK 48mm × 8m": "YK 48mm × 8m",
+    "Okada 48mm": "Okada 48mm"
+   },
+   "ob": {
+    "ESI 12mm × 10y": "9556030110123",
+    "ESI 18mm × 10y": "9556030110185",
+    "ESI 24mm × 10y": "9556030110246",
+    "YK 6mm × 8m": "9504",
+    "YK 36mm × 8m": "DST-36M8",
+    "YK 48mm × 8m": "DST-48M8",
+    "Okada 48mm": "91115"
+   },
+   "l1": "Jenama & Saiz",
+   "d": "Pita dua muka jenis tisu, gam pada kedua-dua belah\nKoyak kertas pelapik putih, kemudian tampal\nSesuai untuk lekat kertas, poster, kad dan kerja kraf",
+   "de": "Double-sided tissue tape with adhesive on both sides\nPeel off the white liner, then stick\nFor paper, posters, cards and craft work",
+   "at": 1796000000000
+  },
+  "10-03": {
+   "n": "Masking Tape",
+   "ne": "Masking Tape",
+   "br": "YK Visko",
+   "o": [
+    "12mm × 18y",
+    "18mm × 18y",
+    "24mm × 18y",
+    "36mm × 18y",
+    "48mm × 18y",
+    "60mm × 18y",
+    "72mm × 18y"
+   ],
+   "oen": {
+    "12mm × 18y": "12mm × 18y",
+    "18mm × 18y": "18mm × 18y",
+    "24mm × 18y": "24mm × 18y",
+    "36mm × 18y": "36mm × 18y",
+    "48mm × 18y": "48mm × 18y",
+    "60mm × 18y": "60mm × 18y",
+    "72mm × 18y": "72mm × 18y"
+   },
+   "ob": {
+    "12mm × 18y": "OMT-1218",
+    "18mm × 18y": "OMT-1818",
+    "24mm × 18y": "OMT-2418",
+    "36mm × 18y": "OMT-3618",
+    "48mm × 18y": "OMT-4818",
+    "60mm × 18y": "OMT-6018",
+    "72mm × 18y": "OMT-7218"
+   },
+   "l1": "Saiz",
+   "d": "Pita kertas krep, mudah dikoyak dengan tangan dan boleh ditulis\nSenang ditanggalkan, sesuai untuk label, lekatan sementara dan tepi cat\nPanjang 18 ela setiap gulung",
+   "de": "Crepe paper tape, tears easily by hand and can be written on\nRemoves easily; for labelling, temporary holding and paint edges\n18 yards per roll",
+   "at": 1796000000000
+  },
+  "10-05": {
+   "br": "W/B",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Kuning",
+    "Merah",
+    "Hijau"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red",
+    "Kuning": "Yellow",
+    "Hijau": "Green"
+   },
+   "ob": {
+    "Hitam": "9551001130155",
+    "Biru": "9551001130209",
+    "Kuning": "9551001130254",
+    "Merah": "9551001130308",
+    "Hijau": "9551001130353"
+   },
+   "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
+   "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
+   "at": 1796000000000
+  },
+  "10-06": {
+   "br": "W/B",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Kuning",
+    "Merah",
+    "Hijau"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red",
+    "Kuning": "Yellow",
+    "Hijau": "Green"
+   },
+   "ob": {
+    "Hitam": "9551001130162",
+    "Biru": "9551001130216",
+    "Kuning": "9551001130261",
+    "Merah": "9551001130315",
+    "Hijau": "9551001130360"
+   },
+   "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
+   "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
+   "at": 1796000000000
+  },
+  "10-07": {
+   "br": "W/B",
+   "o": [
+    "Hitam",
+    "Biru",
+    "Kuning",
+    "Merah",
+    "Hijau"
+   ],
+   "oen": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red",
+    "Kuning": "Yellow",
+    "Hijau": "Green"
+   },
+   "ob": {
+    "Hitam": "9551001130179",
+    "Biru": "9551001130223",
+    "Kuning": "9551001130278",
+    "Merah": "9551001130322",
+    "Hijau": "9551001130377"
+   },
+   "d": "Pita kain (cloth tape) W/B, panjang 7 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
+   "de": "W/B cloth binding tape, 7 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
+   "at": 1796000000000
   }
  },
  "newitems": {
