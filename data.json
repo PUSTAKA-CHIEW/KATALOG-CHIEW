@@ -1689,6 +1689,72 @@
     "Unicorn 36g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos"
    },
    "at": 1796000000000
+  },
+  "04-01": {
+   "n": "Laminat Film",
+   "ne": "Laminating Film",
+   "o": [
+    "Adoro 54 × 86 mm",
+    "Adoro 60 × 90 mm",
+    "Adoro 65 × 95 mm",
+    "Hata 65 × 95 mm",
+    "Adoro 70 × 100 mm",
+    "Adoro 75 × 110 mm",
+    "Adoro A5 (154 × 216 mm)",
+    "Adoro B5 (188 × 263 mm)",
+    "ProMaster A4 (220 × 310 mm)",
+    "ProMaster A3 (307 × 430 mm)"
+   ],
+   "oen": {
+    "Adoro 54 × 86 mm": "Adoro 54 × 86 mm",
+    "Adoro 60 × 90 mm": "Adoro 60 × 90 mm",
+    "Adoro 65 × 95 mm": "Adoro 65 × 95 mm",
+    "Hata 65 × 95 mm": "Hata 65 × 95 mm",
+    "Adoro 70 × 100 mm": "Adoro 70 × 100 mm",
+    "Adoro 75 × 110 mm": "Adoro 75 × 110 mm",
+    "Adoro A5 (154 × 216 mm)": "Adoro A5 (154 × 216 mm)",
+    "Adoro B5 (188 × 263 mm)": "Adoro B5 (188 × 263 mm)",
+    "ProMaster A4 (220 × 310 mm)": "ProMaster A4 (220 × 310 mm)",
+    "ProMaster A3 (307 × 430 mm)": "ProMaster A3 (307 × 430 mm)"
+   },
+   "l1": "Jenama & Saiz",
+   "ob": {
+    "Adoro 54 × 86 mm": "9556936012118",
+    "Adoro 60 × 90 mm": "9556936012125",
+    "Adoro 65 × 95 mm": "9556936012132",
+    "Hata 65 × 95 mm": "9556936003598",
+    "Adoro 70 × 100 mm": "9556936012149",
+    "Adoro 75 × 110 mm": "9556936012156",
+    "Adoro A5 (154 × 216 mm)": "9556936012217",
+    "Adoro B5 (188 × 263 mm)": "9556936012194"
+   },
+   "od": {
+    "Adoro 54 × 86 mm": "Saiz kad ID / kad matrik\nKetebalan 150 mic, 100 keping sekotak",
+    "Adoro 60 × 90 mm": "Saiz kad pekerja\nKetebalan 150 mic, 100 keping sekotak",
+    "Adoro 65 × 95 mm": "Saiz kad nama / kad pengenalan\nKetebalan 150 mic, 100 keping sekotak",
+    "Hata 65 × 95 mm": "Saiz kad nama / kad pengenalan, buatan Korea\nKetebalan 150 mic, 100 keping sekotak",
+    "Adoro 70 × 100 mm": "Saiz kad dan sijil kecil\nKetebalan 150 mic, 100 keping sekotak",
+    "Adoro 75 × 110 mm": "Saiz kad dan sijil kecil\nKetebalan 150 mic, 100 keping sekotak",
+    "Adoro A5 (154 × 216 mm)": "Saiz A5\nKetebalan 100 mic, 100 keping sekotak",
+    "Adoro B5 (188 × 263 mm)": "Saiz B5\nKetebalan 100 mic, 100 keping sekotak",
+    "ProMaster A4 (220 × 310 mm)": "Saiz A4, bahan BOPET/EVA, 2 × 100 mikron\nKetebalan 100 mic, 100 keping sekotak",
+    "ProMaster A3 (307 × 430 mm)": "Saiz A3, bahan BOPET/EVA, 2 × 100 mikron\nKetebalan 100 mic, 100 keping sekotak"
+   },
+   "ode": {
+    "Adoro 54 × 86 mm": "ID card size\nThickness 150 mic, 100 pieces per box",
+    "Adoro 60 × 90 mm": "Staff card size\nThickness 150 mic, 100 pieces per box",
+    "Adoro 65 × 95 mm": "Name card / ID size\nThickness 150 mic, 100 pieces per box",
+    "Hata 65 × 95 mm": "Name card / ID size, made in Korea\nThickness 150 mic, 100 pieces per box",
+    "Adoro 70 × 100 mm": "Small card and certificate size\nThickness 150 mic, 100 pieces per box",
+    "Adoro 75 × 110 mm": "Small card and certificate size\nThickness 150 mic, 100 pieces per box",
+    "Adoro A5 (154 × 216 mm)": "A5 size\nThickness 100 mic, 100 pieces per box",
+    "Adoro B5 (188 × 263 mm)": "B5 size\nThickness 100 mic, 100 pieces per box",
+    "ProMaster A4 (220 × 310 mm)": "A4 size, BOPET/EVA, 2 × 100 micron\nThickness 100 mic, 100 pieces per box",
+    "ProMaster A3 (307 × 430 mm)": "A3 size, BOPET/EVA, 2 × 100 micron\nThickness 100 mic, 100 pieces per box"
+   },
+   "d": "Filem laminat (laminating pouch) untuk dokumen, kad dan gambar\nMelindungi daripada air, kotoran dan lusuh\n100 keping sekotak",
+   "de": "Laminating film (pouches) for documents, cards and photos\nProtects against water, dirt and wear\n100 pieces per box",
+   "at": 1796100000000
   }
  },
  "newitems": {
