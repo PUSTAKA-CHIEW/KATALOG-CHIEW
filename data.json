@@ -113,6 +113,10 @@
   },
   "06-07": {
    "asset": "43fbedc882c082a05ad41da7b873ebb3"
+  },
+  "09-06": {
+   "asset": "98220a621a2bea4b1e4e0a3b1a6ec58f",
+   "at": 1796120700000
   }
  },
  "items": {
@@ -1808,7 +1812,10 @@
    "bc": "9555017330509",
    "d": "Pocket file kertas berwarna\n144 keping sekotak",
    "de": "Coloured paper pocket file\n144 pieces per box",
-   "at": 1796120617659
+   "at": 1796120617659,
+   "gal": [
+    "6680e7ca816d9392e570cb31384dafa8"
+   ]
   }
  },
  "newitems": {
