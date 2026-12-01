@@ -1750,7 +1750,16 @@
    },
    "d": "Filem laminat (laminating pouch) untuk dokumen, kad dan gambar\nMelindungi daripada air, kotoran dan lusuh\n100 keping sekotak",
    "de": "Laminating film (pouches) for documents, cards and photos\nProtects against water, dirt and wear\n100 pieces per box",
-   "at": 1796100000000
+   "at": 1796100000000,
+   "oimg": {
+    "Adoro B5 (188 × 263 mm)": "b050149cef57e52cffb96850eec55edb",
+    "Adoro A5 (154 × 216 mm)": "530c27202636bd06ab4b15f02090a6da",
+    "Adoro 75 × 110 mm": "5df792533337b8b7bf78e79c64a8fe28",
+    "Adoro 70 × 100 mm": "8065f777a1099590dfcc68e069ba5337",
+    "Adoro 65 × 95 mm": "2fe69675ee694c1a038990294c21a2e8",
+    "Adoro 60 × 90 mm": "7e6799f92c4b7994134a2b58e14c8ce1",
+    "Adoro 54 × 86 mm": "b5823bf2e089cfd4e9922b52b0bf0d8d"
+   }
   }
  },
  "newitems": {
