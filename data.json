@@ -1786,6 +1786,29 @@
    ],
    "at": 1796119817655,
    "br": "AE STAMP"
+  },
+  "09-06": {
+   "n": "Pocket File 603",
+   "ne": "Pocket File 603",
+   "br": "LION",
+   "o": [
+    "Kuning",
+    "Oren",
+    "Biru",
+    "Hijau",
+    "Merah Jambu"
+   ],
+   "oen": {
+    "Kuning": "Yellow",
+    "Oren": "Orange",
+    "Biru": "Blue",
+    "Hijau": "Green",
+    "Merah Jambu": "Pink"
+   },
+   "bc": "9555017330509",
+   "d": "Pocket file kertas berwarna\n144 keping sekotak",
+   "de": "Coloured paper pocket file\n144 pieces per box",
+   "at": 1796120617659
   }
  },
  "newitems": {
