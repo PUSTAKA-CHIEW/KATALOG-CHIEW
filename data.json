@@ -1826,6 +1826,14 @@
     "Pcs": "Pcs",
     "Kotak (144 pcs)": "Box (144 pcs)"
    }
+  },
+  "02-14": {
+   "n": "Kertas Graf",
+   "o": [
+    "Rim"
+   ],
+   "at": 1796121372859,
+   "br": "UNI PAPER"
   }
  },
  "newitems": {
