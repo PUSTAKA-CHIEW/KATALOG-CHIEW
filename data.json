@@ -299,10 +299,12 @@
     "R24 (23 mm)",
     "R30 (29 mm)"
    ],
+   "at": 1796119802661,
    "oimg": {
     "R24 (23 mm)": "1198ac1420159a6bcf0d96eb2edfd308",
     "R30 (29 mm)": "cbf6abc0efd8bab22325be1fe31a427a"
-   }
+   },
+   "br": "AE STAMP"
   },
   "09-12": {
    "hidden": true,
