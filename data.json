@@ -1737,8 +1737,8 @@
     "Adoro 75 × 110 mm": "Saiz kad dan sijil kecil\nKetebalan 150 mic, 100 keping sekotak",
     "Adoro A5 (154 × 216 mm)": "Saiz A5\nKetebalan 100 mic, 100 keping sekotak",
     "Adoro B5 (188 × 263 mm)": "Saiz B5\nKetebalan 100 mic, 100 keping sekotak",
-    "ProMaster A4 (220 × 310 mm)": "Saiz A4, bahan BOPET/EVA, 2 × 100 mikron\nKetebalan 100 mic, 100 keping sekotak",
-    "ProMaster A3 (307 × 430 mm)": "Saiz A3, bahan BOPET/EVA, 2 × 100 mikron\nKetebalan 100 mic, 100 keping sekotak"
+    "ProMaster A4 (220 × 310 mm)": "Saiz A4, bahan BOPET/EVA\nKetebalan 100 mic setiap sisi (jumlah 200 mic), 100 keping sekotak",
+    "ProMaster A3 (307 × 430 mm)": "Saiz A3, bahan BOPET/EVA\nKetebalan 100 mic setiap sisi (jumlah 200 mic), 100 keping sekotak"
    },
    "ode": {
     "Adoro 54 × 86 mm": "ID card size\nThickness 150 mic, 100 pieces per box",
@@ -1749,8 +1749,8 @@
     "Adoro 75 × 110 mm": "Small card and certificate size\nThickness 150 mic, 100 pieces per box",
     "Adoro A5 (154 × 216 mm)": "A5 size\nThickness 100 mic, 100 pieces per box",
     "Adoro B5 (188 × 263 mm)": "B5 size\nThickness 100 mic, 100 pieces per box",
-    "ProMaster A4 (220 × 310 mm)": "A4 size, BOPET/EVA, 2 × 100 micron\nThickness 100 mic, 100 pieces per box",
-    "ProMaster A3 (307 × 430 mm)": "A3 size, BOPET/EVA, 2 × 100 micron\nThickness 100 mic, 100 pieces per box"
+    "ProMaster A4 (220 × 310 mm)": "A4 size, BOPET/EVA\nThickness 100 mic per side (200 mic total), 100 pieces per box",
+    "ProMaster A3 (307 × 430 mm)": "A3 size, BOPET/EVA\nThickness 100 mic per side (200 mic total), 100 pieces per box"
    },
    "d": "Filem laminat (laminating pouch) untuk dokumen, kad dan gambar\nMelindungi daripada air, kotoran dan lusuh\n100 keping sekotak",
    "de": "Laminating film (pouches) for documents, cards and photos\nProtects against water, dirt and wear\n100 pieces per box",
