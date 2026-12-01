@@ -1810,12 +1810,22 @@
     "Merah Jambu": "Pink"
    },
    "bc": "9555017330509",
-   "d": "Pocket file kertas berwarna\n144 keping sekotak",
-   "de": "Coloured paper pocket file\n144 pieces per box",
+   "d": "Pocket file kertas berwarna\n1 kotak = 144 pcs",
+   "de": "Coloured paper pocket file\n1 box = 144 pcs",
    "at": 1796120617659,
    "gal": [
     "6680e7ca816d9392e570cb31384dafa8"
-   ]
+   ],
+   "l1": "Warna",
+   "o2": [
+    "Pcs",
+    "Kotak (144 pcs)"
+   ],
+   "l2": "Unit",
+   "o2en": {
+    "Pcs": "Pcs",
+    "Kotak (144 pcs)": "Box (144 pcs)"
+   }
   }
  },
  "newitems": {
