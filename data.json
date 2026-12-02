@@ -2182,14 +2182,20 @@
     "Paper Mate DryLine Ultra Refill (2 pcs)",
     "Plus Whiper MR WH-605",
     "Faber-Castell One Touch + Refill",
-    "Faber-Castell Flexi-Roller + Refill"
+    "Faber-Castell Flexi-Roller + Refill",
+    "Plus Whiper MR Refill",
+    "Faber-Castell Glide",
+    "Faber-Castell Refill 169103 (2 pcs)"
    ],
    "oen": {
     "Paper Mate DryLine Ultra": "Paper Mate DryLine Ultra",
     "Paper Mate DryLine Ultra Refill (2 pcs)": "Paper Mate DryLine Ultra Refill (2 pcs)",
     "Plus Whiper MR WH-605": "Plus Whiper MR WH-605",
     "Faber-Castell One Touch + Refill": "Faber-Castell One Touch + Refill",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller + Refill"
+    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller + Refill",
+    "Plus Whiper MR Refill": "Plus Whiper MR Refill",
+    "Faber-Castell Glide": "Faber-Castell Glide",
+    "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell Refill 169103 (2 pcs)"
    },
    "ob": {
     "Paper Mate DryLine Ultra": "9555125626921",
@@ -2203,14 +2209,20 @@
     "Paper Mate DryLine Ultra Refill (2 pcs)": "Refill correction tape Paper Mate DryLine Ultra, 5mm × 6m, 2 biji sepek",
     "Plus Whiper MR WH-605": "Correction tape Plus Whiper MR WH-605, 5mm × 6m\nKepala roller kecil, boleh tarik atau tolak (2 hala)\nBoleh diisi semula",
     "Faber-Castell One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, dengan 1 refill (2 × 6m)\nTekan untuk guna, tekan untuk simpan",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, dengan refill\nPanduan roller untuk pembetulan yang tepat"
+    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, dengan refill\nPanduan roller untuk pembetulan yang tepat",
+    "Plus Whiper MR Refill": "Refill correction tape Plus, 5mm × 6m\nAntibakteria (SIAA, ISO 22196)\nUntuk Plus Whiper MR WH-605",
+    "Faber-Castell Glide": "Faber-Castell Glide correction tape, 5mm × 6m\nBoleh diisi semula, mudah dan cepat ditukar",
+    "Faber-Castell Refill 169103 (2 pcs)": "Refill correction tape Faber-Castell 169103, 2 biji sepek"
    },
    "ode": {
     "Paper Mate DryLine Ultra": "Paper Mate DryLine Ultra correction tape, 5mm × 6m\nEasy to refill (refill sold separately)",
     "Paper Mate DryLine Ultra Refill (2 pcs)": "Paper Mate DryLine Ultra correction tape refill, 5mm × 6m, 2 per pack",
     "Plus Whiper MR WH-605": "Plus Whiper MR WH-605 correction tape, 5mm × 6m\nMini roller head, pull or push (2-way)\nRefillable",
     "Faber-Castell One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, with 1 refill (2 × 6m)\nPush to use, press to retract",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, with refill\nRoller guide for precise correction"
+    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, with refill\nRoller guide for precise correction",
+    "Plus Whiper MR Refill": "Plus correction tape refill, 5mm × 6m\nAntibacterial (SIAA, ISO 22196)\nFor Plus Whiper MR WH-605",
+    "Faber-Castell Glide": "Faber-Castell Glide correction tape, 5mm × 6m\nRefillable, quick and easy to refill",
+    "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell 169103 correction tape refill, 2 per pack"
    }
   }
  },
