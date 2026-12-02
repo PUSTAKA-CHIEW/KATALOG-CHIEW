@@ -1440,7 +1440,7 @@
     "Pek (100 keping)",
     "Kotak (1000 keping)"
    ],
-   "at": 1796178128993,
+   "at": 1796187969884,
    "ne": "Library Pocket",
    "gal": [
     "704c88df572320137eb01ae4428c000a"
@@ -1453,6 +1453,7 @@
     "Pek (100 keping)": "Pack (100 pcs)",
     "Kotak (1000 keping)": "Box (1000 pcs)"
    },
+   "br": "LIBRARY POCKET",
    "d": "Library pocket, saiz 86 × 86 mm\nKod B28, 1000 keping sekotak",
    "de": "Library pocket, 86 × 86 mm\nCode B28, 1000 pieces per carton"
   },
