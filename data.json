@@ -2070,6 +2070,63 @@
     "65mm|Pcs": "9556167701751",
     "80mm|Pcs": "9555167701020"
    }
+  },
+  "09-02": {
+   "n": "Lever File",
+   "ne": "Lever Arch File",
+   "br": "ABBA",
+   "l1": "Saiz",
+   "o": [
+    "2 inci",
+    "3 inci"
+   ],
+   "oen": {
+    "2 inci": "2 inch",
+    "3 inci": "3 inch"
+   },
+   "ob": {
+    "2 inci": "9557225101476",
+    "3 inci": "9557225100066"
+   },
+   "od": {
+    "2 inci": "Lever file ABBA hitam, 2 inci, model 406 Silver\nMekanisme Extra Strong, kulit kalis air",
+    "3 inci": "Lever file ABBA hitam, 3 inci, model 404 Silver\nMekanisme Extra Strong, kulit kalis air"
+   },
+   "ode": {
+    "2 inci": "ABBA black lever arch file, 2 inch, model 406 Silver\nExtra Strong mechanism, water resistant cover",
+    "3 inci": "ABBA black lever arch file, 3 inch, model 404 Silver\nExtra Strong mechanism, water resistant cover"
+   }
+  },
+  "09-03": {
+   "br": "LION",
+   "bc": "9555017600060",
+   "d": "Voucher file 3 inci, model AFV401\nLion File",
+   "de": "3 inch voucher file, model AFV401\nLion File"
+  },
+  "09-14": {
+   "n": "Sheet Protector",
+   "ne": "Sheet Protector",
+   "l1": "Jenama",
+   "o": [
+    "Lion File (100 pcs)",
+    "CBE (10 pcs)"
+   ],
+   "oen": {
+    "Lion File (100 pcs)": "Lion File (100 pcs)",
+    "CBE (10 pcs)": "CBE (10 pcs)"
+   },
+   "ob": {
+    "Lion File (100 pcs)": "9555017271116",
+    "CBE (10 pcs)": "9556655113059"
+   },
+   "od": {
+    "Lion File (100 pcs)": "Sheet protector A4 / Letter, 100 keping sekotak\n11 lubang, muat binder 2, 3 dan 4 cincin\nPP jernih, tahan lama, tidak koyak dan tidak melekat\nRefill untuk clear holder Lion 402A & 403A",
+    "CBE (10 pcs)": "Sheet protector A4, 10 keping sepek, kod 305A\n11 lubang, muat binder 2, 3 dan 4 cincin\nRefill untuk clear holder CBE 402A & 403A"
+   },
+   "ode": {
+    "Lion File (100 pcs)": "A4 / Letter sheet protectors, 100 pcs per box\n11 holes, fits 2, 3 and 4 ring binders\nClear PP, durable, tear-proof and non-sticky\nRefill for Lion clear holder 402A & 403A",
+    "CBE (10 pcs)": "A4 sheet protectors, 10 pcs per pack, code 305A\n11 holes, fits 2, 3 and 4 ring binders\nRefill for CBE clear holder 402A & 403A"
+   }
   }
  },
  "newitems": {
