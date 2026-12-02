@@ -118,6 +118,10 @@
   "07-04": {
    "asset": "18811c76f9694f4f6672fae14d785b22",
    "at": 1796181000000
+  },
+  "02-14": {
+   "asset": "74e4b467adbd1c611af2aad4c9618a74",
+   "at": 1796188686746
   }
  },
  "items": {
@@ -1873,10 +1877,31 @@
   "02-14": {
    "n": "Kertas Graf",
    "o": [
-    "Rim"
+    "A4 (48 helai)",
+    "A3 (20 helai)"
    ],
    "at": 1796121372859,
-   "br": "UNI PAPER"
+   "br": "UNI PAPER",
+   "oen": {
+    "A4 (48 helai)": "A4 (48 sheets)",
+    "A3 (20 helai)": "A3 (20 sheets)"
+   },
+   "oimg": {
+    "A4 (48 helai)": "74e4b467adbd1c611af2aad4c9618a74",
+    "A3 (20 helai)": "1500584b1ea99b49298a91d1c809d098"
+   },
+   "ob": {
+    "A4 (48 helai)": "9557950048299",
+    "A3 (20 helai)": "9557950040279"
+   },
+   "od": {
+    "A4 (48 helai)": "Kertas graf A4 (210 × 297 mm), petak 2 mm, 48 helai\nKod S-35",
+    "A3 (20 helai)": "Kertas graf A3, petak 1 mm dan 2 mm (40 × 24 cm), 20 helai\nKod S-27"
+   },
+   "ode": {
+    "A4 (48 helai)": "A4 graph paper (210 × 297 mm), 2 mm squares, 48 sheets\nCode S-35",
+    "A3 (20 helai)": "A3 graph sheet, 1 mm and 2 mm squares (40 × 24 cm), 20 sheets\nCode S-27"
+   }
   },
   "08-14": {
    "n": "Pen Basah",
