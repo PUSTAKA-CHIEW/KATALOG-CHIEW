@@ -2127,6 +2127,26 @@
     "Lion File (100 pcs)": "A4 / Letter sheet protectors, 100 pcs per box\n11 holes, fits 2, 3 and 4 ring binders\nClear PP, durable, tear-proof and non-sticky\nRefill for Lion clear holder 402A & 403A",
     "CBE (10 pcs)": "A4 sheet protectors, 10 pcs per pack, code 305A\n11 holes, fits 2, 3 and 4 ring binders\nRefill for CBE clear holder 402A & 403A"
    }
+  },
+  "08-19": {
+   "br": "SDI",
+   "l1": "Model",
+   "o": [
+    "0411A Kecil (9mm)",
+    "0426A Besar (18mm)"
+   ],
+   "oen": {
+    "0411A Kecil (9mm)": "0411A Small (9mm)",
+    "0426A Besar (18mm)": "0426A Large (18mm)"
+   },
+   "od": {
+    "0411A Kecil (9mm)": "Cutter SDI 0411A, saiz kecil\nMata pisau snap-off 9mm (9 × 80 mm)\nKunci mata pisau manual, selamat semasa memotong",
+    "0426A Besar (18mm)": "Cutter SDI 0426A, saiz besar\nMata pisau snap-off 18mm (18 × 100 mm)\nKunci mata pisau manual, sesuai untuk kerja lebih berat"
+   },
+   "ode": {
+    "0411A Kecil (9mm)": "SDI 0411A cutter, small\n9mm snap-off blade (9 × 80 mm)\nManual blade lock for safe cutting",
+    "0426A Besar (18mm)": "SDI 0426A cutter, large\n18mm snap-off blade (18 × 100 mm)\nManual blade lock, for heavier cutting"
+   }
   }
  },
  "newitems": {
