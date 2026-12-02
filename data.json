@@ -116,7 +116,7 @@
    "at": 1796120700000
   },
   "07-04": {
-   "asset": "3064953c0712a91a2f38d659ed6c3b51",
+   "asset": "fb8be4b4a72aef2cb14fe6f2d850f37c",
    "at": 1796181000000
   }
  },
@@ -867,48 +867,10 @@
   },
   "07-04": {
    "n": "Stapler",
-   "o": [
-    "HD 10",
-    "HD 50",
-    "HD-10TD2 Pastel Blue",
-    "HD-10FL3K",
-    "HD-10D",
-    "HD-10TD Tokyo Design"
-   ],
    "at": 1796182079627,
    "br": "Max",
-   "oen": {
-    "HD 10": "HD 10",
-    "HD 50": "HD 50",
-    "HD-10TD2 Pastel Blue": "HD-10TD2 Pastel Blue",
-    "HD-10FL3K": "HD-10FL3K",
-    "HD-10D": "HD-10D",
-    "HD-10TD Tokyo Design": "HD-10TD Tokyo Design"
-   },
-   "ob": {
-    "HD-10TD2 Pastel Blue": "4902870867959"
-   },
-   "od": {
-    "HD-10TD2 Pastel Blue": "Stapler Max Tokyo Design, warna biru pastel\nGuna staples No.10-1M\nSaiz 93 × 20 × 41 mm",
-    "HD 10": "Stapler Max HD-10, saiz kecil dan ringan\nGuna staples No.10-1M",
-    "HD-10FL3K": "Stapler Max HD-10FL3K, badan panjang\nGuna staples No.10-1M",
-    "HD-10D": "Stapler Max HD-10D, warna biru\nGuna staples No.10-1M",
-    "HD-10TD Tokyo Design": "Stapler Max HD-10TD Tokyo Design, warna pastel: merah jambu, oren, kuning, hijau, biru, ungu\nGuna staples No.10-1M"
-   },
-   "ode": {
-    "HD-10TD2 Pastel Blue": "Max Tokyo Design stapler, pastel blue\nUses No.10-1M staples\nSize 93 × 20 × 41 mm",
-    "HD 10": "Max HD-10 stapler, small and light\nUses No.10-1M staples",
-    "HD-10FL3K": "Max HD-10FL3K stapler, long body\nUses No.10-1M staples",
-    "HD-10D": "Max HD-10D stapler, blue\nUses No.10-1M staples",
-    "HD-10TD Tokyo Design": "Max HD-10TD Tokyo Design stapler, pastel colours: pink, orange, yellow, green, blue, purple\nUses No.10-1M staples"
-   },
-   "oimg": {
-    "HD 10": "3064953c0712a91a2f38d659ed6c3b51",
-    "HD-10FL3K": "c6000a93bfaac22be0ca75440cf938c3",
-    "HD-10D": "fb8be4b4a72aef2cb14fe6f2d850f37c",
-    "HD-10TD Tokyo Design": "abe2ef78a14c3481bf1a4f730375d102"
-   },
-   "gal": []
+   "d": "Stapler Max, warna biru\nGuna staples No.10",
+   "de": "Max stapler, blue\nUses No.10 staples"
   },
   "07-02": {
    "n": "White Board Duster",
