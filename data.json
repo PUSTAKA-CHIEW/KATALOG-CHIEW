@@ -1404,17 +1404,20 @@
   },
   "06-07": {
    "n": "Library Pocket",
-   "ne": "Library Pocket",
    "o": [
     "Pek (100 keping)",
     "Kotak (1000 keping)"
    ],
+   "at": 1796178110649,
+   "ne": "Library Pocket",
+   "bc": "90134",
+   "oimg": {
+    "Pek (100 keping)": "7160ba6452979799ae681e24eec27473"
+   },
    "oen": {
     "Pek (100 keping)": "Pack (100 pcs)",
     "Kotak (1000 keping)": "Box (1000 pcs)"
    },
-   "bc": "90134",
-   "at": 1795943179454,
    "d": "Library pocket, saiz 86 × 86 mm\nKod B28, 1000 keping sekotak",
    "de": "Library pocket, 86 × 86 mm\nCode B28, 1000 pieces per carton"
   },
