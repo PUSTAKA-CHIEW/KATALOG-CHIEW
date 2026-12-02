@@ -1929,12 +1929,12 @@
    "at": 1796177900000
   },
   "07-06": {
-   "n": "Ubat Stapler Max",
+   "n": "Ubat Stapler",
    "o": [
     "No 10",
     "No 3"
    ],
-   "at": 1796187360198,
+   "at": 1796187409216,
    "gal": [
     "51a7e57411895bff48010e14cc68ede7"
    ],
@@ -1950,6 +1950,7 @@
     "No 10": "Staples Max No.10-1M, 5 mm leg, 1000 staples per box\nFor small staplers (handy)",
     "No 3": "Max No.3-1M Fine (24/6) staples, 6 mm leg length, 1000 staples per box\nFor standard staplers, box size 40 × 69 × 14 mm"
    },
+   "br": "MAX",
    "l2": "Unit",
    "o2": [
     "Pcs",
