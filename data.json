@@ -1320,7 +1320,8 @@
     "8\" × 11\"|Coklat": "E8M8011"
    },
    "ox": [
-    "6\" × 9\"|Putih"
+    "6\" × 9\"|Putih",
+    "6⅜\" × 9\"|Putih"
    ],
    "oimg": {
     "6\" × 9\"|Coklat": "028087fda7557292191b6ff6bf5a08fc",
@@ -1410,7 +1411,10 @@
     "Pek": "Pack",
     "Kotak": "Box"
    },
-   "l3": "Unit"
+   "l3": "Unit",
+   "ox": [
+    "10\" × 12\"|Putih"
+   ]
   },
   "06-05": {
    "n": "Sampul Surat Biru 6\" × 3.5\"",
