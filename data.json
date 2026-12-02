@@ -122,6 +122,10 @@
   "02-14": {
    "asset": "d00c551da71ee9bf2bce3647b45bb2a3",
    "at": 1796188686746
+  },
+  "09-01": {
+   "asset": "1d1d00227223c652d18754d8832e4e07",
+   "at": 1796197283582
   }
  },
  "items": {
@@ -2016,7 +2020,53 @@
     "80mm"
    ],
    "at": 1796189717478,
-   "br": "EASTERN FILE"
+   "br": "EASTERN FILE",
+   "ne": "2D Ring File",
+   "l1": "Saiz",
+   "o2": [
+    "Pcs",
+    "Kotak"
+   ],
+   "o2en": {
+    "Pcs": "Pcs",
+    "Kotak": "Box"
+   },
+   "l2": "Unit",
+   "oimg": {
+    "25mm": "1d1d00227223c652d18754d8832e4e07",
+    "80mm": "254bb9f8be98e20828c35e89aef524ca"
+   },
+   "od": {
+    "25mm": "Fail cincin 2D, kapasiti 25 mm, untuk kertas A4\nModel SA252T, F&1 East-File",
+    "25mm|Kotak": "Fail cincin 2D, kapasiti 25 mm, untuk kertas A4\nModel SA252T, F&1 East-File\n1 kotak = 35 pcs",
+    "40mm": "Fail cincin 2D, kapasiti 40 mm, untuk kertas A4\nModel SA402T, F&1 East-File",
+    "40mm|Kotak": "Fail cincin 2D, kapasiti 40 mm, untuk kertas A4\nModel SA402T, F&1 East-File\n1 kotak = 25 pcs",
+    "50mm": "Fail cincin 2D, kapasiti 50 mm, untuk kertas A4\nModel SA502T, F&1 East-File",
+    "50mm|Kotak": "Fail cincin 2D, kapasiti 50 mm, untuk kertas A4\nModel SA502T, F&1 East-File\n1 kotak = 20 pcs",
+    "65mm": "Fail cincin 2D, kapasiti 65 mm, untuk kertas A4\nModel SA652T, F&1 East-File",
+    "65mm|Kotak": "Fail cincin 2D, kapasiti 65 mm, untuk kertas A4\nModel SA652T, F&1 East-File\n1 kotak = 15 pcs",
+    "80mm": "Fail cincin 2D, kapasiti 80 mm, untuk kertas A4\nModel A802T, 2S East-File",
+    "80mm|Kotak": "Fail cincin 2D, kapasiti 80 mm, untuk kertas A4\nModel A802T, 2S East-File\n1 kotak = 15 pcs"
+   },
+   "ode": {
+    "25mm": "2D ring file, 25 mm capacity, for A4 paper\nModel SA252T, F&1 East-File",
+    "25mm|Kotak": "2D ring file, 25 mm capacity, for A4 paper\nModel SA252T, F&1 East-File\n1 box = 35 pcs",
+    "40mm": "2D ring file, 40 mm capacity, for A4 paper\nModel SA402T, F&1 East-File",
+    "40mm|Kotak": "2D ring file, 40 mm capacity, for A4 paper\nModel SA402T, F&1 East-File\n1 box = 25 pcs",
+    "50mm": "2D ring file, 50 mm capacity, for A4 paper\nModel SA502T, F&1 East-File",
+    "50mm|Kotak": "2D ring file, 50 mm capacity, for A4 paper\nModel SA502T, F&1 East-File\n1 box = 20 pcs",
+    "65mm": "2D ring file, 65 mm capacity, for A4 paper\nModel SA652T, F&1 East-File",
+    "65mm|Kotak": "2D ring file, 65 mm capacity, for A4 paper\nModel SA652T, F&1 East-File\n1 box = 15 pcs",
+    "80mm": "2D ring file, 80 mm capacity, for A4 paper\nModel A802T, 2S East-File",
+    "80mm|Kotak": "2D ring file, 80 mm capacity, for A4 paper\nModel A802T, 2S East-File\n1 box = 15 pcs"
+   },
+   "oc": {
+    "25mm|Pcs": "9555167700870",
+    "40mm|Pcs": "9555167700887",
+    "50mm|Pcs": "9555167700719",
+    "65mm|Pcs": "9556167701751",
+    "80mm|Pcs": "9555167701020"
+   }
   }
  },
  "newitems": {
