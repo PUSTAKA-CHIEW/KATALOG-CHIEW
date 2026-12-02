@@ -114,6 +114,10 @@
   "09-06": {
    "asset": "98220a621a2bea4b1e4e0a3b1a6ec58f",
    "at": 1796120700000
+  },
+  "07-04": {
+   "asset": "a0bd5bb4887aecb02e74370ebce97b59",
+   "at": 1796180000000
   }
  },
  "items": {
@@ -879,11 +883,21 @@
     "HD-10TD2 Pastel Blue": "4902870867959"
    },
    "od": {
-    "HD-10TD2 Pastel Blue": "Stapler Max Tokyo Design, warna biru pastel\nGuna staples No.10-1M\nSaiz 93 × 20 × 41 mm"
+    "HD-10TD2 Pastel Blue": "Stapler Max Tokyo Design, warna biru pastel\nGuna staples No.10-1M\nSaiz 93 × 20 × 41 mm",
+    "HD 10": "Stapler Max HD-10, saiz kecil dan ringan\nGuna staples No.10-1M"
    },
    "ode": {
-    "HD-10TD2 Pastel Blue": "Max Tokyo Design stapler, pastel blue\nUses No.10-1M staples\nSize 93 × 20 × 41 mm"
-   }
+    "HD-10TD2 Pastel Blue": "Max Tokyo Design stapler, pastel blue\nUses No.10-1M staples\nSize 93 × 20 × 41 mm",
+    "HD 10": "Max HD-10 stapler, small and light\nUses No.10-1M staples"
+   },
+   "oimg": {
+    "HD 10": "a0bd5bb4887aecb02e74370ebce97b59"
+   },
+   "gal": [
+    "c6000a93bfaac22be0ca75440cf938c3",
+    "fb8be4b4a72aef2cb14fe6f2d850f37c",
+    "abe2ef78a14c3481bf1a4f730375d102"
+   ]
   },
   "07-02": {
    "n": "White Board Duster",
