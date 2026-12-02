@@ -2072,30 +2072,13 @@
    }
   },
   "09-02": {
-   "n": "Lever File",
-   "ne": "Lever Arch File",
-   "br": "ABBA",
-   "l1": "Saiz",
+   "n": "Lever File Hitam",
    "o": [
     "2 inci",
     "3 inci"
    ],
-   "oen": {
-    "2 inci": "2 inch",
-    "3 inci": "3 inch"
-   },
-   "ob": {
-    "2 inci": "9557225101476",
-    "3 inci": "9557225100066"
-   },
-   "od": {
-    "2 inci": "Lever file ABBA hitam, 2 inci, model 406 Silver\nMekanisme Extra Strong, kulit kalis air",
-    "3 inci": "Lever file ABBA hitam, 3 inci, model 404 Silver\nMekanisme Extra Strong, kulit kalis air"
-   },
-   "ode": {
-    "2 inci": "ABBA black lever arch file, 2 inch, model 406 Silver\nExtra Strong mechanism, water resistant cover",
-    "3 inci": "ABBA black lever arch file, 3 inch, model 404 Silver\nExtra Strong mechanism, water resistant cover"
-   }
+   "at": 1796203803586,
+   "br": "ABBA"
   },
   "09-03": {
    "br": "LION",
