@@ -1374,18 +1374,18 @@
   },
   "06-05": {
    "n": "Sampul Surat Biru 6\" × 3.5\"",
-   "ne": "Blue Envelope 6\" × 3.5\"",
    "o": [
     "Pek (50 keping)",
     "Kotak (500 keping)"
    ],
+   "at": 1796178186336,
+   "ne": "Blue Envelope 6\" × 3.5\"",
+   "bc": "ENVBL6X35",
    "oen": {
     "Pek (50 keping)": "Pack (50 pcs)",
     "Kotak (500 keping)": "Box (500 pcs)"
    },
-   "bc": "ENVBL6X35",
-   "at": 1795943179454,
-   "br": "White Pigeon",
+   "br": "H/J",
    "d": "Sampul surat biru, saiz 6\" × 3½\" (152 × 88 mm)\nKod B6035, 500 keping sekotak",
    "de": "Blue envelope, 6\" × 3½\" (152 × 88 mm)\nCode B6035, 500 pieces per carton"
   },
