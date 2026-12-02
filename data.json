@@ -1963,6 +1963,12 @@
    "oc": {
     "No 3|Pcs": "4902870762179",
     "No 10|Kotak (20 pcs)": "1955678100110"
+   },
+   "o2d": {
+    "Kotak (20 pcs)": "1 kotak = 20 pcs"
+   },
+   "o2de": {
+    "Kotak (20 pcs)": "1 box = 20 pcs"
    }
   }
  },
