@@ -1848,6 +1848,57 @@
    ],
    "at": 1796121372859,
    "br": "UNI PAPER"
+  },
+  "08-14": {
+   "n": "Pen Basah",
+   "ne": "Gel Ink Pen",
+   "br": "Pilot",
+   "o": [
+    "0.5mm",
+    "0.7mm",
+    "1.0mm"
+   ],
+   "l1": "Mata Pen",
+   "oen": {
+    "0.5mm": "0.5mm",
+    "0.7mm": "0.7mm",
+    "1.0mm": "1.0mm"
+   },
+   "o2": [
+    "Hitam",
+    "Biru",
+    "Merah",
+    "Biru Gelap"
+   ],
+   "l2": "Warna",
+   "o2en": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Merah": "Red",
+    "Biru Gelap": "Dark Blue"
+   },
+   "ox": [
+    "0.5mm|Biru Gelap",
+    "1.0mm|Biru",
+    "1.0mm|Merah",
+    "1.0mm|Biru Gelap"
+   ],
+   "oimg": {
+    "1.0mm|Hitam": "216add30e4e812076980ac92c1bb1e8f",
+    "0.5mm|Merah": "41d7ec9568c40a0a333b1d2220361655",
+    "0.5mm|Biru": "6ed829d8938425490ee741d44193c887",
+    "0.5mm|Hitam": "989c7db3afad91a3e3a6772bcb315f30",
+    "0.7mm|Merah": "d880c119a0126e9c9010645dcad6ab5a",
+    "0.7mm|Biru Gelap": "21b67280e75c5e54c6c0bef06e4e5341",
+    "0.7mm|Biru": "88b1c4bc002dca85b32654f6d95c9f62",
+    "0.7mm|Hitam": "7f0ad9f21a2b6c3e32f961ef28822fca",
+    "0.5mm": "989c7db3afad91a3e3a6772bcb315f30",
+    "0.7mm": "7f0ad9f21a2b6c3e32f961ef28822fca",
+    "1.0mm": "216add30e4e812076980ac92c1bb1e8f"
+   },
+   "d": "Pen gel boleh tarik (retractable), tiada penutup yang boleh hilang\nAliran dakwat gel yang lancar, selesa untuk menulis setiap hari\nJarak tulisan yang panjang. Boleh diisi semula dengan refill BLSG2\nSaiz mata pen 0.5 mm, 0.7 mm dan 1.0 mm",
+   "de": "Retractable gel ink pen, no cap to lose\nSmooth gel ink flow for comfortable everyday writing\nLong writing distance. Refillable with the BLSG2 refill\nTip sizes 0.5 mm, 0.7 mm and 1.0 mm",
+   "at": 1796177900000
   }
  },
  "newitems": {
