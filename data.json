@@ -2147,6 +2147,50 @@
     "0411A Kecil (9mm)": "SDI 0411A cutter, small\n9mm snap-off blade (9 × 80 mm)\nManual blade lock for safe cutting",
     "0426A Besar (18mm)": "SDI 0426A cutter, large\n18mm snap-off blade (18 × 100 mm)\nManual blade lock, for heavier cutting"
    }
+  },
+  "08-20": {
+   "br": "SDI",
+   "l1": "Model",
+   "o": [
+    "1403C Kecil (9mm)",
+    "1404C Besar (18mm)",
+    "1361C Pen Knife 30°"
+   ],
+   "oen": {
+    "1403C Kecil (9mm)": "1403C Small (9mm)",
+    "1404C Besar (18mm)": "1404C Large (18mm)",
+    "1361C Pen Knife 30°": "1361C Pen Knife 30°"
+   },
+   "o2": [
+    "Pcs",
+    "Kotak (20 pcs)"
+   ],
+   "o2en": {
+    "Pcs": "Pcs",
+    "Kotak (20 pcs)": "Box (20 pcs)"
+   },
+   "l2": "Unit",
+   "o2d": {
+    "Kotak (20 pcs)": "1 kotak = 20 pcs"
+   },
+   "o2de": {
+    "Kotak (20 pcs)": "1 box = 20 pcs"
+   },
+   "oc": {
+    "1403C Kecil (9mm)|Pcs": "4711734540316",
+    "1404C Besar (18mm)|Pcs": "4711734540415",
+    "1361C Pen Knife 30°|Pcs": "4711734136120"
+   },
+   "od": {
+    "1403C Kecil (9mm)": "Mata pisau snap-off SDI No.1403C, 9 × 80 mm\nUntuk cutter kecil SDI 0411A",
+    "1404C Besar (18mm)": "Mata pisau snap-off SDI No.1404C, 18mm, 5 keping setiap bekas\nUntuk cutter besar SDI 0426A",
+    "1361C Pen Knife 30°": "Mata pisau pen knife SDI No.1361C, sudut 30°, lebar 9mm\nUntuk pen knife SDI, potongan halus dan tepat"
+   },
+   "ode": {
+    "1403C Kecil (9mm)": "SDI No.1403C snap-off blades, 9 × 80 mm\nFor SDI 0411A small cutter",
+    "1404C Besar (18mm)": "SDI No.1404C snap-off blades, 18mm, 5 pcs per case\nFor SDI 0426A large cutter",
+    "1361C Pen Knife 30°": "SDI No.1361C pen knife blades, 30° angle, 9mm wide\nFor SDI pen knives, for fine precise cutting"
+   }
   }
  },
  "newitems": {
