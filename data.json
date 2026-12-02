@@ -888,7 +888,11 @@
    },
    "br": "Max",
    "d": "Guna staples No.10",
-   "de": "Uses No.10 staples"
+   "de": "Uses No.10 staples",
+   "gal": [
+    "d02fe8c3948f262a54f010ca134f55ce",
+    "d9c16579b98aef3f648cde0e2fd5d768"
+   ]
   },
   "07-02": {
    "n": "White Board Duster",
