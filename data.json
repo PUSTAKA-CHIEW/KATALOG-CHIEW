@@ -1378,9 +1378,13 @@
     "Pek (50 keping)",
     "Kotak (500 keping)"
    ],
-   "at": 1796178188614,
+   "at": 1796178222159,
    "ne": "Blue Envelope 6\" × 3.5\"",
    "bc": "ENVBL6X35",
+   "ob": {
+    "Pek (50 keping)": "ENVBL6X35",
+    "Kotak (500 keping)": "500XENVBL6X35"
+   },
    "oen": {
     "Pek (50 keping)": "Pack (50 pcs)",
     "Kotak (500 keping)": "Box (500 pcs)"
