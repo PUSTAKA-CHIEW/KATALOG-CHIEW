@@ -2034,7 +2034,10 @@
    "l2": "Unit",
    "oimg": {
     "25mm": "1d1d00227223c652d18754d8832e4e07",
-    "80mm": "254bb9f8be98e20828c35e89aef524ca"
+    "80mm": "254bb9f8be98e20828c35e89aef524ca",
+    "65mm": "16e7415c49674dd48e80e2361caec7f8",
+    "50mm": "4c3d301d527508d7868984a5ed121016",
+    "40mm": "ad4b501b43ca07b036bca1932de726b4"
    },
    "od": {
     "25mm": "Fail cincin 2D, kapasiti 25 mm, untuk kertas A4\nModel SA252T, F&1 East-File",
