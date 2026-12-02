@@ -1941,11 +1941,11 @@
    },
    "o2": [
     "Pcs",
-    "Kotak"
+    "Kotak (20 pcs)"
    ],
    "o2en": {
     "Pcs": "Pcs",
-    "Kotak": "Box"
+    "Kotak (20 pcs)": "Box (20 pcs)"
    },
    "l2": "Unit"
   }
