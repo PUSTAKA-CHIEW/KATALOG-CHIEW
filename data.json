@@ -1949,6 +1949,19 @@
    "ode": {
     "No 10": "Max No.10-1M staples, 5 mm leg length, 1000 staples per box\nFor handy staplers\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs",
     "No 3": "Max No.3-1M Fine (24/6) staples, 6 mm leg length, 1000 staples per box\nFor standard staplers, box size 40 × 69 × 14 mm\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs"
+   },
+   "o2": [
+    "Pcs",
+    "Kotak (20 pcs)"
+   ],
+   "o2en": {
+    "Pcs": "Pcs",
+    "Kotak (20 pcs)": "Box (20 pcs)"
+   },
+   "l2": "Unit",
+   "oc": {
+    "No 3|Pcs": "4902870762179",
+    "No 10|Kotak (20 pcs)": "1955678100110"
    }
   }
  },
