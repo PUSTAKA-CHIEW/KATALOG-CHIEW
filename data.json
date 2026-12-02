@@ -865,10 +865,25 @@
    "n": "Stapler",
    "o": [
     "HD 10",
-    "HD 50"
+    "HD 50",
+    "HD-10TD2 Pastel Blue"
    ],
-   "at": 1795869456027,
-   "br": "Max"
+   "at": 1796182079627,
+   "br": "Max",
+   "oen": {
+    "HD 10": "HD 10",
+    "HD 50": "HD 50",
+    "HD-10TD2 Pastel Blue": "HD-10TD2 Pastel Blue"
+   },
+   "ob": {
+    "HD-10TD2 Pastel Blue": "4902870867959"
+   },
+   "od": {
+    "HD-10TD2 Pastel Blue": "Stapler Max Tokyo Design, warna biru pastel\nGuna staples No.10-1M\nSaiz 93 × 20 × 41 mm"
+   },
+   "ode": {
+    "HD-10TD2 Pastel Blue": "Max Tokyo Design stapler, pastel blue\nUses No.10-1M staples\nSize 93 × 20 × 41 mm"
+   }
   },
   "07-02": {
    "n": "White Board Duster",
