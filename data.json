@@ -868,28 +868,21 @@
   "07-04": {
    "n": "Stapler",
    "o": [
-    "HD 50",
-    "HD-10TD2 Pastel Blue",
-    "HD-10TD2"
+    "HD-10TD2",
+    "HD 50"
    ],
-   "at": 1796185135277,
-   "ob": {
-    "HD-10TD2 Pastel Blue": "4902870867959"
-   },
+   "at": 1796185167590,
    "oimg": {
     "HD-10TD2": "abe2ef78a14c3481bf1a4f730375d102"
    },
    "oen": {
-    "HD 50": "HD 50",
-    "HD-10TD2 Pastel Blue": "HD-10TD2 Pastel Blue",
-    "HD-10TD2": "HD-10TD2"
+    "HD-10TD2": "HD-10TD2",
+    "HD 50": "HD 50"
    },
    "od": {
-    "HD-10TD2 Pastel Blue": "Stapler Max Tokyo Design, warna biru pastel\nGuna staples No.10-1M\nSaiz 93 × 20 × 41 mm",
     "HD-10TD2": "Stapler Max HD-10TD Tokyo Design, warna pastel: merah jambu, oren, kuning, hijau, biru, ungu\nGuna staples No.10-1M"
    },
    "ode": {
-    "HD-10TD2 Pastel Blue": "Max Tokyo Design stapler, pastel blue\nUses No.10-1M staples\nSize 93 × 20 × 41 mm",
     "HD-10TD2": "Max HD-10TD Tokyo Design stapler, pastel colours: pink, orange, yellow, green, blue, purple\nUses No.10-1M staples"
    },
    "br": "Max"
