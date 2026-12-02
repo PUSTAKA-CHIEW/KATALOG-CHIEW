@@ -1937,7 +1937,16 @@
    "at": 1796185409314,
    "oimg": {
     "No 10": "cf8be1499e22827b0c2000d29627ef08"
-   }
+   },
+   "o2": [
+    "Pcs",
+    "Kotak"
+   ],
+   "o2en": {
+    "Pcs": "Pcs",
+    "Kotak": "Box"
+   },
+   "l2": "Unit"
   }
  },
  "newitems": {
