@@ -1943,12 +1943,16 @@
     "No 3": "bac8dd981df342067e177b87c560caeb"
    },
    "od": {
-    "No 10": "Staples Max No.10-1M, kaki 5 mm, 1000 staples sekotak\nUntuk stapler kecil (handy)\nKeluli Jepun bermutu tinggi, tahan lama dan ringan\n1 kotak = 20 pcs",
-    "No 3": "Staples Max No.3-1M Fine (24/6), kaki 6 mm, 1000 staples sekotak\nUntuk stapler standard, saiz kotak 40 × 69 × 14 mm\nKeluli Jepun bermutu tinggi, tahan lama dan ringan\n1 kotak = 20 pcs"
+    "No 10": "Staples Max No.10-1M, kaki 5 mm, 1000 staples sekotak\nUntuk stapler kecil (handy)\nKeluli Jepun bermutu tinggi, tahan lama dan ringan",
+    "No 3": "Staples Max No.3-1M Fine (24/6), kaki 6 mm, 1000 staples sekotak\nUntuk stapler standard, saiz kotak 40 × 69 × 14 mm\nKeluli Jepun bermutu tinggi, tahan lama dan ringan",
+    "No 10|Kotak (20 pcs)": "Staples Max No.10-1M, kaki 5 mm, 1000 staples sekotak\nUntuk stapler kecil (handy)\nKeluli Jepun bermutu tinggi, tahan lama dan ringan\n1 kotak = 20 pcs",
+    "No 3|Kotak (20 pcs)": "Staples Max No.3-1M Fine (24/6), kaki 6 mm, 1000 staples sekotak\nUntuk stapler standard, saiz kotak 40 × 69 × 14 mm\nKeluli Jepun bermutu tinggi, tahan lama dan ringan\n1 kotak = 20 pcs"
    },
    "ode": {
-    "No 10": "Max No.10-1M staples, 5 mm leg length, 1000 staples per box\nFor handy staplers\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs",
-    "No 3": "Max No.3-1M Fine (24/6) staples, 6 mm leg length, 1000 staples per box\nFor standard staplers, box size 40 × 69 × 14 mm\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs"
+    "No 10": "Max No.10-1M staples, 5 mm leg length, 1000 staples per box\nFor handy staplers\nTop-grade Japanese steel, durable and lightweight",
+    "No 3": "Max No.3-1M Fine (24/6) staples, 6 mm leg length, 1000 staples per box\nFor standard staplers, box size 40 × 69 × 14 mm\nTop-grade Japanese steel, durable and lightweight",
+    "No 10|Kotak (20 pcs)": "Max No.10-1M staples, 5 mm leg length, 1000 staples per box\nFor handy staplers\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs",
+    "No 3|Kotak (20 pcs)": "Max No.3-1M Fine (24/6) staples, 6 mm leg length, 1000 staples per box\nFor standard staplers, box size 40 × 69 × 14 mm\nTop-grade Japanese steel, durable and lightweight\n1 box = 20 pcs"
    },
    "o2": [
     "Pcs",
