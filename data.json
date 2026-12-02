@@ -1408,8 +1408,11 @@
     "Pek (100 keping)",
     "Kotak (1000 keping)"
    ],
-   "at": 1796178110649,
+   "at": 1796178120290,
    "ne": "Library Pocket",
+   "gal": [
+    "704c88df572320137eb01ae4428c000a"
+   ],
    "bc": "90134",
    "oimg": {
     "Pek (100 keping)": "7160ba6452979799ae681e24eec27473"
