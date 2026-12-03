@@ -1188,10 +1188,34 @@
   },
   "06-01": {
    "n": "Sampul Surat Kecil",
-   "ne": "Small Envelope",
    "o": [
     "4\" × 6\"",
     "6.4\" × 4.5\" (C6)"
+   ],
+   "at": 1796264040662,
+   "ne": "Small Envelope",
+   "oimg": {
+    "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
+    "6.4\" × 4.5\" (C6)": "b7a601a90066022070cade90cf54819f"
+   },
+   "br": "LION FILES",
+   "l1": "Saiz / Size",
+   "l3": "Unit",
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
+   "oc": {
+    "4\" × 6\"|Coklat": "E8M4060",
+    "6.4\" × 4.5\" (C6)|Putih": "E1W6445",
+    "6.4\" × 4.5\" (C6)|Coklat": "E7M6445"
+   },
+   "ox": [
+    "4\" × 6\"|Putih"
    ],
    "o2": [
     "Putih",
@@ -1201,33 +1225,7 @@
     "Putih": "White",
     "Coklat": "Brown"
    },
-   "l1": "Saiz / Size",
-   "l2": "Warna / Colour",
-   "oc": {
-    "4\" × 6\"|Coklat": "E8M4060",
-    "6.4\" × 4.5\" (C6)|Putih": "E1W6445",
-    "6.4\" × 4.5\" (C6)|Coklat": "E7M6445"
-   },
-   "ox": [
-    "4\" × 6\"|Putih"
-   ],
-   "oimg": {
-    "4\" × 6\"|Coklat": "25c755afdb26e6c7620114842b1a4e46",
-    "4\" × 6\"": "25c755afdb26e6c7620114842b1a4e46",
-    "6.4\" × 4.5\" (C6)|Putih": "b7a601a90066022070cade90cf54819f",
-    "6.4\" × 4.5\" (C6)|Coklat": "cb1230ba13e137124ba72415a2278144",
-    "6.4\" × 4.5\" (C6)": "b7a601a90066022070cade90cf54819f"
-   },
-   "at": 1795942094495,
-   "o3": [
-    "Pek",
-    "Kotak"
-   ],
-   "o3en": {
-    "Pek": "Pack",
-    "Kotak": "Box"
-   },
-   "l3": "Unit"
+   "l2": "Warna / Colour"
   },
   "06-02": {
    "n": "Sampul Surat Panjang",
