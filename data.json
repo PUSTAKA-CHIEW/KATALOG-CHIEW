@@ -2144,10 +2144,12 @@
    },
    "l2": "Unit",
    "o2d": {
-    "Kotak (20 pcs)": "1 kotak = 20 pcs"
+    "Pcs": "1 pcs = 1 bekas",
+    "Kotak (20 pcs)": "1 kotak = 20 bekas (20 pcs)"
    },
    "o2de": {
-    "Kotak (20 pcs)": "1 box = 20 pcs"
+    "Pcs": "1 pcs = 1 case",
+    "Kotak (20 pcs)": "1 box = 20 cases (20 pcs)"
    },
    "oc": {
     "1403C Kecil (9mm)|Pcs": "4711734540316",
