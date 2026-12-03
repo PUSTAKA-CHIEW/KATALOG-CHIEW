@@ -1097,9 +1097,27 @@
   },
   "07-02": {
    "n": "White Board Duster",
-   "o": [],
-   "at": 1795869746100,
-   "br": "Boho"
+   "o": [
+    "RX.T-29",
+    "T-136",
+    "T-189"
+   ],
+   "at": 1796295871216,
+   "br": "Boho",
+   "ne": "Whiteboard Eraser",
+   "l1": "Model",
+   "ob": {
+    "RX.T-29": "RX.T-29",
+    "T-136": "T-136",
+    "T-189": "5144"
+   },
+   "d": "Pemadam papan putih Boho dengan magnet",
+   "de": "Boho whiteboard eraser with magnet",
+   "oen": {
+    "RX.T-29": "RX.T-29",
+    "T-136": "T-136",
+    "T-189": "T-189"
+   }
   },
   "05-01": {
    "n": "Marker",
@@ -1879,7 +1897,10 @@
     "Artline 40g",
     "Unicorn 9g",
     "Unicorn 21g",
-    "Unicorn 36g"
+    "Unicorn 36g",
+    "UHU stic ReNature 8.2g",
+    "UHU stic Magic 21g",
+    "UHU stic 40g"
    ],
    "oen": {
     "Artline 8g": "Artline 8g",
@@ -1887,7 +1908,10 @@
     "Artline 40g": "Artline 40g",
     "Unicorn 9g": "Unicorn 9g",
     "Unicorn 21g": "Unicorn 21g",
-    "Unicorn 36g": "Unicorn 36g"
+    "Unicorn 36g": "Unicorn 36g",
+    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g",
+    "UHU stic Magic 21g": "UHU stic Magic 21g",
+    "UHU stic 40g": "UHU stic 40g"
    },
    "l1": "Jenama & Saiz",
    "oimg": {
@@ -1902,7 +1926,10 @@
     "Artline 8g": "4974052845642",
     "Artline 40g": "4974052845666",
     "Unicorn 21g": "9557368061026",
-    "Unicorn 36g": "9557368061057"
+    "Unicorn 36g": "9557368061057",
+    "UHU stic ReNature 8.2g": "40267159",
+    "UHU stic Magic 21g": "40267791",
+    "UHU stic 40g": "40267708"
    },
    "od": {
     "Artline 8g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
@@ -2864,6 +2891,689 @@
    },
    "at": 1796293608681,
    "hidden": true
+  },
+  "07-01": {
+   "n": "Kapur",
+   "ne": "Chalk",
+   "o": [
+    "Putih",
+    "Warna"
+   ],
+   "at": 1796295871216,
+   "br": "Kijo",
+   "l1": "Jenis",
+   "ob": {
+    "Putih": "9555299205632",
+    "Warna": "9555299212203"
+   },
+   "od": {
+    "Putih": "Kijo School White Chalk CW400, 400g",
+    "Warna": "Kijo kapur warna 8799, campuran warna, 100 batang (405g)"
+   },
+   "ode": {
+    "Putih": "Kijo School White Chalk CW400, 400g",
+    "Warna": "Kijo colour chalk 8799, mixed colours, 100 pcs (405g)"
+   },
+   "d": "Kapur sekolah Kijo, kurang habuk (dust free)\nDiperbuat daripada kalsium karbonat",
+   "de": "Kijo school chalk, dust free\nMade of calcium carbonate",
+   "oen": {
+    "Putih": "Putih",
+    "Warna": "Warna"
+   }
+  },
+  "07-05": {
+   "n": "Stapler Gun (Tacker)",
+   "ne": "Staple Gun (Tacker)",
+   "o": [
+    "MAX TG-H",
+    "Faster JSL-8808 Mini Tacker",
+    "Faster JSL-8818 Mini Tacker & Stapler"
+   ],
+   "at": 1796295871216,
+   "l1": "Model",
+   "ob": {
+    "MAX TG-H": "4902870500368",
+    "Faster JSL-8808 Mini Tacker": "9557546988084",
+    "Faster JSL-8818 Mini Tacker & Stapler": "9557546988183"
+   },
+   "od": {
+    "MAX TG-H": "MAX Gun Tacker TG-H\nGuna ubat stapler MAX 1208F",
+    "Faster JSL-8808 Mini Tacker": "Faster Mini Tacker S-F-8808",
+    "Faster JSL-8818 Mini Tacker & Stapler": "Faster Mini Tacker and Stapler S-F-8818"
+   },
+   "ode": {
+    "MAX TG-H": "MAX Gun Tacker TG-H\nUses MAX 1208F staples",
+    "Faster JSL-8808 Mini Tacker": "Faster Mini Tacker S-F-8808",
+    "Faster JSL-8818 Mini Tacker & Stapler": "Faster Mini Tacker and Stapler S-F-8818"
+   },
+   "d": "Untuk memaku kain, kertas, poster dan lain-lain pada papan atau kayu",
+   "de": "For fixing fabric, paper, posters etc. onto board or wood",
+   "oen": {
+    "MAX TG-H": "MAX TG-H",
+    "Faster JSL-8808 Mini Tacker": "Faster JSL-8808 Mini Tacker",
+    "Faster JSL-8818 Mini Tacker & Stapler": "Faster JSL-8818 Mini Tacker & Stapler"
+   }
+  },
+  "07-07": {
+   "n": "Hole Punch",
+   "ne": "Hole Punch",
+   "o": [
+    "Astar OHP-1101 (1 lubang)",
+    "Kangaro SHP-20 (1 lubang)",
+    "Astar P202 Colour Punch (2 lubang)",
+    "Kangaro 480 (2 lubang)",
+    "Kangaro 600 (2 lubang)",
+    "Kangaro 700 (2 lubang)",
+    "MAX DP-F2BN2 (2 lubang)",
+    "MAX DP-F2GF (2 lubang)",
+    "Kijo Corner Punch C-002"
+   ],
+   "at": 1796295871216,
+   "l1": "Model",
+   "ob": {
+    "Astar OHP-1101 (1 lubang)": "9555078916131",
+    "Kangaro SHP-20 (1 lubang)": "8901238510397",
+    "Astar P202 Colour Punch (2 lubang)": "9555078900635",
+    "Kangaro 480 (2 lubang)": "8901238510663",
+    "Kangaro 600 (2 lubang)": "8901238510687",
+    "Kangaro 700 (2 lubang)": "8901238510113",
+    "MAX DP-F2BN2 (2 lubang)": "4902870867614",
+    "MAX DP-F2GF (2 lubang)": "4902870107628",
+    "Kijo Corner Punch C-002": "91213"
+   },
+   "od": {
+    "Astar OHP-1101 (1 lubang)": "Penebuk satu lubang Astar OHP-1101\nDiameter lubang 6.0 mm",
+    "Kangaro SHP-20 (1 lubang)": "Penebuk satu lubang Kangaro SHP-20, dengan floating punch",
+    "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 helai\nWarna rawak (4 warna)",
+    "Kangaro 480 (2 lubang)": "Penebuk dua lubang Kangaro 480",
+    "Kangaro 600 (2 lubang)": "Penebuk dua lubang Kangaro 600, jarak lubang 8 cm",
+    "Kangaro 700 (2 lubang)": "Penebuk dua lubang Kangaro 700, jarak lubang 8 cm",
+    "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 helai",
+    "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 helai",
+    "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, untuk membulatkan bucu kertas/kad"
+   },
+   "ode": {
+    "Astar OHP-1101 (1 lubang)": "Astar one hole punch OHP-1101\nHole diameter 6.0 mm",
+    "Kangaro SHP-20 (1 lubang)": "Kangaro one hole punch SHP-20, with floating punch",
+    "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 sheets\nRandom colour (4 colours)",
+    "Kangaro 480 (2 lubang)": "Kangaro 480 two hole punch",
+    "Kangaro 600 (2 lubang)": "Kangaro 600 two hole punch, 8 cm hole spacing",
+    "Kangaro 700 (2 lubang)": "Kangaro 700 two hole punch, 8 cm hole spacing",
+    "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 sheets",
+    "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 sheets",
+    "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, rounds paper/card corners"
+   },
+   "oen": {
+    "Astar OHP-1101 (1 lubang)": "Astar OHP-1101 (1 lubang)",
+    "Kangaro SHP-20 (1 lubang)": "Kangaro SHP-20 (1 lubang)",
+    "Astar P202 Colour Punch (2 lubang)": "Astar P202 Colour Punch (2 lubang)",
+    "Kangaro 480 (2 lubang)": "Kangaro 480 (2 lubang)",
+    "Kangaro 600 (2 lubang)": "Kangaro 600 (2 lubang)",
+    "Kangaro 700 (2 lubang)": "Kangaro 700 (2 lubang)",
+    "MAX DP-F2BN2 (2 lubang)": "MAX DP-F2BN2 (2 lubang)",
+    "MAX DP-F2GF (2 lubang)": "MAX DP-F2GF (2 lubang)",
+    "Kijo Corner Punch C-002": "Kijo Corner Punch C-002"
+   }
+  },
+  "07-08": {
+   "n": "Thumb Tack",
+   "ne": "Thumb Tacks",
+   "o": [
+    "Thumb Tacks S206",
+    "Push Pin Warna"
+   ],
+   "at": 1796295871216,
+   "l1": "Jenis",
+   "ob": {
+    "Thumb Tacks S206": "9555489504446",
+    "Push Pin Warna": "9555078902875"
+   },
+   "od": {
+    "Thumb Tacks S206": "Thumb tacks (Penguin / Mitsuya) S206",
+    "Push Pin Warna": "Push pin campuran warna"
+   },
+   "ode": {
+    "Thumb Tacks S206": "Thumb tacks (Penguin / Mitsuya) S206",
+    "Push Pin Warna": "Mixed colour push pins"
+   },
+   "oen": {
+    "Thumb Tacks S206": "Thumb Tacks S206",
+    "Push Pin Warna": "Push Pin Warna"
+   }
+  },
+  "07-09": {
+   "n": "Paper Clip",
+   "ne": "Paper Clips",
+   "o": [
+    "28mm warna",
+    "31mm",
+    "50mm",
+    "50mm warna",
+    "78mm"
+   ],
+   "at": 1796295871216,
+   "l1": "Saiz",
+   "ob": {
+    "28mm warna": "9555078917466",
+    "31mm": "6972789730284",
+    "50mm": "9555078909881",
+    "50mm warna": "9555078917473",
+    "78mm": "9555078911617"
+   },
+   "od": {
+    "28mm warna": "Astar Coloured Paper Clips PC28C, 28mm, 100 pcs",
+    "31mm": "Penguin Paper Clip PC031, 31mm",
+    "50mm": "Astar Jumbo Gem Clips PC050, 50mm, 80 pcs",
+    "50mm warna": "Astar Coloured Paper Clips PC50C, 50mm, 100 pcs",
+    "78mm": "Astar Jumbo Gem Clips PC078, 78mm, 50 pcs"
+   },
+   "ode": {
+    "28mm warna": "Astar Coloured Paper Clips PC28C, 28mm, 100 pcs",
+    "31mm": "Penguin Paper Clip PC031, 31mm",
+    "50mm": "Astar Jumbo Gem Clips PC050, 50mm, 80 pcs",
+    "50mm warna": "Astar Coloured Paper Clips PC50C, 50mm, 100 pcs",
+    "78mm": "Astar Jumbo Gem Clips PC078, 78mm, 50 pcs"
+   },
+   "oen": {
+    "28mm warna": "28mm warna",
+    "31mm": "31mm",
+    "50mm": "50mm",
+    "50mm warna": "50mm warna",
+    "78mm": "78mm"
+   }
+  },
+  "07-10": {
+   "n": "Clip Hitam",
+   "ne": "Binder Clips (Black)",
+   "o": [
+    "15mm",
+    "19mm",
+    "25mm",
+    "32mm",
+    "41mm",
+    "51mm",
+    "60mm"
+   ],
+   "at": 1796295871216,
+   "l1": "Saiz",
+   "ob": {
+    "19mm": "6972081864861",
+    "25mm": "6972081864854",
+    "32mm": "6972081864847",
+    "41mm": "6972081864830",
+    "51mm": "6972081864823"
+   },
+   "od": {
+    "15mm": "DL Office Binder Clips DL0006, 15mm, 12 pcs sekotak",
+    "19mm": "DL Office Binder Clips DL0005, 19mm, 12 pcs sekotak",
+    "25mm": "DL Office Binder Clips DL0004, 25mm, 12 pcs sekotak",
+    "32mm": "DL Office Binder Clips DL0003, 32mm, 12 pcs sekotak",
+    "41mm": "DL Office Binder Clips DL0002, 41mm, 12 pcs sekotak",
+    "51mm": "DL Office Binder Clips DL0001, 51mm, 12 pcs sekotak",
+    "60mm": "Astar Binder Clip No.107, 60mm (2⅓\"), 6 pcs sekotak"
+   },
+   "ode": {
+    "15mm": "DL Office Binder Clips DL0006, 15mm, 12 pcs per box",
+    "19mm": "DL Office Binder Clips DL0005, 19mm, 12 pcs per box",
+    "25mm": "DL Office Binder Clips DL0004, 25mm, 12 pcs per box",
+    "32mm": "DL Office Binder Clips DL0003, 32mm, 12 pcs per box",
+    "41mm": "DL Office Binder Clips DL0002, 41mm, 12 pcs per box",
+    "51mm": "DL Office Binder Clips DL0001, 51mm, 12 pcs per box",
+    "60mm": "Astar Binder Clip No.107, 60mm (2⅓\"), 6 pcs per box"
+   },
+   "oen": {
+    "15mm": "15mm",
+    "19mm": "19mm",
+    "25mm": "25mm",
+    "32mm": "32mm",
+    "41mm": "41mm",
+    "51mm": "51mm",
+    "60mm": "60mm"
+   }
+  },
+  "07-11": {
+   "n": "Clip Besi",
+   "ne": "Metal Clips",
+   "o": [
+    "1½\" (38mm)",
+    "2\" (50mm)",
+    "2½\" (63mm)",
+    "4\" (100mm)",
+    "5\" (125mm)",
+    "6\" (145mm)"
+   ],
+   "at": 1796295871216,
+   "br": "DL",
+   "l1": "Saiz",
+   "ob": {
+    "1½\" (38mm)": "6972081861358",
+    "2\" (50mm)": "6972081861341",
+    "2½\" (63mm)": "6972081861334",
+    "4\" (100mm)": "6972081861280",
+    "5\" (125mm)": "6972081861273",
+    "6\" (145mm)": "6972081861266"
+   },
+   "od": {
+    "1½\" (38mm)": "DL Round clip DL6104, bersalut nikel",
+    "2\" (50mm)": "DL Round clip DL6103, bersalut nikel",
+    "2½\" (63mm)": "DL Round clip DL6102, bersalut nikel",
+    "4\" (100mm)": "DL Sprong clip DL6133, bersalut nikel",
+    "5\" (125mm)": "DL Sprong clip DL6132, bersalut nikel",
+    "6\" (145mm)": "DL Sprong clip DL6131, bersalut nikel"
+   },
+   "ode": {
+    "1½\" (38mm)": "DL Round clip DL6104, nickel plated",
+    "2\" (50mm)": "DL Round clip DL6103, nickel plated",
+    "2½\" (63mm)": "DL Round clip DL6102, nickel plated",
+    "4\" (100mm)": "DL Sprong clip DL6133, nickel plated",
+    "5\" (125mm)": "DL Sprong clip DL6132, nickel plated",
+    "6\" (145mm)": "DL Sprong clip DL6131, nickel plated"
+   },
+   "oen": {
+    "1½\" (38mm)": "1½\" (38mm)",
+    "2\" (50mm)": "2\" (50mm)",
+    "2½\" (63mm)": "2½\" (63mm)",
+    "4\" (100mm)": "4\" (100mm)",
+    "5\" (125mm)": "5\" (125mm)",
+    "6\" (145mm)": "6\" (145mm)"
+   }
+  },
+  "07-12": {
+   "n": "Tali Cotton",
+   "ne": "Cotton Twine",
+   "o": [
+    "No 1",
+    "No 4",
+    "No 6"
+   ],
+   "at": 1796295871216,
+   "br": "Kijo",
+   "l1": "Saiz",
+   "ob": {
+    "No 1": "9555299200019",
+    "No 4": "9555299216348",
+    "No 6": "9555299216362"
+   },
+   "d": "Tali kapas Kijo (Cotton Twine / Parcel String)",
+   "de": "Kijo cotton twine (parcel string)",
+   "oen": {
+    "No 1": "No 1",
+    "No 4": "No 4",
+    "No 6": "No 6"
+   }
+  },
+  "07-15": {
+   "n": "Bendera Malaysia",
+   "o": [
+    "Biasa",
+    "Kain",
+    "2×4",
+    "3×6",
+    "2×8"
+   ],
+   "od": {
+    "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
+    "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
+    "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
+    "Kain": "Bendera kain (cotton)"
+   },
+   "ode": {
+    "2×4": "2 ft × 4 ft (60 × 120 cm)",
+    "3×6": "3 ft × 6 ft (90 × 180 cm)",
+    "2×8": "2 ft × 8 ft (60 × 240 cm)",
+    "Kain": "Cotton flag"
+   },
+   "ne": "Malaysian Flag"
+  },
+  "07-16": {
+   "n": "Bendera Selangor",
+   "o": [
+    "Biasa",
+    "Kain",
+    "2×4",
+    "3×6",
+    "2×8"
+   ],
+   "od": {
+    "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
+    "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
+    "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
+    "Kain": "Bendera kain (cotton)"
+   },
+   "ode": {
+    "2×4": "2 ft × 4 ft (60 × 120 cm)",
+    "3×6": "3 ft × 6 ft (90 × 180 cm)",
+    "2×8": "2 ft × 8 ft (60 × 240 cm)",
+    "Kain": "Cotton flag"
+   },
+   "ne": "Selangor Flag"
+  },
+  "07-17": {
+   "n": "Bendera Negeri (Set)",
+   "o": [
+    "Biasa",
+    "Kain",
+    "2×4",
+    "3×6",
+    "2×8"
+   ],
+   "od": {
+    "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
+    "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
+    "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
+    "Kain": "Bendera kain (cotton)"
+   },
+   "ode": {
+    "2×4": "2 ft × 4 ft (60 × 120 cm)",
+    "3×6": "3 ft × 6 ft (90 × 180 cm)",
+    "2×8": "2 ft × 8 ft (60 × 240 cm)",
+    "Kain": "Cotton flag"
+   },
+   "ne": "State Flags (Set)"
+  },
+  "07-18": {
+   "n": "Sticker Putih A4",
+   "ne": "A4 White Sticker",
+   "o": [
+    "Licin (Mirrorcoat)",
+    "Kasar (Simili)"
+   ],
+   "at": 1796295871216,
+   "l1": "Jenis",
+   "od": {
+    "Licin (Mirrorcoat)": "Kertas pelekat A4 putih licin (Mirrorcoat MCL), 210 × 297 mm\nUntuk printer toner (laser) sahaja",
+    "Kasar (Simili)": "Kertas pelekat A4 putih kasar (Simili PL), 210 × 297 mm\nUntuk semua jenis printer"
+   },
+   "ode": {
+    "Licin (Mirrorcoat)": "A4 glossy white sticker paper (Mirrorcoat MCL), 210 × 297 mm\nFor toner (laser) printers only",
+    "Kasar (Simili)": "A4 matte white sticker paper (Simili PL), 210 × 297 mm\nFor all types of printers"
+   },
+   "oen": {
+    "Licin (Mirrorcoat)": "Licin (Mirrorcoat)",
+    "Kasar (Simili)": "Kasar (Simili)"
+   },
+   "l2": "Pek",
+   "o2": [
+    "10 keping",
+    "100 keping"
+   ],
+   "o2en": {
+    "10 keping": "10 sheets",
+    "100 keping": "100 sheets"
+   },
+   "oc": {
+    "Kasar (Simili)|10 keping": "A4SWH5S",
+    "Kasar (Simili)|100 keping": "A4SWH100S",
+    "Licin (Mirrorcoat)|10 keping": "A4GSWH5S"
+   }
+  },
+  "08-07": {
+   "n": "Getah",
+   "ne": "Rubber Bands",
+   "o": [
+    "Kijo Warna 200g",
+    "Kijo Coklat 180g",
+    "DL Coklat 50g",
+    "DL Coklat 100g"
+   ],
+   "at": 1796295871216,
+   "l1": "Jenis",
+   "ob": {
+    "Kijo Warna 200g": "9555299217895",
+    "Kijo Coklat 180g": "9555299211848",
+    "DL Coklat 50g": "6972854792063",
+    "DL Coklat 100g": "6972854792070"
+   },
+   "od": {
+    "Kijo Warna 200g": "Getah warna Kijo RB200C, 200g",
+    "Kijo Coklat 180g": "Getah coklat Kijo RB200, 180g",
+    "DL Coklat 50g": "Getah coklat DL3201, 50g, getah asli",
+    "DL Coklat 100g": "Getah coklat DL3202, 100g, getah asli"
+   },
+   "ode": {
+    "Kijo Warna 200g": "Kijo colour rubber bands RB200C, 200g",
+    "Kijo Coklat 180g": "Kijo brown rubber bands RB200, 180g",
+    "DL Coklat 50g": "DL brown rubber bands DL3201, 50g, natural rubber",
+    "DL Coklat 100g": "DL brown rubber bands DL3202, 100g, natural rubber"
+   },
+   "oen": {
+    "Kijo Warna 200g": "Kijo Warna 200g",
+    "Kijo Coklat 180g": "Kijo Coklat 180g",
+    "DL Coklat 50g": "DL Coklat 50g",
+    "DL Coklat 100g": "DL Coklat 100g"
+   }
+  },
+  "08-08": {
+   "n": "Gum",
+   "ne": "Liquid Glue",
+   "o": [
+    "Folio Office Glue (jernih) 150g",
+    "Folio Office Glue (jernih) 230g",
+    "Folio Office Glue (jernih) 1000g",
+    "Folio White Glue (putih) 150g",
+    "Folio White Glue (putih) 230g",
+    "Folio White Glue (putih) 1000g",
+    "Chunbe 5505GE (jernih) 1000ml",
+    "Chunbe Latex LT112 (putih) 1000ml",
+    "Chunbe Handy Glue 2209SR 125ml",
+    "Chunbe Water Glue 5806 170ml",
+    "ESI Clear Glue GC2040 40ml",
+    "Elite Clear Glue ESG30 30ml",
+    "Elite Roller Stationery Glue RSG50 50ml",
+    "Hippo Glue 50ml"
+   ],
+   "at": 1796295871216,
+   "l1": "Jenis",
+   "ob": {
+    "Folio Office Glue (jernih) 150g": "9555024301745",
+    "Folio Office Glue (jernih) 230g": "9555024301752",
+    "Folio Office Glue (jernih) 1000g": "9555024301783",
+    "Folio White Glue (putih) 150g": "9555024301790",
+    "Folio White Glue (putih) 230g": "9555024301806",
+    "Folio White Glue (putih) 1000g": "9555024301820",
+    "Chunbe 5505GE (jernih) 1000ml": "9556456001722",
+    "Chunbe Handy Glue 2209SR 125ml": "9556456000978",
+    "ESI Clear Glue GC2040 40ml": "9556030000677",
+    "Elite Clear Glue ESG30 30ml": "9557109007191",
+    "Elite Roller Stationery Glue RSG50 50ml": "9557109006101",
+    "Hippo Glue 50ml": "9556452000859"
+   },
+   "od": {
+    "Folio Office Glue (jernih) 150g": "FCG150",
+    "Folio Office Glue (jernih) 230g": "FCG230",
+    "Folio Office Glue (jernih) 1000g": "FCG1000",
+    "Folio White Glue (putih) 150g": "FWG150, untuk PVC, kertas, kayu, polistirena, papan",
+    "Folio White Glue (putih) 230g": "FWG230, untuk PVC, kertas, kayu, polistirena, papan",
+    "Folio White Glue (putih) 1000g": "FWG1000, untuk PVC, kertas, kayu, polistirena, papan",
+    "Chunbe 5505GE (jernih) 1000ml": "Gam serba guna untuk pejabat, kilang dan rumah",
+    "Chunbe Latex LT112 (putih) 1000ml": "Gam latex PVA serba guna, tidak mudah terbakar",
+    "Chunbe Handy Glue 2209SR 125ml": "Mudah digunakan, tahan lama, lutsinar",
+    "ESI Clear Glue GC2040 40ml": "Tidak mudah terbakar, tidak toksik, lutsinar",
+    "Elite Roller Stationery Glue RSG50 50ml": "Kepala roller untuk sapuan luas"
+   },
+   "oen": {
+    "Folio Office Glue (jernih) 150g": "Folio Office Glue (jernih) 150g",
+    "Folio Office Glue (jernih) 230g": "Folio Office Glue (jernih) 230g",
+    "Folio Office Glue (jernih) 1000g": "Folio Office Glue (jernih) 1000g",
+    "Folio White Glue (putih) 150g": "Folio White Glue (putih) 150g",
+    "Folio White Glue (putih) 230g": "Folio White Glue (putih) 230g",
+    "Folio White Glue (putih) 1000g": "Folio White Glue (putih) 1000g",
+    "Chunbe 5505GE (jernih) 1000ml": "Chunbe 5505GE (jernih) 1000ml",
+    "Chunbe Latex LT112 (putih) 1000ml": "Chunbe Latex LT112 (putih) 1000ml",
+    "Chunbe Handy Glue 2209SR 125ml": "Chunbe Handy Glue 2209SR 125ml",
+    "Chunbe Water Glue 5806 170ml": "Chunbe Water Glue 5806 170ml",
+    "ESI Clear Glue GC2040 40ml": "ESI Clear Glue GC2040 40ml",
+    "Elite Clear Glue ESG30 30ml": "Elite Clear Glue ESG30 30ml",
+    "Elite Roller Stationery Glue RSG50 50ml": "Elite Roller Stationery Glue RSG50 50ml",
+    "Hippo Glue 50ml": "Hippo Glue 50ml"
+   }
+  },
+  "08-10": {
+   "n": "Tape Dispenser",
+   "ne": "Tape Dispenser",
+   "o": [
+    "Astar TD187",
+    "Astar TD188",
+    "Astar TD189",
+    "Sanko Star SKS-113",
+    "Prosun PS8050 (besi, pita kotak)",
+    "Prosun PS8051 (plastik, pita kotak)"
+   ],
+   "at": 1796295871216,
+   "l1": "Model",
+   "ob": {
+    "Astar TD187": "9555078929643",
+    "Astar TD188": "9555078929650",
+    "Astar TD189": "9555078929667",
+    "Sanko Star SKS-113": "9555026308889",
+    "Prosun PS8050 (besi, pita kotak)": "6971274770019",
+    "Prosun PS8051 (plastik, pita kotak)": "6971274770057"
+   },
+   "od": {
+    "Astar TD187": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (4 warna)",
+    "Astar TD188": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (3 warna)",
+    "Astar TD189": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (3 warna)",
+    "Sanko Star SKS-113": "Heavy weight, tapak getah tidak licin, pisau boleh diganti",
+    "Prosun PS8050 (besi, pita kotak)": "Pemotong pita kotak besi, untuk pita sehingga 2\" lebar, teras 3\"",
+    "Prosun PS8051 (plastik, pita kotak)": "Pemotong pita kotak plastik, untuk pita sehingga 2\" lebar, teras 3\""
+   },
+   "ode": {
+    "Astar TD187": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (4 colours)",
+    "Astar TD188": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (3 colours)",
+    "Astar TD189": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (3 colours)",
+    "Sanko Star SKS-113": "Heavy weight, non-slip rubber base, replaceable blade",
+    "Prosun PS8050 (besi, pita kotak)": "Metal packing tape dispenser, for tape up to 2\" wide, 3\" core",
+    "Prosun PS8051 (plastik, pita kotak)": "Plastic packing tape dispenser, for tape up to 2\" wide, 3\" core"
+   },
+   "oen": {
+    "Astar TD187": "Astar TD187",
+    "Astar TD188": "Astar TD188",
+    "Astar TD189": "Astar TD189",
+    "Sanko Star SKS-113": "Sanko Star SKS-113",
+    "Prosun PS8050 (besi, pita kotak)": "Prosun PS8050 (besi, pita kotak)",
+    "Prosun PS8051 (plastik, pita kotak)": "Prosun PS8051 (plastik, pita kotak)"
+   }
+  },
+  "08-11": {
+   "n": "Paper Fastener",
+   "ne": "Paper Fasteners",
+   "o": [
+    "Astar PF509 (warna, 50 set)",
+    "Kijo PP8421 (6 pcs)"
+   ],
+   "at": 1796295871216,
+   "l1": "Jenis",
+   "ob": {
+    "Astar PF509 (warna, 50 set)": "9555078928158",
+    "Kijo PP8421 (6 pcs)": "9555299209081"
+   },
+   "oen": {
+    "Astar PF509 (warna, 50 set)": "Astar PF509 (warna, 50 set)",
+    "Kijo PP8421 (6 pcs)": "Kijo PP8421 (6 pcs)"
+   }
+  },
+  "08-12": {
+   "n": "Tali Hijau",
+   "ne": "Green File Tags",
+   "o": [
+    "6T",
+    "7T",
+    "8T",
+    "10T"
+   ],
+   "br": "Balliner",
+   "ob": {
+    "6T": "TALIHIJAU6T",
+    "8T": "55232",
+    "10T": "TALIHIJAU10T"
+   },
+   "d": "Balliner Treasury Tags OKK555, lebih kurang 100 utas sekotak",
+   "de": "Balliner treasury tags OKK555, approx. 100 pcs per box",
+   "at": 1796295871216
+  },
+  "04-03": {
+   "n": "CD / DVD",
+   "ne": "CD / DVD",
+   "o": [
+    "Ridata DVD-RW 4.7GB + casing",
+    "Sony CD-RW 700MB (10 pcs)",
+    "Casing CD"
+   ],
+   "ob": {
+    "Ridata DVD-RW 4.7GB + casing": "93495",
+    "Sony CD-RW 700MB (10 pcs)": "14001",
+    "Casing CD": "90305"
+   },
+   "at": 1796295871216,
+   "oen": {
+    "Ridata DVD-RW 4.7GB + casing": "Ridata DVD-RW 4.7GB + casing",
+    "Sony CD-RW 700MB (10 pcs)": "Sony CD-RW 700MB (10 pcs)",
+    "Casing CD": "Casing CD"
+   }
+  },
+  "07-20": {
+   "n": "Stamp Rack (Rak Cop)",
+   "ne": "Stamp Rack",
+   "o": [
+    "Astar ZH-2016 (16 cop)",
+    "Astar ZH-2114 (14 cop)",
+    "Unicorn USR-10 (10 cop)"
+   ],
+   "oen": {
+    "Astar ZH-2016 (16 cop)": "Astar ZH-2016 (16 cop)",
+    "Astar ZH-2114 (14 cop)": "Astar ZH-2114 (14 cop)",
+    "Unicorn USR-10 (10 cop)": "Unicorn USR-10 (10 cop)"
+   },
+   "ob": {
+    "Astar ZH-2016 (16 cop)": "9555078905913",
+    "Astar ZH-2114 (14 cop)": "9555078905937",
+    "Unicorn USR-10 (10 cop)": "9557368047273"
+   },
+   "l1": "Model",
+   "at": 1796295871216,
+   "od": {
+    "Astar ZH-2114 (14 cop)": "Warna rawak (4 warna)",
+    "Unicorn USR-10 (10 cop)": "Rak besi, muat 10 cop"
+   },
+   "ode": {
+    "Astar ZH-2114 (14 cop)": "Random colour (4 colours)",
+    "Unicorn USR-10 (10 cop)": "Metal finish, holds 10 stamps"
+   },
+   "d": "Rak berpusing untuk menyimpan cop getah berpemegang",
+   "de": "Rotating rack for handle rubber stamps"
+  },
+  "07-21": {
+   "n": "Reinforcement Ring",
+   "ne": "Reinforcement Rings",
+   "o": [
+    "Astar RT1100 (lutsinar)",
+    "Astar RW1000 (putih)",
+    "Yosogo 500W (putih)"
+   ],
+   "oen": {
+    "Astar RT1100 (lutsinar)": "Astar RT1100 (lutsinar)",
+    "Astar RW1000 (putih)": "Astar RW1000 (putih)",
+    "Yosogo 500W (putih)": "Yosogo 500W (putih)"
+   },
+   "ob": {
+    "Astar RT1100 (lutsinar)": "9555078902745",
+    "Astar RW1000 (putih)": "9555078902752",
+    "Yosogo 500W (putih)": "9556452305107"
+   },
+   "l1": "Model",
+   "at": 1796295871216,
+   "od": {
+    "Astar RT1100 (lutsinar)": "Lutsinar, 400 keping",
+    "Astar RW1000 (putih)": "Putih, 400 keping",
+    "Yosogo 500W (putih)": "Putih, pelekat sendiri"
+   },
+   "ode": {
+    "Astar RT1100 (lutsinar)": "Transparent, 400 pcs",
+    "Astar RW1000 (putih)": "White, 400 pcs",
+    "Yosogo 500W (putih)": "White, self-adhesive"
+   },
+   "d": "Pelekat cincin untuk menguatkan lubang kertas fail dan buku loose-leaf",
+   "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books"
   }
  },
  "newitems": {
@@ -3049,6 +3759,26 @@
    "o": [],
    "cat": "alat-tulis",
    "at": 1796287232075
+  },
+  "07-20": {
+   "n": "Stamp Rack (Rak Cop)",
+   "o": [
+    "Astar ZH-2016 (16 cop)",
+    "Astar ZH-2114 (14 cop)",
+    "Unicorn USR-10 (10 cop)"
+   ],
+   "cat": "marker",
+   "at": 1796295871216
+  },
+  "07-21": {
+   "n": "Reinforcement Ring",
+   "o": [
+    "Astar RT1100 (lutsinar)",
+    "Astar RW1000 (putih)",
+    "Yosogo 500W (putih)"
+   ],
+   "cat": "pejabat",
+   "at": 1796295871216
   }
  },
  "layout": {
@@ -3124,6 +3854,7 @@
      "05-14",
      "05-16",
      "07-03",
+     "07-20",
      "05-23",
      "05-25",
      "05-24"
@@ -3161,6 +3892,7 @@
      "08-09",
      "08-10",
      "08-11",
+     "07-21",
      "08-12",
      "08-19",
      "08-20",
@@ -3962,6 +4694,15 @@
   ],
   "08-33": [
    "08-32"
+  ],
+  "07-20": [
+   "05-15",
+   "05-17",
+   "07-03"
+  ],
+  "07-21": [
+   "07-07",
+   "08-11"
   ]
  }
 }
