@@ -166,6 +166,10 @@
   "08-06": {
    "asset": "7b2fd2b95a518e6520c47d2d04c320ad",
    "at": 1796282330211
+  },
+  "08-24": {
+   "asset": "0f8ae5773faa2a805f0c4a9f6259d708",
+   "at": 1796285007784
   }
  },
  "items": {
@@ -2598,6 +2602,35 @@
     "Refill 169103 (2 pcs)": "73779205831811ee082ad828a1c0923f"
    },
    "at": 1796277016157
+  },
+  "08-24": {
+   "n": "Cutting Mat Astar",
+   "ne": "Astar Cutting Mat",
+   "br": "Astar",
+   "l1": "Saiz",
+   "o": [
+    "A4 (A3002)",
+    "A3 (A3003)"
+   ],
+   "oen": {
+    "A4 (A3002)": "A4 (A3002)",
+    "A3 (A3003)": "A3 (A3003)"
+   },
+   "oimg": {
+    "A4 (A3002)": "0f8ae5773faa2a805f0c4a9f6259d708",
+    "A3 (A3003)": "9326d519b7066f979748ca063214c6f0"
+   },
+   "od": {
+    "A4 (A3002)": "Astar Cutting Mat A3002 (A4)\nAlas pemotong dengan grid cetakan (cm), 28 × 20",
+    "A3 (A3003)": "Astar Cutting Mat A3003 (A3)\nAlas pemotong dengan grid cetakan (cm), 43 × 28"
+   },
+   "ode": {
+    "A4 (A3002)": "Astar Cutting Mat A3002 (A4)\nPrinted cm grid, 28 × 20",
+    "A3 (A3003)": "Astar Cutting Mat A3003 (A3)\nPrinted cm grid, 43 × 28"
+   },
+   "d": "Alas pemotong untuk guna dengan cutter",
+   "de": "Cutting mat for use with a cutter",
+   "at": 1796285007784
   }
  },
  "newitems": {
@@ -2768,6 +2801,15 @@
    ],
    "cat": "alat-tulis",
    "at": 1796277016157
+  },
+  "08-24": {
+   "n": "Cutting Mat Astar",
+   "o": [
+    "A4 (A3002)",
+    "A3 (A3003)"
+   ],
+   "cat": "pejabat",
+   "at": 1796285007784
   }
  },
  "layout": {
@@ -2883,6 +2925,7 @@
      "08-12",
      "08-19",
      "08-20",
+     "08-24",
      "08-21"
     ],
     "alat-tulis": [
@@ -3425,11 +3468,13 @@
   "08-19": [
    "08-20",
    "07-14",
-   "08-18"
+   "08-18",
+   "08-24"
   ],
   "08-20": [
    "08-19",
-   "08-18"
+   "08-18",
+   "08-24"
   ],
   "08-21": [
    "07-08",
@@ -3644,9 +3689,8 @@
    "08-13"
   ],
   "08-24": [
-   "08-28",
-   "08-31",
-   "08-25"
+   "08-19",
+   "08-20"
   ],
   "08-25": [
    "08-24",
