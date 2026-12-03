@@ -1229,27 +1229,35 @@
   },
   "06-02": {
    "n": "Sampul Surat Panjang",
-   "ne": "Long Envelope",
    "o": [
     "4\" × 9\"",
     "4½\" × 9½\"",
     "4\" × 9\" Bertingkap",
     "4½\" × 9½\" Bertingkap"
    ],
+   "at": 1796264063219,
+   "ne": "Long Envelope",
+   "oimg": {
+    "4\" × 9\"": "1acac6938c75cd6a29efe2eb6b50364d",
+    "4½\" × 9½\"": "b90a7f3b5dfe19d335d07fc84a19fd4c",
+    "4\" × 9\" Bertingkap": "36b8be81125cef916817cdb2dbdaf274",
+    "4½\" × 9½\" Bertingkap": "ff92370852acb243a5db83ac90d9a3d9"
+   },
    "oen": {
     "4\" × 9\" Bertingkap": "4\" × 9\" Window",
     "4½\" × 9½\" Bertingkap": "4½\" × 9½\" Window"
    },
-   "o2": [
-    "Putih",
-    "Coklat"
-   ],
-   "o2en": {
-    "Putih": "White",
-    "Coklat": "Brown"
-   },
+   "br": "LION FILES",
    "l1": "Saiz / Size",
-   "l2": "Warna / Colour",
+   "l3": "Unit",
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
    "oc": {
     "4\" × 9\"|Putih": "E1W4090S",
     "4\" × 9\"|Coklat": "E7M4090",
@@ -1262,28 +1270,15 @@
     "4\" × 9\" Bertingkap|Coklat",
     "4½\" × 9½\" Bertingkap|Coklat"
    ],
-   "oimg": {
-    "4\" × 9\"|Putih": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\"|Coklat": "693622020ba91edf9d234d842c4f69c9",
-    "4\" × 9\"": "1acac6938c75cd6a29efe2eb6b50364d",
-    "4\" × 9\" Bertingkap|Putih": "36b8be81125cef916817cdb2dbdaf274",
-    "4\" × 9\" Bertingkap": "36b8be81125cef916817cdb2dbdaf274",
-    "4½\" × 9½\"|Putih": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\"|Coklat": "9dbda305535ac037266b01d2d968e2d2",
-    "4½\" × 9½\"": "b90a7f3b5dfe19d335d07fc84a19fd4c",
-    "4½\" × 9½\" Bertingkap|Putih": "ff92370852acb243a5db83ac90d9a3d9",
-    "4½\" × 9½\" Bertingkap": "ff92370852acb243a5db83ac90d9a3d9"
-   },
-   "at": 1795942094495,
-   "o3": [
-    "Pek",
-    "Kotak"
+   "o2": [
+    "Putih",
+    "Coklat"
    ],
-   "o3en": {
-    "Pek": "Pack",
-    "Kotak": "Box"
+   "o2en": {
+    "Putih": "White",
+    "Coklat": "Brown"
    },
-   "l3": "Unit"
+   "l2": "Warna / Colour"
   },
   "06-03": {
    "n": "Sampul Surat Sederhana",
