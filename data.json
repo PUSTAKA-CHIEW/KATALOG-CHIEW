@@ -154,6 +154,14 @@
   "05-25": {
    "asset": "c4a26709553e28263b44e12d22778b45",
    "at": 1796274348132
+  },
+  "08-22": {
+   "asset": "a2c57a4fc3a8360161e224552e75d540",
+   "at": 1796277016157
+  },
+  "08-23": {
+   "asset": "45f2562456e47d992cf67abb92dd87dc",
+   "at": 1796277016157
   }
  },
  "items": {
@@ -2210,70 +2218,29 @@
    "ne": "Cutter Blades (Refill)"
   },
   "08-06": {
+   "n": "Correction Tape Paper Mate",
+   "ne": "Correction Tape Paper Mate",
+   "br": "Paper Mate",
    "l1": "Model",
    "o": [
-    "Paper Mate DryLine Ultra",
-    "Paper Mate DryLine Ultra Refill (2 pcs)",
-    "Plus Whiper MR WH-605",
-    "Faber-Castell One Touch + Refill",
-    "Faber-Castell Flexi-Roller + Refill",
-    "Plus Whiper MR Refill",
-    "Faber-Castell Glide",
-    "Faber-Castell Refill 169103 (2 pcs)",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)"
+    "DryLine Ultra",
+    "DryLine Ultra Refill (2 pcs)"
    ],
-   "oen": {
-    "Paper Mate DryLine Ultra": "Paper Mate DryLine Ultra",
-    "Paper Mate DryLine Ultra Refill (2 pcs)": "Paper Mate DryLine Ultra Refill (2 pcs)",
-    "Plus Whiper MR WH-605": "Plus Whiper MR WH-605",
-    "Faber-Castell One Touch + Refill": "Faber-Castell One Touch + Refill",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller + Refill",
-    "Plus Whiper MR Refill": "Plus Whiper MR Refill",
-    "Faber-Castell Glide": "Faber-Castell Glide",
-    "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell Refill 169103 (2 pcs)",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "Plus Whiper MR Refill Double Value Pack (2 pcs)"
-   },
-   "ob": {
-    "Paper Mate DryLine Ultra": "9555125626921",
-    "Paper Mate DryLine Ultra Refill (2 pcs)": "9555125626983",
-    "Plus Whiper MR WH-605": "4977564527754",
-    "Faber-Castell One Touch + Refill": "9555684651860",
-    "Faber-Castell Flexi-Roller + Refill": "9555684632036",
-    "Plus Whiper MR Refill": "4977564527785",
-    "Faber-Castell Glide": "9556089007290",
-    "Faber-Castell Refill 169103 (2 pcs)": "9556089007306",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "4977564720414"
-   },
    "od": {
-    "Paper Mate DryLine Ultra": "Correction tape Paper Mate DryLine Ultra, 5mm × 6m\nMudah diisi semula (refill dijual berasingan)",
-    "Paper Mate DryLine Ultra Refill (2 pcs)": "Refill correction tape Paper Mate DryLine Ultra, 5mm × 6m, 2 biji sepek",
-    "Plus Whiper MR WH-605": "Correction tape Plus Whiper MR WH-605, 5mm × 6m\nKepala mini roller; 2 hala: tarik untuk ayat penuh, tolak untuk huruf tunggal\nBoleh diisi semula",
-    "Faber-Castell One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, dengan 1 refill (2 × 6m)\nWarna rawak (biru, ungu, turkuois, merah jambu, hijau)\nTekan untuk guna, tekan untuk simpan; boleh guna sebelah tangan",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, dengan 1 refill\nWarna rawak (kuning, merah jambu, biru muda, hijau limau)\nPanduan roller untuk pembetulan yang tepat",
-    "Plus Whiper MR Refill": "Refill correction tape Plus, 5mm × 6m\nAntibakteria (SIAA, ISO 22196)\nUntuk Plus Whiper MR WH-605",
-    "Faber-Castell Glide": "Warna rawak\nPita pembetulan 5mm × 6m, boleh isi semula\nDengan penutup pelindung dan klip memo\nSet: 1 pita + 1 isi semula",
-    "Faber-Castell Refill 169103 (2 pcs)": "Isi semula pita pembetulan, 2 biji, 5mm × 6m\nSesuai untuk Faber-Castell Glide dan Flexi-Roller",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "Refill correction tape untuk Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nPek 2 biji (Double Value Pack)"
+    "DryLine Ultra": "Correction tape Paper Mate DryLine Ultra, 5mm × 6m\nMudah diisi semula (refill dijual berasingan)",
+    "DryLine Ultra Refill (2 pcs)": "Refill correction tape Paper Mate DryLine Ultra, 5mm × 6m, 2 biji sepek"
    },
    "ode": {
-    "Paper Mate DryLine Ultra": "Paper Mate DryLine Ultra correction tape, 5mm × 6m\nEasy to refill (refill sold separately)",
-    "Paper Mate DryLine Ultra Refill (2 pcs)": "Paper Mate DryLine Ultra correction tape refill, 5mm × 6m, 2 per pack",
-    "Plus Whiper MR WH-605": "Plus Whiper MR WH-605 correction tape, 5mm × 6m\nMini roller head; 2-way corrections: pull for a whole sentence, push for a letter\nRefillable",
-    "Faber-Castell One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, with 1 refill (2 × 6m)\nRandom colour (blue, purple, turquoise, pink, green)\nPush to use, press to retract; one-handed operation",
-    "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, with 1 refill\nRandom colour (yellow, pink, light blue, lime green)\nRoller guide for precise correction",
-    "Plus Whiper MR Refill": "Plus correction tape refill, 5mm × 6m\nAntibacterial (SIAA, ISO 22196)\nFor Plus Whiper MR WH-605",
-    "Faber-Castell Glide": "Random colour\nCorrection tape 5mm × 6m, refillable\nWith protective cover and memo clip\nSet: 1 tape + 1 refill",
-    "Faber-Castell Refill 169103 (2 pcs)": "Correction tape refills, 2 pcs, 5mm × 6m\nCompatible with Faber-Castell Glide and Flexi-Roller",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "Correction tape refill for Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nDouble Value Pack (2 pcs)"
+    "DryLine Ultra": "Paper Mate DryLine Ultra correction tape, 5mm × 6m\nEasy to refill (refill sold separately)",
+    "DryLine Ultra Refill (2 pcs)": "Paper Mate DryLine Ultra correction tape refill, 5mm × 6m, 2 per pack"
    },
-   "n": "Correction Tape",
-   "oimg": {
-    "Faber-Castell Glide": "45f2562456e47d992cf67abb92dd87dc",
-    "Faber-Castell One Touch + Refill": "a4e2b89641f4ab916e99f3fd7431d0b0",
-    "Faber-Castell Refill 169103 (2 pcs)": "73779205831811ee082ad828a1c0923f",
-    "Faber-Castell Flexi-Roller + Refill": "e9f5f9948ffca549c61ce809b9f0d890",
-    "Plus Whiper MR WH-605": "a2c57a4fc3a8360161e224552e75d540",
-    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "d85a8a2d583df6ab358eac2353c51e0e"
+   "ob": {
+    "DryLine Ultra": "9555125626921",
+    "DryLine Ultra Refill (2 pcs)": "9555125626983"
+   },
+   "oen": {
+    "DryLine Ultra": "DryLine Ultra",
+    "DryLine Ultra Refill (2 pcs)": "DryLine Ultra Refill (2 pcs)"
    }
   },
   "08-21": {
@@ -2533,6 +2500,85 @@
     "E/PSP30 (Pocket Plus 30)": "For COLOP Pocket Plus 30 stamp",
     "E/PSP40 (Pocket Plus 40)": "For COLOP Pocket Plus 40 stamp"
    }
+  },
+  "08-22": {
+   "n": "Correction Tape Plus",
+   "ne": "Correction Tape Plus",
+   "br": "Plus",
+   "l1": "Model",
+   "o": [
+    "Whiper MR WH-605",
+    "Whiper MR Refill",
+    "Whiper MR Refill Double Value Pack (2 pcs)"
+   ],
+   "od": {
+    "Whiper MR WH-605": "Correction tape Plus Whiper MR WH-605, 5mm × 6m\nKepala mini roller; 2 hala: tarik untuk ayat penuh, tolak untuk huruf tunggal\nBoleh diisi semula",
+    "Whiper MR Refill": "Refill correction tape Plus, 5mm × 6m\nAntibakteria (SIAA, ISO 22196)\nUntuk Plus Whiper MR WH-605",
+    "Whiper MR Refill Double Value Pack (2 pcs)": "Refill correction tape untuk Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nPek 2 biji (Double Value Pack)"
+   },
+   "ode": {
+    "Whiper MR WH-605": "Plus Whiper MR WH-605 correction tape, 5mm × 6m\nMini roller head; 2-way corrections: pull for a whole sentence, push for a letter\nRefillable",
+    "Whiper MR Refill": "Plus correction tape refill, 5mm × 6m\nAntibacterial (SIAA, ISO 22196)\nFor Plus Whiper MR WH-605",
+    "Whiper MR Refill Double Value Pack (2 pcs)": "Correction tape refill for Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nDouble Value Pack (2 pcs)"
+   },
+   "ob": {
+    "Whiper MR WH-605": "4977564527754",
+    "Whiper MR Refill": "4977564527785",
+    "Whiper MR Refill Double Value Pack (2 pcs)": "4977564720414"
+   },
+   "oen": {
+    "Whiper MR WH-605": "Whiper MR WH-605",
+    "Whiper MR Refill": "Whiper MR Refill",
+    "Whiper MR Refill Double Value Pack (2 pcs)": "Whiper MR Refill Double Value Pack (2 pcs)"
+   },
+   "oimg": {
+    "Whiper MR WH-605": "a2c57a4fc3a8360161e224552e75d540",
+    "Whiper MR Refill Double Value Pack (2 pcs)": "d85a8a2d583df6ab358eac2353c51e0e"
+   },
+   "at": 1796277016157
+  },
+  "08-23": {
+   "n": "Correction Tape Faber-Castell",
+   "ne": "Correction Tape Faber-Castell",
+   "br": "Faber-Castell",
+   "l1": "Model",
+   "o": [
+    "Glide",
+    "One Touch + Refill",
+    "Flexi-Roller + Refill",
+    "Refill 169103 (2 pcs)"
+   ],
+   "od": {
+    "Glide": "Warna rawak\nPita pembetulan 5mm × 6m, boleh isi semula\nDengan penutup pelindung dan klip memo\nSet: 1 pita + 1 isi semula",
+    "One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, dengan 1 refill (2 × 6m)\nWarna rawak (biru, ungu, turkuois, merah jambu, hijau)\nTekan untuk guna, tekan untuk simpan; boleh guna sebelah tangan",
+    "Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, dengan 1 refill\nWarna rawak (kuning, merah jambu, biru muda, hijau limau)\nPanduan roller untuk pembetulan yang tepat",
+    "Refill 169103 (2 pcs)": "Isi semula pita pembetulan, 2 biji, 5mm × 6m\nSesuai untuk Faber-Castell Glide dan Flexi-Roller"
+   },
+   "ode": {
+    "Glide": "Random colour\nCorrection tape 5mm × 6m, refillable\nWith protective cover and memo clip\nSet: 1 tape + 1 refill",
+    "One Touch + Refill": "Faber-Castell One Touch Corrector 169204, 5mm × 6m, with 1 refill (2 × 6m)\nRandom colour (blue, purple, turquoise, pink, green)\nPush to use, press to retract; one-handed operation",
+    "Flexi-Roller + Refill": "Faber-Castell Flexi-Roller Corrector 169202, 5mm × 6m, with 1 refill\nRandom colour (yellow, pink, light blue, lime green)\nRoller guide for precise correction",
+    "Refill 169103 (2 pcs)": "Correction tape refills, 2 pcs, 5mm × 6m\nCompatible with Faber-Castell Glide and Flexi-Roller"
+   },
+   "ob": {
+    "Glide": "9556089007290",
+    "One Touch + Refill": "9555684651860",
+    "Flexi-Roller + Refill": "9555684632036",
+    "Refill 169103 (2 pcs)": "9556089007306"
+   },
+   "oen": {
+    "Glide": "Glide",
+    "One Touch + Refill": "One Touch + Refill",
+    "Flexi-Roller + Refill": "Flexi-Roller + Refill",
+    "Refill 169103 (2 pcs)": "Refill 169103 (2 pcs)"
+   },
+   "oimg": {
+    "Glide": "45f2562456e47d992cf67abb92dd87dc",
+    "One Touch + Refill": "a4e2b89641f4ab916e99f3fd7431d0b0",
+    "Flexi-Roller + Refill": "e9f5f9948ffca549c61ce809b9f0d890",
+    "Refill 169103 (2 pcs)": "73779205831811ee082ad828a1c0923f"
+   },
+   "at": 1796277016157
   }
  },
  "newitems": {
@@ -2683,6 +2729,27 @@
    ],
    "cat": "marker",
    "at": 1796274348132
+  },
+  "08-22": {
+   "n": "Correction Tape Plus",
+   "o": [
+    "Whiper MR WH-605",
+    "Whiper MR Refill",
+    "Whiper MR Refill Double Value Pack (2 pcs)"
+   ],
+   "cat": "alat-tulis",
+   "at": 1796277016157
+  },
+  "08-23": {
+   "n": "Correction Tape Faber-Castell",
+   "o": [
+    "Glide",
+    "One Touch + Refill",
+    "Flexi-Roller + Refill",
+    "Refill 169103 (2 pcs)"
+   ],
+   "cat": "alat-tulis",
+   "at": 1796277016157
   }
  },
  "layout": {
@@ -2812,6 +2879,8 @@
      "08-16",
      "08-05",
      "08-06",
+     "08-22",
+     "08-23",
      "08-17",
      "08-18"
     ],
@@ -3352,12 +3421,13 @@
    "08-15",
    "08-05",
    "08-06",
-   "08-14"
+   "08-22"
   ],
   "08-14": [
    "08-13",
    "08-05",
-   "08-06"
+   "08-06",
+   "08-22"
   ],
   "05-01": [
    "05-18",
@@ -3389,17 +3459,20 @@
   "08-16": [
    "08-15",
    "08-05",
-   "08-06"
+   "08-06",
+   "08-22"
   ],
   "08-05": [
    "08-06",
-   "08-13",
-   "08-14"
+   "08-22",
+   "08-23",
+   "08-13"
   ],
   "08-06": [
+   "08-22",
+   "08-23",
    "08-05",
-   "08-13",
-   "08-14"
+   "08-13"
   ],
   "08-17": [
    "08-18",
@@ -3541,12 +3614,16 @@
    "08-22"
   ],
   "08-22": [
-   "08-29",
-   "08-25"
+   "08-06",
+   "08-23",
+   "08-05",
+   "08-13"
   ],
   "08-23": [
-   "08-27",
-   "08-26"
+   "08-06",
+   "08-22",
+   "08-05",
+   "08-13"
   ],
   "08-24": [
    "08-28",
