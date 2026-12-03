@@ -364,7 +364,15 @@
     "S110 (7 × 51 mm)": "8e96621c1c02a6de986bc24e67103db7",
     "P15 (9 × 68 mm)": "70e9570fd2a1f843776750dbc4a8694b"
    },
-   "br": "AE STAMP"
+   "br": "AE STAMP",
+   "od": {
+    "P15 (9 × 68 mm)": "Saiz cetakan 10 × 69 mm\nBantal dakwat ganti: E/15",
+    "S110 (7 × 51 mm)": "Bantal dakwat ganti: E/12"
+   },
+   "ode": {
+    "P15 (9 × 68 mm)": "Imprint size 10 × 69 mm\nSpare pad: E/15",
+    "S110 (7 × 51 mm)": "Spare pad: E/12"
+   }
   },
   "05-16": {
    "n": "COLOP Chop Bulat Dakwat Sendiri (R24 / R30)",
@@ -377,7 +385,17 @@
     "R24 (23 mm)": "1198ac1420159a6bcf0d96eb2edfd308",
     "R30 (29 mm)": "cbf6abc0efd8bab22325be1fe31a427a"
    },
-   "br": "AE STAMP"
+   "br": "AE STAMP",
+   "od": {
+    "R30 (29 mm)": "Saiz cetakan Ø 30 mm, sehingga 5 baris\nDengan penutup lutsinar\nBantal dakwat ganti: E/R30",
+    "R24 (23 mm)": "Bantal dakwat ganti: E/R24"
+   },
+   "ode": {
+    "R30 (29 mm)": "Imprint size Ø 30 mm, up to 5 lines\nWith transparent cap\nSpare pad: E/R30",
+    "R24 (23 mm)": "Spare pad: E/R24"
+   },
+   "d": "Cop bulat dakwat sendiri COLOP Printer R, sering digunakan sebagai cop rasmi",
+   "de": "COLOP Printer R round self-inking stamp, often used as an official stamp"
   },
   "09-12": {
    "hidden": true,
@@ -477,7 +495,19 @@
     "Pocket Plus 30 (17 × 37 mm)": "251b554a8f074e1745451ff921d3c6ec",
     "Pocket Plus 40 (22 × 58 mm)": "8bc61d574c9e15e85b3be0c03f72ff09"
    },
-   "br": "AE STAMP"
+   "br": "AE STAMP",
+   "od": {
+    "Pocket Plus 20 (13 × 37 mm)": "Saiz cetakan 14 × 38 mm, sehingga 4 baris\nBantal dakwat ganti: E/PSP20",
+    "Pocket Plus 30 (17 × 37 mm)": "Saiz cetakan 18 × 47 mm, sehingga 5 baris\nBantal dakwat ganti: E/PSP30",
+    "Pocket Plus 40 (22 × 58 mm)": "Saiz cetakan 23 × 59 mm, sehingga 6 baris\nBantal dakwat ganti: E/PSP40"
+   },
+   "ode": {
+    "Pocket Plus 20 (13 × 37 mm)": "Imprint size 14 × 38 mm, up to 4 lines\nSpare pad: E/PSP20",
+    "Pocket Plus 30 (17 × 37 mm)": "Imprint size 18 × 47 mm, up to 5 lines\nSpare pad: E/PSP30",
+    "Pocket Plus 40 (22 × 58 mm)": "Imprint size 23 × 59 mm, up to 6 lines\nSpare pad: E/PSP40"
+   },
+   "d": "Cop poket dakwat sendiri COLOP Pocket Stamp Plus\nBuka, cop dan tutup dengan sebelah tangan\nBoleh simpan dalam poket, gantung di leher atau pada rantai kunci",
+   "de": "COLOP Pocket Stamp Plus self-inking pocket stamp\nOpen, stamp and close with one hand\nCarry in a pocket, around the neck or on a keyring"
   },
   "05-12": {
    "n": "COLOP Printer (Chop Dakwat Sendiri)",
@@ -499,7 +529,24 @@
     "P60 (36x75mm)": "fba13108e35ce0f122cba02ed37bbbec"
    },
    "br": "AE STAMP",
-   "de": "Stamp Shape: Rectangle\nInk Type: Water-based ink\nRubber: Red rubber\nInk refillable: Yes"
+   "de": "COLOP Printer self-inking stamp with built-in ink pad\nTransparent base for perfect imprint alignment",
+   "od": {
+    "P10 (9 × 26 mm)": "Saiz cetakan 10 × 27 mm, sehingga 3 baris\nBantal dakwat ganti: E/10",
+    "P20 (13 × 37 mm)": "Saiz cetakan 14 × 38 mm, sehingga 4 baris\nBantal dakwat ganti: E/20",
+    "P30 (17 × 46 mm)": "Saiz cetakan 18 × 47 mm, sehingga 5 baris\nBantal dakwat ganti: E/30",
+    "P40 (21 × 57 mm)": "Saiz cetakan 23 × 59 mm, sehingga 6 baris\nBantal dakwat ganti: E/40",
+    "P50 (29 × 68 mm)": "Saiz cetakan 30 × 69 mm\nBantal dakwat ganti: E/50/1",
+    "P60 (36x75mm)": "Saiz cetakan 37 × 76 mm\nBantal dakwat ganti: E/60"
+   },
+   "ode": {
+    "P10 (9 × 26 mm)": "Imprint size 10 × 27 mm, up to 3 lines\nSpare pad: E/10",
+    "P20 (13 × 37 mm)": "Imprint size 14 × 38 mm, up to 4 lines\nSpare pad: E/20",
+    "P30 (17 × 46 mm)": "Imprint size 18 × 47 mm, up to 5 lines\nSpare pad: E/30",
+    "P40 (21 × 57 mm)": "Imprint size 23 × 59 mm, up to 6 lines\nSpare pad: E/40",
+    "P50 (29 × 68 mm)": "Imprint size 30 × 69 mm\nSpare pad: E/50/1",
+    "P60 (36x75mm)": "Imprint size 37 × 76 mm\nSpare pad: E/60"
+   },
+   "d": "Cop dakwat sendiri COLOP Printer, dengan bantal dakwat terbina dalam\nTapak lutsinar untuk letak cop dengan tepat"
   },
   "02-11": {
    "n": "PVC Cover A4",
