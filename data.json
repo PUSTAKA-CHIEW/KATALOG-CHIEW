@@ -2524,32 +2524,28 @@
   },
   "07-03": {
    "n": "Date Stamp",
-   "ne": "Astar Date Stamp",
-   "br": "Astar",
-   "l1": "Saiz",
    "o": [
     "D3 (5mm)",
     "D4 (4mm)",
     "D5 (3mm)"
    ],
-   "oen": {
-    "D3 (5mm)": "D3 (5mm)",
-    "D4 (4mm)": "D4 (4mm)",
-    "D5 (3mm)": "D5 (3mm)"
-   },
+   "at": 1796294427551,
+   "ne": "Date Stamp",
    "ob": {
     "D3 (5mm)": "9555078909942",
     "D4 (4mm)": "9555078909966",
     "D5 (3mm)": "9555078911846"
    },
-   "at": 1796272578466,
    "oimg": {
     "D3 (5mm)": "6978226ebb7647789ee11807c2eb6248",
     "D4 (4mm)": "1d86c4aae44353aee4410bb445c2ed85",
     "D5 (3mm)": "1dabdbdab85916942b139bf9c6d5076c"
    },
-   "d": "Cop tarikh (hari, bulan, tahun)\nPerlu bantal dakwat berasingan",
-   "de": "Date stamp (day, month, year)\nSeparate ink pad required",
+   "oen": {
+    "D3 (5mm)": "D3 (5mm)",
+    "D4 (4mm)": "D4 (4mm)",
+    "D5 (3mm)": "D5 (3mm)"
+   },
    "od": {
     "D3 (5mm)": "Saiz tarikh 5 mm",
     "D4 (4mm)": "Saiz tarikh 4 mm",
@@ -2559,7 +2555,11 @@
     "D3 (5mm)": "Date size 5 mm",
     "D4 (4mm)": "Date size 4 mm",
     "D5 (3mm)": "Date size 3 mm"
-   }
+   },
+   "br": "Astar",
+   "d": "Cop tarikh (hari, bulan, tahun)\nPerlu bantal dakwat berasingan",
+   "de": "Date stamp (day, month, year)\nSeparate ink pad required",
+   "l1": "Saiz"
   },
   "05-23": {
    "n": "Dakwat Bantal Cop COLOP 801",
