@@ -2547,19 +2547,22 @@
     "D5 (3mm)": "D5 (3mm)"
    },
    "od": {
-    "D3 (5mm)": "Saiz tarikh 5 mm",
-    "D4 (4mm)": "Saiz tarikh 4 mm",
-    "D5 (3mm)": "Saiz tarikh 3 mm"
+    "D3 (5mm)": "Saiz tarikh 5 mm, paling besar\nSesuai untuk cop yang mudah dibaca, contoh fail dan kotak",
+    "D4 (4mm)": "Saiz tarikh 4 mm, saiz sederhana\nSaiz biasa untuk dokumen pejabat",
+    "D5 (3mm)": "Saiz tarikh 3 mm, paling kecil\nSesuai untuk ruang sempit, contoh resit dan borang"
    },
    "ode": {
-    "D3 (5mm)": "Date size 5 mm",
-    "D4 (4mm)": "Date size 4 mm",
-    "D5 (3mm)": "Date size 3 mm"
+    "D3 (5mm)": "Date size 5 mm, the largest\nGood for easy-to-read stamps, e.g. files and boxes",
+    "D4 (4mm)": "Date size 4 mm, medium\nStandard size for office documents",
+    "D5 (3mm)": "Date size 3 mm, the smallest\nGood for small spaces, e.g. receipts and forms"
    },
    "br": "Astar",
    "d": "Cop tarikh (hari, bulan, tahun)\nPerlu bantal dakwat berasingan",
    "de": "Date stamp (day, month, year)\nSeparate ink pad required",
-   "l1": "Saiz"
+   "l1": "Saiz",
+   "gal": [
+    "051e846667fe36427debd884aa6aa65c"
+   ]
   },
   "05-23": {
    "n": "Dakwat Bantal Cop COLOP 801",
@@ -3120,6 +3123,7 @@
      "05-13",
      "05-14",
      "05-16",
+     "07-03",
      "05-23",
      "05-25",
      "05-24"
@@ -3136,7 +3140,6 @@
     "pejabat": [
      "07-01",
      "07-02",
-     "07-03",
      "07-04",
      "07-05",
      "07-06",
