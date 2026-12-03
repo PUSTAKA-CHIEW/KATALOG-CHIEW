@@ -1622,7 +1622,8 @@
    },
    "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
-   "at": 1796000000000
+   "at": 1796000000000,
+   "n": "Binding Tape 24mm"
   },
   "10-06": {
    "br": "W/B",
@@ -1649,7 +1650,8 @@
    },
    "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
-   "at": 1796000000000
+   "at": 1796000000000,
+   "n": "Binding Tape 36mm"
   },
   "10-07": {
    "br": "W/B",
@@ -1676,7 +1678,8 @@
    },
    "d": "Pita kain (cloth tape) W/B, panjang 7 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 7 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
-   "at": 1796000000000
+   "at": 1796000000000,
+   "n": "Binding Tape 48mm"
   },
   "08-09": {
    "n": "Glue Stick",
@@ -2064,7 +2067,8 @@
    "br": "LION",
    "bc": "9555017600060",
    "d": "Voucher file 3 inci, model AFV401\nLion File",
-   "de": "3 inch voucher file, model AFV401\nLion File"
+   "de": "3 inch voucher file, model AFV401\nLion File",
+   "n": "Voucher File"
   },
   "09-14": {
    "n": "Sheet Protector",
@@ -2114,7 +2118,8 @@
     "0411A Kecil (9mm)": "5dcefde3d9a2d9b71a070b8c37289a93",
     "0426A Besar (18mm)": "430b420b8aa03ae8271a9f0152cd1d5a"
    },
-   "at": 1796264190987
+   "at": 1796264190987,
+   "n": "Cutter"
   },
   "08-20": {
    "br": "SDI",
@@ -2163,7 +2168,9 @@
     "1403C Kecil (9mm)": "fc0b15efeeba1a2b215a7d0fce122205",
     "1404C Besar (18mm)": "4437f0265a380282c245bb3d1bfe51b1",
     "1361C Pen Knife 30°": "9a6097210a1e406e4fdee79a54921c57"
-   }
+   },
+   "n": "Mata Cutter (Refill)",
+   "ne": "Cutter Blades (Refill)"
   },
   "08-06": {
    "l1": "Model",
@@ -2213,7 +2220,8 @@
     "Plus Whiper MR Refill": "Plus correction tape refill, 5mm × 6m\nAntibacterial (SIAA, ISO 22196)\nFor Plus Whiper MR WH-605",
     "Faber-Castell Glide": "Faber-Castell Glide correction tape, 5mm × 6m\nRefillable, quick and easy to refill",
     "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell 169103 correction tape refill, 2 per pack"
-   }
+   },
+   "n": "Correction Tape"
   }
  },
  "newitems": {
