@@ -126,6 +126,10 @@
   "09-01": {
    "asset": "1d1d00227223c652d18754d8832e4e07",
    "at": 1796197283582
+  },
+  "08-19": {
+   "asset": "5dcefde3d9a2d9b71a070b8c37289a93",
+   "at": 1796263596137
   }
  },
  "items": {
@@ -2129,6 +2133,10 @@
    "ode": {
     "0411A Kecil (9mm)": "SDI 0411A cutter, small\n9mm snap-off blade (9 × 80 mm)\nManual blade lock for safe cutting",
     "0426A Besar (18mm)": "SDI 0426A cutter, large\n18mm snap-off blade (18 × 100 mm)\nManual blade lock, for heavier cutting"
+   },
+   "oimg": {
+    "0411A Kecil (9mm)": "5dcefde3d9a2d9b71a070b8c37289a93",
+    "0426A Besar (18mm)": "089174beb8d3ad6b6d3e7025c207e068"
    }
   },
   "08-20": {
