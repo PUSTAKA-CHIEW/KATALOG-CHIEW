@@ -2143,14 +2143,8 @@
     "Kotak (20 pcs)": "Box (20 pcs)"
    },
    "l2": "Unit",
-   "o2d": {
-    "Pcs": "1 case",
-    "Kotak (20 pcs)": "1 kotak = 20 cases"
-   },
-   "o2de": {
-    "Pcs": "1 case",
-    "Kotak (20 pcs)": "1 box = 20 cases"
-   },
+   "o2d": {},
+   "o2de": {},
    "oc": {
     "1403C Kecil (9mm)|Pcs": "4711734540316",
     "1404C Besar (18mm)|Pcs": "4711734540415",
@@ -2159,12 +2153,24 @@
    "od": {
     "1403C Kecil (9mm)": "Mata pisau snap-off SDI No.1403C\n9 × 80mm, tebal 0.4mm, sudut 58°\n10 keping setiap bekas\nUntuk cutter kecil SDI 0411A",
     "1404C Besar (18mm)": "Mata pisau snap-off SDI No.1404C\n17.7 × 100mm, tebal 0.5mm, sudut 60°\n10 keping setiap bekas\nUntuk cutter besar SDI 0426A",
-    "1361C Pen Knife 30°": "Mata pisau snap-off SDI No.1361C\n9 × 73.4mm, tebal 0.4mm, sudut 30°"
+    "1361C Pen Knife 30°": "Mata pisau snap-off SDI No.1361C\n9 × 73.4mm, tebal 0.4mm, sudut 30°",
+    "1403C Kecil (9mm)|Pcs": "Mata pisau snap-off SDI No.1403C\n9 × 80mm, tebal 0.4mm, sudut 58°\nUntuk cutter kecil SDI 0411A\n1 case = 10 keping",
+    "1403C Kecil (9mm)|Kotak (20 pcs)": "Mata pisau snap-off SDI No.1403C\n9 × 80mm, tebal 0.4mm, sudut 58°\nUntuk cutter kecil SDI 0411A\n1 kotak = 20 cases (200 keping)",
+    "1404C Besar (18mm)|Pcs": "Mata pisau snap-off SDI No.1404C\n17.7 × 100mm, tebal 0.5mm, sudut 60°\nUntuk cutter besar SDI 0426A\n1 case = 10 keping",
+    "1404C Besar (18mm)|Kotak (20 pcs)": "Mata pisau snap-off SDI No.1404C\n17.7 × 100mm, tebal 0.5mm, sudut 60°\nUntuk cutter besar SDI 0426A\n1 kotak = 20 cases (200 keping)",
+    "1361C Pen Knife 30°|Pcs": "Mata pisau snap-off SDI No.1361C\n9 × 73.4mm, tebal 0.4mm, sudut 30°\n1 case",
+    "1361C Pen Knife 30°|Kotak (20 pcs)": "Mata pisau snap-off SDI No.1361C\n9 × 73.4mm, tebal 0.4mm, sudut 30°\n1 kotak = 20 cases"
    },
    "ode": {
     "1403C Kecil (9mm)": "SDI No.1403C snap-off blades\n9 × 80mm, 0.4mm thick, 58° angle\n10 blades per case\nFor SDI 0411A small cutter",
     "1404C Besar (18mm)": "SDI No.1404C snap-off blades\n17.7 × 100mm, 0.5mm thick, 60° angle\n10 blades per case\nFor SDI 0426A large cutter",
-    "1361C Pen Knife 30°": "SDI No.1361C snap-off blades\n9 × 73.4mm, 0.4mm thick, 30° angle"
+    "1361C Pen Knife 30°": "SDI No.1361C snap-off blades\n9 × 73.4mm, 0.4mm thick, 30° angle",
+    "1403C Kecil (9mm)|Pcs": "SDI No.1403C snap-off blades\n9 × 80mm, 0.4mm thick, 58° angle\nFor SDI 0411A small cutter\n1 case = 10 blades",
+    "1403C Kecil (9mm)|Kotak (20 pcs)": "SDI No.1403C snap-off blades\n9 × 80mm, 0.4mm thick, 58° angle\nFor SDI 0411A small cutter\n1 box = 20 cases (200 blades)",
+    "1404C Besar (18mm)|Pcs": "SDI No.1404C snap-off blades\n17.7 × 100mm, 0.5mm thick, 60° angle\nFor SDI 0426A large cutter\n1 case = 10 blades",
+    "1404C Besar (18mm)|Kotak (20 pcs)": "SDI No.1404C snap-off blades\n17.7 × 100mm, 0.5mm thick, 60° angle\nFor SDI 0426A large cutter\n1 box = 20 cases (200 blades)",
+    "1361C Pen Knife 30°|Pcs": "SDI No.1361C snap-off blades\n9 × 73.4mm, 0.4mm thick, 30° angle\n1 case",
+    "1361C Pen Knife 30°|Kotak (20 pcs)": "SDI No.1361C snap-off blades\n9 × 73.4mm, 0.4mm thick, 30° angle\n1 box = 20 cases"
    },
    "oimg": {
     "1403C Kecil (9mm)": "99294c734fa4f123551eaf3bd3a520bf",
