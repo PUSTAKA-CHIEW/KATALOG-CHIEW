@@ -150,6 +150,10 @@
   "05-24": {
    "asset": "f1b93c78b33cb82c70e330b565e8ec4a",
    "at": 1796272662284
+  },
+  "05-25": {
+   "asset": "c4a26709553e28263b44e12d22778b45",
+   "at": 1796274348132
   }
  },
  "items": {
@@ -2439,6 +2443,75 @@
    "gal": [
     "02f610514b4462bab63c66c34b879818"
    ]
+  },
+  "05-25": {
+   "n": "Bantal Dakwat Ganti COLOP (Spare Pad)",
+   "ne": "COLOP Spare Ink Pad",
+   "br": "COLOP",
+   "l1": "Model",
+   "o": [
+    "E/10 (Printer P10)",
+    "E/20 (Printer P20)",
+    "E/30 (Printer P30)",
+    "E/40 (Printer P40)",
+    "E/50/1 (Printer P50)",
+    "E/60 (Printer P60)",
+    "E/15 (P15)",
+    "E/12 (S110)",
+    "E/R24 (R24)",
+    "E/R30 (R30)",
+    "E/PSP20 (Pocket Plus 20)",
+    "E/PSP30 (Pocket Plus 30)",
+    "E/PSP40 (Pocket Plus 40)"
+   ],
+   "oen": {
+    "E/10 (Printer P10)": "E/10 (Printer P10)",
+    "E/20 (Printer P20)": "E/20 (Printer P20)",
+    "E/30 (Printer P30)": "E/30 (Printer P30)",
+    "E/40 (Printer P40)": "E/40 (Printer P40)",
+    "E/50/1 (Printer P50)": "E/50/1 (Printer P50)",
+    "E/60 (Printer P60)": "E/60 (Printer P60)",
+    "E/15 (P15)": "E/15 (P15)",
+    "E/12 (S110)": "E/12 (S110)",
+    "E/R24 (R24)": "E/R24 (R24)",
+    "E/R30 (R30)": "E/R30 (R30)",
+    "E/PSP20 (Pocket Plus 20)": "E/PSP20 (Pocket Plus 20)",
+    "E/PSP30 (Pocket Plus 30)": "E/PSP30 (Pocket Plus 30)",
+    "E/PSP40 (Pocket Plus 40)": "E/PSP40 (Pocket Plus 40)"
+   },
+   "od": {
+    "E/10 (Printer P10)": "Untuk cop COLOP Printer P10",
+    "E/20 (Printer P20)": "Untuk cop COLOP Printer P20",
+    "E/30 (Printer P30)": "Untuk cop COLOP Printer P30",
+    "E/40 (Printer P40)": "Untuk cop COLOP Printer P40",
+    "E/50/1 (Printer P50)": "Untuk cop COLOP Printer P50",
+    "E/60 (Printer P60)": "Untuk cop COLOP Printer P60",
+    "E/15 (P15)": "Untuk cop COLOP P15",
+    "E/12 (S110)": "Untuk cop COLOP S110",
+    "E/R24 (R24)": "Untuk cop COLOP R24",
+    "E/R30 (R30)": "Untuk cop COLOP R30",
+    "E/PSP20 (Pocket Plus 20)": "Untuk cop COLOP Pocket Plus 20",
+    "E/PSP30 (Pocket Plus 30)": "Untuk cop COLOP Pocket Plus 30",
+    "E/PSP40 (Pocket Plus 40)": "Untuk cop COLOP Pocket Plus 40"
+   },
+   "ode": {
+    "E/10 (Printer P10)": "For COLOP Printer P10 stamp",
+    "E/20 (Printer P20)": "For COLOP Printer P20 stamp",
+    "E/30 (Printer P30)": "For COLOP Printer P30 stamp",
+    "E/40 (Printer P40)": "For COLOP Printer P40 stamp",
+    "E/50/1 (Printer P50)": "For COLOP Printer P50 stamp",
+    "E/60 (Printer P60)": "For COLOP Printer P60 stamp",
+    "E/15 (P15)": "For COLOP P15 stamp",
+    "E/12 (S110)": "For COLOP S110 stamp",
+    "E/R24 (R24)": "For COLOP R24 stamp",
+    "E/R30 (R30)": "For COLOP R30 stamp",
+    "E/PSP20 (Pocket Plus 20)": "For COLOP Pocket Plus 20 stamp",
+    "E/PSP30 (Pocket Plus 30)": "For COLOP Pocket Plus 30 stamp",
+    "E/PSP40 (Pocket Plus 40)": "For COLOP Pocket Plus 40 stamp"
+   },
+   "d": "Bantal dakwat ganti untuk cop dakwat sendiri COLOP\nPilih ikut model cop anda",
+   "de": "Replacement ink pad for COLOP self-inking stamps\nChoose according to your stamp model",
+   "at": 1796274348132
   }
  },
  "newitems": {
@@ -2579,6 +2652,26 @@
    ],
    "cat": "marker",
    "at": 1796270616376
+  },
+  "05-25": {
+   "n": "Bantal Dakwat Ganti COLOP (Spare Pad)",
+   "o": [
+    "E/10 (Printer P10)",
+    "E/20 (Printer P20)",
+    "E/30 (Printer P30)",
+    "E/40 (Printer P40)",
+    "E/50/1 (Printer P50)",
+    "E/60 (Printer P60)",
+    "E/15 (P15)",
+    "E/12 (S110)",
+    "E/R24 (R24)",
+    "E/R30 (R30)",
+    "E/PSP20 (Pocket Plus 20)",
+    "E/PSP30 (Pocket Plus 30)",
+    "E/PSP40 (Pocket Plus 40)"
+   ],
+   "cat": "marker",
+   "at": 1796274348132
   }
  },
  "layout": {
@@ -2654,6 +2747,7 @@
      "05-16",
      "05-17",
      "05-23",
+     "05-25",
      "05-24"
     ],
     "sampul": [
