@@ -338,7 +338,12 @@
     "L",
     "U",
     "C"
-   ]
+   ],
+   "ob": {
+    "L": "9555167700214",
+    "U": "9555167703222",
+    "C": "9555167700238"
+   }
   },
   "09-13": {
    "n": "F4 Plastik Folder",
@@ -348,9 +353,9 @@
     "L"
    ],
    "ob": {
-    "C": "9555167700269",
-    "L": "9555167703246",
-    "U": "9555167703253"
+    "L": "9555167700245",
+    "U": "9555167703253",
+    "C": "9555167700269"
    }
   },
   "09-15": {
@@ -361,9 +366,9 @@
     "L"
    ],
    "ob": {
-    "C": "9555167700269",
-    "L": "9555167703246",
-    "U": "9555167703253"
+    "L": "9555167700214",
+    "U": "9555167703222",
+    "C": "9555167700238"
    }
   },
   "02-16": {
@@ -2198,7 +2203,8 @@
     "Faber-Castell Flexi-Roller + Refill",
     "Plus Whiper MR Refill",
     "Faber-Castell Glide",
-    "Faber-Castell Refill 169103 (2 pcs)"
+    "Faber-Castell Refill 169103 (2 pcs)",
+    "Plus Whiper MR Refill Double Value Pack (2 pcs)"
    ],
    "oen": {
     "Paper Mate DryLine Ultra": "Paper Mate DryLine Ultra",
@@ -2208,14 +2214,19 @@
     "Faber-Castell Flexi-Roller + Refill": "Faber-Castell Flexi-Roller + Refill",
     "Plus Whiper MR Refill": "Plus Whiper MR Refill",
     "Faber-Castell Glide": "Faber-Castell Glide",
-    "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell Refill 169103 (2 pcs)"
+    "Faber-Castell Refill 169103 (2 pcs)": "Faber-Castell Refill 169103 (2 pcs)",
+    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "Plus Whiper MR Refill Double Value Pack (2 pcs)"
    },
    "ob": {
     "Paper Mate DryLine Ultra": "9555125626921",
     "Paper Mate DryLine Ultra Refill (2 pcs)": "9555125626983",
     "Plus Whiper MR WH-605": "4977564527754",
     "Faber-Castell One Touch + Refill": "9555684651860",
-    "Faber-Castell Flexi-Roller + Refill": "9555684632036"
+    "Faber-Castell Flexi-Roller + Refill": "9555684632036",
+    "Plus Whiper MR Refill": "4977564527785",
+    "Faber-Castell Glide": "9556089007290",
+    "Faber-Castell Refill 169103 (2 pcs)": "9556089007306",
+    "Plus Whiper MR Refill Double Value Pack (2 pcs)": "4977564720414"
    },
    "od": {
     "Paper Mate DryLine Ultra": "Correction tape Paper Mate DryLine Ultra, 5mm × 6m\nMudah diisi semula (refill dijual berasingan)",
@@ -2291,6 +2302,43 @@
    },
    "bc": "12675",
    "at": 1796270269633
+  },
+  "08-05": {
+   "n": "Correction Pen",
+   "o": [
+    "Faber-Castell 8ml",
+    "Paper Mate 7ml"
+   ],
+   "oen": {
+    "Faber-Castell 8ml": "Faber-Castell 8ml",
+    "Paper Mate 7ml": "Paper Mate 7ml"
+   },
+   "ob": {
+    "Faber-Castell 8ml": "9556089004213",
+    "Paper Mate 7ml": "8854556000302"
+   },
+   "at": 1796270486766
+  },
+  "09-17": {
+   "n": "A5 Plastik Folder",
+   "ne": "A5 Plastic Folder",
+   "o": [
+    "C"
+   ],
+   "at": 1796270492700,
+   "ob": {
+    "C": "9555167702270"
+   },
+   "oen": {
+    "C": "C"
+   }
+  },
+  "09-18": {
+   "n": "Sarung Sijil Surat Beranak",
+   "ne": "Birth Certificate Holder",
+   "o": [],
+   "at": 1796270492700,
+   "bc": "90072"
   }
  },
  "newitems": {
@@ -2397,6 +2445,20 @@
    ],
    "cat": "fail",
    "at": 1796270269633
+  },
+  "09-17": {
+   "n": "A5 Plastik Folder",
+   "o": [
+    "C"
+   ],
+   "cat": "fail",
+   "at": 1796270492700
+  },
+  "09-18": {
+   "n": "Sarung Sijil Surat Beranak",
+   "o": [],
+   "cat": "fail",
+   "at": 1796270492700
   }
  },
  "layout": {
@@ -2542,7 +2604,9 @@
      "09-13",
      "09-14",
      "09-15",
-     "09-16"
+     "09-16",
+     "09-17",
+     "09-18"
     ],
     "tape": [
      "10-01",
