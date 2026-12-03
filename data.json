@@ -170,6 +170,18 @@
   "08-24": {
    "asset": "cdd63f0ba3b5b6c4a0cbf62f8f1c7148",
    "at": 1796285088707
+  },
+  "09-14": {
+   "asset": "5d3b2838ff6f4cf0b7d7b93372c7a213",
+   "at": 1796287220868
+  },
+  "08-25": {
+   "asset": "ad4c36eafc3fe8b4da6653f87ede755f",
+   "at": 1796287232075
+  },
+  "08-05": {
+   "asset": "fc2f6654c724356933070525769cca38",
+   "at": 1796287232075
   }
  },
  "items": {
@@ -2135,13 +2147,19 @@
     "CBE (10 pcs)": "9556655113059"
    },
    "od": {
-    "Lion File (100 pcs)": "Sheet protector A4 / Letter, 100 keping sekotak\n11 lubang, muat binder 2, 3 dan 4 cincin\nPP jernih, tahan lama, tidak koyak dan tidak melekat\nRefill untuk clear holder Lion 402A & 403A",
+    "Lion File (100 pcs)": "Sheet Protector Lion File, A4 / Letter, 100 pcs\n11 lubang, muat fail 2, 3 dan 4 cincin\nTepi pengikat diperkukuh\nPoket PP jernih, tahan lasak, tidak koyak dan tidak melekat\nPoket isi semula untuk Lion clear holder 402A & 403A",
     "CBE (10 pcs)": "Sheet protector A4, 10 keping sepek, kod 305A\n11 lubang, muat binder 2, 3 dan 4 cincin\nRefill untuk clear holder CBE 402A & 403A"
    },
    "ode": {
-    "Lion File (100 pcs)": "A4 / Letter sheet protectors, 100 pcs per box\n11 holes, fits 2, 3 and 4 ring binders\nClear PP, durable, tear-proof and non-sticky\nRefill for Lion clear holder 402A & 403A",
+    "Lion File (100 pcs)": "Lion File sheet protectors, A4 / Letter, 100 pcs\n11 holes punched to fit 2, 3 and 4 ring binders\nHeavy duty reinforced binding edge\nClear PP pockets are durable, tear-proof and non-sticky\nRefill pockets for Lion clear holder 402A & 403A",
     "CBE (10 pcs)": "A4 sheet protectors, 10 pcs per pack, code 305A\n11 holes, fits 2, 3 and 4 ring binders\nRefill for CBE clear holder 402A & 403A"
-   }
+   },
+   "oimg": {
+    "Lion File (100 pcs)": "5d3b2838ff6f4cf0b7d7b93372c7a213"
+   },
+   "gal": [
+    "dc182349dd46623cc022a96cfed9b655"
+   ]
   },
   "08-19": {
    "br": "SDI",
@@ -2312,32 +2330,14 @@
    "at": 1796270269633
   },
   "08-05": {
-   "n": "Correction Pen",
-   "o": [
-    "Faber-Castell 8ml",
-    "Paper Mate 7ml"
-   ],
-   "oen": {
-    "Faber-Castell 8ml": "Faber-Castell 8ml",
-    "Paper Mate 7ml": "Paper Mate 7ml"
-   },
-   "ob": {
-    "Faber-Castell 8ml": "9556089004213",
-    "Paper Mate 7ml": "8854556000302"
-   },
-   "at": 1796270486766,
-   "oimg": {
-    "Paper Mate 7ml": "ad4c36eafc3fe8b4da6653f87ede755f",
-    "Faber-Castell 8ml": "fc2f6654c724356933070525769cca38"
-   },
-   "od": {
-    "Paper Mate 7ml": "Pen pembetulan Paper Mate Liquid Paper, 7ml\nPicit perlahan-lahan untuk kawal aliran; lap hujung selepas guna; simpan tegak",
-    "Faber-Castell 8ml": "Pen pembetulan Faber-Castell, 8ml\nHujung jarum logam yang tepat\nBadan lembut berbentuk segi tiga\nKering cepat"
-   },
-   "ode": {
-    "Paper Mate 7ml": "Paper Mate Liquid Paper correction pen, 7ml\nSqueeze gently to control flow; wipe tip when done; store upright",
-    "Faber-Castell 8ml": "Faber-Castell correction pen, 8ml\nNeedle point metal tip for neat and precise corrections\nTriangular soft barrel\nQuick dry"
-   }
+   "n": "Correction Pen Faber-Castell",
+   "ne": "Faber-Castell Correction Pen",
+   "br": "Faber-Castell",
+   "o": [],
+   "bc": "9556089004213",
+   "d": "Pen pembetulan Faber-Castell, 8ml\nHujung jarum logam yang tepat\nBadan lembut berbentuk segi tiga\nKering cepat",
+   "de": "Faber-Castell correction pen, 8ml\nNeedle point metal tip for neat and precise corrections\nTriangular soft barrel\nQuick dry",
+   "at": 1796287232075
   },
   "09-17": {
    "n": "A5 Plastik Folder",
@@ -2631,6 +2631,22 @@
    "d": "Alas pemotong untuk guna dengan cutter",
    "de": "Cutting mat for use with a cutter",
    "l1": "Saiz"
+  },
+  "09-04": {
+   "n": "File Putih",
+   "ne": "White File",
+   "o": [],
+   "hidden": true
+  },
+  "08-25": {
+   "n": "Correction Pen Paper Mate",
+   "ne": "Paper Mate Correction Pen",
+   "br": "Paper Mate",
+   "o": [],
+   "bc": "8854556000302",
+   "d": "Pen pembetulan Paper Mate Liquid Paper, 7ml\nPicit perlahan-lahan untuk kawal aliran; lap hujung selepas guna; simpan tegak",
+   "de": "Paper Mate Liquid Paper correction pen, 7ml\nSqueeze gently to control flow; wipe tip when done; store upright",
+   "at": 1796287232075
   }
  },
  "newitems": {
@@ -2810,6 +2826,12 @@
    ],
    "cat": "pejabat",
    "at": 1796285007784
+  },
+  "08-25": {
+   "n": "Correction Pen Paper Mate",
+   "o": [],
+   "cat": "alat-tulis",
+   "at": 1796287232075
   }
  },
  "layout": {
@@ -2939,6 +2961,7 @@
      "08-15",
      "08-16",
      "08-05",
+     "08-25",
      "08-06",
      "08-22",
      "08-23",
@@ -3483,14 +3506,14 @@
   "08-13": [
    "08-15",
    "08-05",
-   "08-06",
-   "08-22"
+   "08-25",
+   "08-06"
   ],
   "08-14": [
    "08-13",
    "08-05",
-   "08-06",
-   "08-22"
+   "08-25",
+   "08-06"
   ],
   "05-01": [
    "05-18",
@@ -3522,20 +3545,20 @@
   "08-16": [
    "08-15",
    "08-05",
-   "08-06",
-   "08-22"
+   "08-25",
+   "08-06"
   ],
   "08-05": [
+   "08-25",
    "08-06",
    "08-22",
-   "08-23",
-   "08-13"
+   "08-23"
   ],
   "08-06": [
    "08-22",
    "08-23",
    "08-05",
-   "08-13"
+   "08-25"
   ],
   "08-17": [
    "08-18",
@@ -3680,21 +3703,23 @@
    "08-06",
    "08-23",
    "08-05",
-   "08-13"
+   "08-25"
   ],
   "08-23": [
    "08-06",
    "08-22",
    "08-05",
-   "08-13"
+   "08-25"
   ],
   "08-24": [
    "08-19",
    "08-20"
   ],
   "08-25": [
-   "08-24",
-   "08-22"
+   "08-05",
+   "08-06",
+   "08-22",
+   "08-23"
   ],
   "08-26": [
    "08-23",
