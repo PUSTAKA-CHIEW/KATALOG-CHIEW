@@ -138,18 +138,6 @@
   "09-16": {
    "asset": "b9d34f45d9ba20c6d18d9ece59d4da74",
    "at": 1796270269633
-  },
-  "07-03": {
-   "asset": "1d83a20d3c54f482c373897407f42efe",
-   "at": 1796270616376
-  },
-  "05-23": {
-   "asset": "0ecada3b27aa02921fd536be2093d7af",
-   "at": 1796270616376
-  },
-  "05-24": {
-   "asset": "7ec2fddfb35c60dda09037a40632263a",
-   "at": 1796270616376
   }
  },
  "items": {
@@ -2367,11 +2355,6 @@
     "D4 (4mm)": "D4 (4mm)",
     "D5 (3mm)": "D5 (3mm)"
    },
-   "oimg": {
-    "D3 (5mm)": "1d83a20d3c54f482c373897407f42efe",
-    "D4 (4mm)": "810311b23fd4bb1b06a013c2635bf410",
-    "D5 (3mm)": "ba52c690cf240c16509c68ebdccd5908"
-   },
    "ob": {
     "D3 (5mm)": "9555078909942",
     "D4 (4mm)": "9555078909966",
@@ -2393,11 +2376,6 @@
     "Biru": "Blue",
     "Merah": "Red"
    },
-   "oimg": {
-    "Hitam": "0ecada3b27aa02921fd536be2093d7af",
-    "Biru": "67be1e3be7a86b9782c04a382af3d7ea",
-    "Merah": "1035d96ad3b058e0106e9ed27611e8df"
-   },
    "d": "Dakwat isi semula untuk bantal cop, 25ml\nDakwat tahan dokumen (DIN ISO 14145-2)\nDibuat di Jerman",
    "de": "Refill ink for stamp pads, 25ml\nDocument-proof ink (DIN ISO 14145-2)\nMade in Germany",
    "at": 1796270616376
@@ -2415,11 +2393,6 @@
     "Hitam": "Black",
     "Biru": "Blue",
     "Merah": "Red"
-   },
-   "oimg": {
-    "Hitam": "7ec2fddfb35c60dda09037a40632263a",
-    "Biru": "a3c1a41e3826030af3d51f967bcd848d",
-    "Merah": "389ba253246415a9e11196f81fbf5e87"
    },
    "d": "Dakwat isi semula untuk chop dakwat sendiri, 10cc\nDibuat di USA",
    "de": "Refill ink for self-inking stamps, 10cc\nMade in USA",
