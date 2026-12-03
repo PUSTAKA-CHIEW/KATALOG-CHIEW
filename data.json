@@ -2508,27 +2508,22 @@
    "l1": "Model",
    "o": [
     "Whiper MR WH-605",
-    "Whiper MR Refill",
     "Whiper MR Refill Double Value Pack (2 pcs)"
    ],
    "od": {
     "Whiper MR WH-605": "Correction tape Plus Whiper MR WH-605, 5mm × 6m\nKepala mini roller; 2 hala: tarik untuk ayat penuh, tolak untuk huruf tunggal\nBoleh diisi semula",
-    "Whiper MR Refill": "Refill correction tape Plus, 5mm × 6m\nAntibakteria (SIAA, ISO 22196)\nUntuk Plus Whiper MR WH-605",
     "Whiper MR Refill Double Value Pack (2 pcs)": "Refill correction tape untuk Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nPek 2 biji (Double Value Pack)"
    },
    "ode": {
     "Whiper MR WH-605": "Plus Whiper MR WH-605 correction tape, 5mm × 6m\nMini roller head; 2-way corrections: pull for a whole sentence, push for a letter\nRefillable",
-    "Whiper MR Refill": "Plus correction tape refill, 5mm × 6m\nAntibacterial (SIAA, ISO 22196)\nFor Plus Whiper MR WH-605",
     "Whiper MR Refill Double Value Pack (2 pcs)": "Correction tape refill for Plus Whiper MR WH-605 (WH-605R-2P), 5mm × 6m\nDouble Value Pack (2 pcs)"
    },
    "ob": {
     "Whiper MR WH-605": "4977564527754",
-    "Whiper MR Refill": "4977564527785",
     "Whiper MR Refill Double Value Pack (2 pcs)": "4977564720414"
    },
    "oen": {
     "Whiper MR WH-605": "Whiper MR WH-605",
-    "Whiper MR Refill": "Whiper MR Refill",
     "Whiper MR Refill Double Value Pack (2 pcs)": "Whiper MR Refill Double Value Pack (2 pcs)"
    },
    "oimg": {
@@ -2734,7 +2729,6 @@
    "n": "Correction Tape Plus",
    "o": [
     "Whiper MR WH-605",
-    "Whiper MR Refill",
     "Whiper MR Refill Double Value Pack (2 pcs)"
    ],
    "cat": "alat-tulis",
