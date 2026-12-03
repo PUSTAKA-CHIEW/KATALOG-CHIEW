@@ -146,6 +146,10 @@
   "05-23": {
    "asset": "79c19f6c2aac7de2d2b7be73da7201ea",
    "at": 1796272578466
+  },
+  "05-24": {
+   "asset": "f1b93c78b33cb82c70e330b565e8ec4a",
+   "at": 1796272662284
   }
  },
  "items": {
@@ -2424,9 +2428,17 @@
     "Biru": "Blue",
     "Merah": "Red"
    },
-   "d": "Dakwat isi semula untuk chop dakwat sendiri, 10cc\nDibuat di USA",
-   "de": "Refill ink for self-inking stamps, 10cc\nMade in USA",
-   "at": 1796270616376
+   "d": "Dakwat isi semula untuk cop pra-dakwat (huruf timbul), 10cc\nCara guna: bersihkan huruf dengan pita 3M Scotch, titiskan dakwat pada huruf timbul sahaja, biarkan semalaman, lap lebihan dakwat sebelum guna\nDibuat di USA",
+   "de": "Refill ink for pre-inked stamps (raised letters), 10cc\nHow to use: clean the letters with 3M Scotch tape, squeeze the ink over the raised letters only, leave overnight, blot any excess ink before use\nMade in USA",
+   "at": 1796272662284,
+   "oimg": {
+    "Biru": "2ee1f3b8233ae5e2d3877bcb6bd8086d",
+    "Hitam": "f1b93c78b33cb82c70e330b565e8ec4a",
+    "Merah": "1f0d395264e78d5730be62461262513c"
+   },
+   "gal": [
+    "02f610514b4462bab63c66c34b879818"
+   ]
   }
  },
  "newitems": {
