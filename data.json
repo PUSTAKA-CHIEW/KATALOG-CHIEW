@@ -2816,23 +2816,41 @@
    "hidden": true
   },
   "09-09": {
-   "n": "Letter Tray 2 Layer",
+   "n": "Letter Tray (Document Tray)",
+   "ne": "Letter Tray (Document Tray)",
+   "l1": "Lapisan",
    "o": [
+    "2 Lapis",
+    "3 Lapis"
+   ],
+   "oen": {
+    "2 Lapis": "2 Tier",
+    "3 Lapis": "3 Tier"
+   },
+   "l2": "Bahan",
+   "o2": [
     "Plastik",
     "Besi"
    ],
-   "at": 1796293720661,
-   "ne": "2-Tier Letter Tray",
+   "o2en": {
+    "Plastik": "Plastic",
+    "Besi": "Metal"
+   },
    "oimg": {
-    "Plastik": "150fcea05cdb2e90dc0b1026a74bdcbe"
+    "2 Lapis": "150fcea05cdb2e90dc0b1026a74bdcbe",
+    "3 Lapis": "781f88b6b97f5dcc7fabb858263ebea5",
+    "2 Lapis|Plastik": "150fcea05cdb2e90dc0b1026a74bdcbe",
+    "3 Lapis|Plastik": "781f88b6b97f5dcc7fabb858263ebea5"
    },
    "od": {
-    "Plastik": "NISO 2 Tier Document Tray\nMirror polish, reka bentuk eksklusif\nBoleh disusun dengan kukuh, binaan tegar"
+    "2 Lapis|Plastik": "NISO 2 Tier Document Tray\nMirror polish, reka bentuk eksklusif\nBoleh disusun dengan kukuh, binaan tegar",
+    "3 Lapis|Plastik": "NISO 3 Tier Document Tray"
    },
    "ode": {
-    "Plastik": "NISO 2 Tier Document Tray\nMirror polish, exclusive design\nStrong stackers, rigid construction"
+    "2 Lapis|Plastik": "NISO 2 Tier Document Tray\nMirror polish, exclusive design\nStrong stackers, rigid construction",
+    "3 Lapis|Plastik": "NISO 3 Tier Document Tray"
    },
-   "br": "NISO"
+   "at": 1796293767789
   },
   "09-10": {
    "n": "Letter Tray 3 Layer",
@@ -2850,7 +2868,8 @@
    "ode": {
     "Plastik": "NISO 3 Tier Document Tray"
    },
-   "at": 1796293608681
+   "at": 1796293608681,
+   "hidden": true
   }
  },
  "newitems": {
@@ -3811,9 +3830,7 @@
    "02-01",
    "08-13"
   ],
-  "09-09": [
-   "09-10"
-  ],
+  "09-09": [],
   "09-10": [
    "09-09"
   ],
