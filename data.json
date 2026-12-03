@@ -162,6 +162,10 @@
   "08-23": {
    "asset": "45f2562456e47d992cf67abb92dd87dc",
    "at": 1796277016157
+  },
+  "08-06": {
+   "asset": "7b2fd2b95a518e6520c47d2d04c320ad",
+   "at": 1796282330211
   }
  },
  "items": {
@@ -2241,6 +2245,9 @@
    "oen": {
     "DryLine Ultra": "DryLine Ultra",
     "DryLine Ultra Refill (2 pcs)": "DryLine Ultra Refill (2 pcs)"
+   },
+   "oimg": {
+    "DryLine Ultra": "7b2fd2b95a518e6520c47d2d04c320ad"
    }
   },
   "08-21": {
@@ -2310,7 +2317,16 @@
     "Faber-Castell 8ml": "9556089004213",
     "Paper Mate 7ml": "8854556000302"
    },
-   "at": 1796270486766
+   "at": 1796270486766,
+   "oimg": {
+    "Paper Mate 7ml": "ad4c36eafc3fe8b4da6653f87ede755f"
+   },
+   "od": {
+    "Paper Mate 7ml": "Pen pembetulan Paper Mate Liquid Paper, 7ml\nPicit perlahan-lahan untuk kawal aliran; lap hujung selepas guna; simpan tegak"
+   },
+   "ode": {
+    "Paper Mate 7ml": "Paper Mate Liquid Paper correction pen, 7ml\nSqueeze gently to control flow; wipe tip when done; store upright"
+   }
   },
   "09-17": {
    "n": "A5 Plastik Folder",
