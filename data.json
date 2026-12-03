@@ -1282,23 +1282,31 @@
   },
   "06-03": {
    "n": "Sampul Surat Sederhana",
-   "ne": "Medium Envelope",
    "o": [
     "6\" × 9\"",
     "6⅜\" × 9\"",
     "7\" × 10\"",
     "8\" × 11\""
    ],
-   "o2": [
-    "Putih",
-    "Coklat"
-   ],
-   "o2en": {
-    "Putih": "White",
-    "Coklat": "Brown"
+   "at": 1796264063819,
+   "ne": "Medium Envelope",
+   "oimg": {
+    "6\" × 9\"": "028087fda7557292191b6ff6bf5a08fc",
+    "6⅜\" × 9\"": "966e2e03ea14acdb029ba749182ae051",
+    "7\" × 10\"": "c39be0d6fe48e9b33b5ca777bd8a8f39",
+    "8\" × 11\"": "ea1d0fb714e8049a5adf88ef46dccc1e"
    },
+   "br": "LION FILES",
    "l1": "Saiz / Size",
-   "l2": "Warna / Colour",
+   "l3": "Unit",
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
    "oc": {
     "6\" × 9\"|Coklat": "5X10889",
     "6⅜\" × 9\"|Putih": "E1W6390",
@@ -1312,29 +1320,15 @@
     "6\" × 9\"|Putih",
     "6⅜\" × 9\"|Putih"
    ],
-   "oimg": {
-    "6\" × 9\"|Coklat": "028087fda7557292191b6ff6bf5a08fc",
-    "6\" × 9\"": "028087fda7557292191b6ff6bf5a08fc",
-    "6⅜\" × 9\"|Putih": "966e2e03ea14acdb029ba749182ae051",
-    "6⅜\" × 9\"|Coklat": "2482f132eedce938d082dff33d3d6ccf",
-    "6⅜\" × 9\"": "966e2e03ea14acdb029ba749182ae051",
-    "7\" × 10\"|Putih": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "7\" × 10\"|Coklat": "8be7ea0ba608cb0562d05bf67f6a88f3",
-    "7\" × 10\"": "c39be0d6fe48e9b33b5ca777bd8a8f39",
-    "8\" × 11\"|Putih": "ea1d0fb714e8049a5adf88ef46dccc1e",
-    "8\" × 11\"|Coklat": "5313321226df213b7b93cc0be83688bd",
-    "8\" × 11\"": "ea1d0fb714e8049a5adf88ef46dccc1e"
-   },
-   "at": 1795942094495,
-   "o3": [
-    "Pek",
-    "Kotak"
+   "o2": [
+    "Putih",
+    "Coklat"
    ],
-   "o3en": {
-    "Pek": "Pack",
-    "Kotak": "Box"
+   "o2en": {
+    "Putih": "White",
+    "Coklat": "Brown"
    },
-   "l3": "Unit"
+   "l2": "Warna / Colour"
   },
   "06-04": {
    "n": "Sampul Surat Besar",
