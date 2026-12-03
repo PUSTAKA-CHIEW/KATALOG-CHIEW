@@ -1332,7 +1332,6 @@
   },
   "06-04": {
    "n": "Sampul Surat Besar",
-   "ne": "Large Envelope",
    "o": [
     "9\" × 12¾\" (A4)",
     "9\" × 14\"",
@@ -1341,16 +1340,27 @@
     "10\" × 15\"",
     "12\" × 16\""
    ],
-   "o2": [
-    "Putih",
-    "Coklat"
-   ],
-   "o2en": {
-    "Putih": "White",
-    "Coklat": "Brown"
+   "at": 1796264064690,
+   "ne": "Large Envelope",
+   "oimg": {
+    "9\" × 12¾\" (A4)": "7984b2dc2cedfd56767abe512187f526",
+    "9\" × 14\"": "8437d4793b22a14127d94b9ec988b34b",
+    "10\" × 12\"": "78a48bd64fb638cdc7198aee9b08cdbd",
+    "10\" × 13\"": "61a378be1c0f40947b32388527d98502",
+    "10\" × 15\"": "bf49d72a719d5e70861405aa2daa9158",
+    "12\" × 16\"": "bf69b164127bb6a10ac0031e2df7a866"
    },
+   "br": "LION FILES",
    "l1": "Saiz / Size",
-   "l2": "Warna / Colour",
+   "l3": "Unit",
+   "o3": [
+    "Pek",
+    "Kotak"
+   ],
+   "o3en": {
+    "Pek": "Pack",
+    "Kotak": "Box"
+   },
    "oc": {
     "9\" × 12¾\" (A4)|Putih": "E1W9123",
     "9\" × 12¾\" (A4)|Coklat": "E8M9123",
@@ -1365,39 +1375,18 @@
     "12\" × 16\"|Putih": "E1W1216",
     "12\" × 16\"|Coklat": "E8M1216"
    },
-   "oimg": {
-    "9\" × 12¾\" (A4)|Putih": "7984b2dc2cedfd56767abe512187f526",
-    "9\" × 12¾\" (A4)|Coklat": "5754c26ce92998b0a8125f4d8fda97ac",
-    "9\" × 12¾\" (A4)": "7984b2dc2cedfd56767abe512187f526",
-    "9\" × 14\"|Putih": "8437d4793b22a14127d94b9ec988b34b",
-    "9\" × 14\"|Coklat": "dfcd2282d00a337fa8d03a04ae34e046",
-    "9\" × 14\"": "8437d4793b22a14127d94b9ec988b34b",
-    "10\" × 12\"|Putih": "78a48bd64fb638cdc7198aee9b08cdbd",
-    "10\" × 12\"|Coklat": "6e63c8aef53ddf1047bf67d21febcf37",
-    "10\" × 12\"": "78a48bd64fb638cdc7198aee9b08cdbd",
-    "10\" × 13\"|Putih": "61a378be1c0f40947b32388527d98502",
-    "10\" × 13\"|Coklat": "04f79833528ecad1040cc36b45b5995e",
-    "10\" × 13\"": "61a378be1c0f40947b32388527d98502",
-    "10\" × 15\"|Putih": "bf49d72a719d5e70861405aa2daa9158",
-    "10\" × 15\"|Coklat": "a9bc27330b65b86220cc27aba4554fdb",
-    "10\" × 15\"": "bf49d72a719d5e70861405aa2daa9158",
-    "12\" × 16\"|Putih": "bf69b164127bb6a10ac0031e2df7a866",
-    "12\" × 16\"|Coklat": "4960602b5ebfda1df6eccaf6e540399d",
-    "12\" × 16\"": "bf69b164127bb6a10ac0031e2df7a866"
-   },
-   "at": 1795942094495,
-   "o3": [
-    "Pek",
-    "Kotak"
-   ],
-   "o3en": {
-    "Pek": "Pack",
-    "Kotak": "Box"
-   },
-   "l3": "Unit",
    "ox": [
     "10\" × 12\"|Putih"
-   ]
+   ],
+   "o2": [
+    "Putih",
+    "Coklat"
+   ],
+   "o2en": {
+    "Putih": "White",
+    "Coklat": "Brown"
+   },
+   "l2": "Warna / Colour"
   },
   "06-05": {
    "n": "Sampul Surat Biru 6\" × 3.5\"",
