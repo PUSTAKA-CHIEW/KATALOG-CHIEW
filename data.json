@@ -2605,32 +2605,32 @@
   },
   "08-24": {
    "n": "Cutting Mat Astar",
-   "ne": "Astar Cutting Mat",
-   "br": "Astar",
-   "l1": "Saiz",
    "o": [
-    "A4 (A3002)",
-    "A3 (A3003)"
+    "A4",
+    "A3"
    ],
-   "oen": {
-    "A4 (A3002)": "A4 (A3002)",
-    "A3 (A3003)": "A3 (A3003)"
-   },
+   "at": 1796285541410,
+   "ne": "Astar Cutting Mat",
    "oimg": {
-    "A4 (A3002)": "cdd63f0ba3b5b6c4a0cbf62f8f1c7148",
-    "A3 (A3003)": "bfb519546781b2a73e9d63cc300534ef"
+    "A4": "cdd63f0ba3b5b6c4a0cbf62f8f1c7148",
+    "A3": "bfb519546781b2a73e9d63cc300534ef"
+   },
+   "oen": {
+    "A4": "A4",
+    "A3": "A3"
    },
    "od": {
-    "A4 (A3002)": "Astar Cutting Mat A3002 (A4)\nAlas pemotong dengan grid cetakan (cm), 28 × 20",
-    "A3 (A3003)": "Astar Cutting Mat A3003 (A3)\nAlas pemotong dengan grid cetakan (cm), 43 × 28"
+    "A4": "Astar Cutting Mat A3002 (A4)\nAlas pemotong dengan grid cetakan (cm), 28 × 20",
+    "A3": "Astar Cutting Mat A3003 (A3)\nAlas pemotong dengan grid cetakan (cm), 43 × 28"
    },
    "ode": {
-    "A4 (A3002)": "Astar Cutting Mat A3002 (A4)\nPrinted cm grid, 28 × 20",
-    "A3 (A3003)": "Astar Cutting Mat A3003 (A3)\nPrinted cm grid, 43 × 28"
+    "A4": "Astar Cutting Mat A3002 (A4)\nPrinted cm grid, 28 × 20",
+    "A3": "Astar Cutting Mat A3003 (A3)\nPrinted cm grid, 43 × 28"
    },
+   "br": "Astar",
    "d": "Alas pemotong untuk guna dengan cutter",
    "de": "Cutting mat for use with a cutter",
-   "at": 1796285007784
+   "l1": "Saiz"
   }
  },
  "newitems": {
