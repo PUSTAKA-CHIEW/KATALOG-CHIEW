@@ -194,6 +194,14 @@
   "09-13": {
    "asset": "6d3de8ed4ddb9e96be30465510b7f66c",
    "at": 1796291724932
+  },
+  "09-09": {
+   "asset": "150fcea05cdb2e90dc0b1026a74bdcbe",
+   "at": 1796293608681
+  },
+  "09-10": {
+   "asset": "781f88b6b97f5dcc7fabb858263ebea5",
+   "at": 1796293608681
   }
  },
  "items": {
@@ -2806,6 +2814,42 @@
    "o": [],
    "at": 1796293372660,
    "hidden": true
+  },
+  "09-09": {
+   "n": "Letter Tray 2 Layer",
+   "ne": "2-Tier Letter Tray",
+   "o": [
+    "Plastik",
+    "Besi"
+   ],
+   "oimg": {
+    "Plastik": "150fcea05cdb2e90dc0b1026a74bdcbe"
+   },
+   "od": {
+    "Plastik": "NISO 2 Tier Document Tray\nMirror polish, reka bentuk eksklusif\nBoleh disusun dengan kukuh, binaan tegar"
+   },
+   "ode": {
+    "Plastik": "NISO 2 Tier Document Tray\nMirror polish, exclusive design\nStrong stackers, rigid construction"
+   },
+   "at": 1796293608681
+  },
+  "09-10": {
+   "n": "Letter Tray 3 Layer",
+   "ne": "3-Tier Letter Tray",
+   "o": [
+    "Plastik",
+    "Besi"
+   ],
+   "oimg": {
+    "Plastik": "781f88b6b97f5dcc7fabb858263ebea5"
+   },
+   "od": {
+    "Plastik": "NISO 3 Tier Document Tray"
+   },
+   "ode": {
+    "Plastik": "NISO 3 Tier Document Tray"
+   },
+   "at": 1796293608681
   }
  },
  "newitems": {
