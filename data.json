@@ -424,7 +424,20 @@
     "U": "9555167703253",
     "C": "9555167700269"
    },
-   "br": "East File"
+   "br": "East File",
+   "gal": [
+    "55825a2fb3eaecf328b819b6da537574"
+   ],
+   "od": {
+    "U": "Bentuk U: buka di atas sahaja",
+    "C": "Bentuk C: buka di tepi sahaja",
+    "L": "Bentuk L: buka di atas dan di tepi"
+   },
+   "ode": {
+    "U": "U shape: open on the top only",
+    "C": "C shape: open on the side only",
+    "L": "L shape: open on the top and side"
+   }
   },
   "09-15": {
    "n": "A4 Plastik Folder",
@@ -438,7 +451,20 @@
     "U": "9555167703222",
     "C": "9555167703239"
    },
-   "br": "East File"
+   "br": "East File",
+   "gal": [
+    "55825a2fb3eaecf328b819b6da537574"
+   ],
+   "od": {
+    "U": "Bentuk U: buka di atas sahaja",
+    "C": "Bentuk C: buka di tepi sahaja",
+    "L": "Bentuk L: buka di atas dan di tepi"
+   },
+   "ode": {
+    "U": "U shape: open on the top only",
+    "C": "C shape: open on the side only",
+    "L": "L shape: open on the top and side"
+   }
   },
   "02-16": {
    "n": "Kertas A5",
@@ -2416,7 +2442,16 @@
    "oen": {
     "C": "C"
    },
-   "br": "East File"
+   "br": "East File",
+   "gal": [
+    "55825a2fb3eaecf328b819b6da537574"
+   ],
+   "od": {
+    "C": "Bentuk C: buka di tepi sahaja"
+   },
+   "ode": {
+    "C": "C shape: open on the side only"
+   }
   },
   "09-18": {
    "n": "Sarung Sijil Surat Beranak",
