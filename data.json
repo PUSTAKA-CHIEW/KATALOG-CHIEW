@@ -134,6 +134,10 @@
   "08-21": {
    "asset": "4d33973b39db29141398047ab45f6cd9",
    "at": 1796267694099
+  },
+  "09-16": {
+   "asset": "b9d34f45d9ba20c6d18d9ece59d4da74",
+   "at": 1796270269633
   }
  },
  "items": {
@@ -2263,6 +2267,30 @@
     "90 pcs (50g)": "9555684654847",
     "120 pcs (75g)": "9555684654878"
    }
+  },
+  "09-16": {
+   "n": "File Warna",
+   "ne": "Colour File",
+   "o": [
+    "Merah",
+    "Pink",
+    "Biru",
+    "Hitam"
+   ],
+   "oen": {
+    "Merah": "Red",
+    "Pink": "Pink",
+    "Biru": "Blue",
+    "Hitam": "Black"
+   },
+   "oimg": {
+    "Merah": "1812a866f42b38fa7b068157fa45fa3b",
+    "Pink": "9faba2dc4bec7cfc8aa8eef0383bc452",
+    "Biru": "b9d34f45d9ba20c6d18d9ece59d4da74",
+    "Hitam": "949682bb968be442d9744f532ca45f4f"
+   },
+   "bc": "12675",
+   "at": 1796270269633
   }
  },
  "newitems": {
@@ -2358,6 +2386,17 @@
    ],
    "cat": "marker",
    "at": 1795917438542
+  },
+  "09-16": {
+   "n": "File Warna",
+   "o": [
+    "Merah",
+    "Pink",
+    "Biru",
+    "Hitam"
+   ],
+   "cat": "fail",
+   "at": 1796270269633
   }
  },
  "layout": {
@@ -2502,7 +2541,8 @@
      "09-12",
      "09-13",
      "09-14",
-     "09-15"
+     "09-15",
+     "09-16"
     ],
     "tape": [
      "10-01",
