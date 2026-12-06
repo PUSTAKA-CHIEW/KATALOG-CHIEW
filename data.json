@@ -222,6 +222,18 @@
   "08-10": {
    "asset": "9a626f979e745ef9fb1d58a09451360a",
    "at": 1796518841257
+  },
+  "08-11": {
+   "asset": "d3d087c7661d164e2b235a8dcbd6e664",
+   "at": 1796519847783
+  },
+  "07-21": {
+   "asset": "56236b45fccb1f63927502f4a453a732",
+   "at": 1796519847783
+  },
+  "07-08": {
+   "asset": "138d50d9098a1a3966a52d7d56419d66",
+   "at": 1796519847783
   }
  },
  "items": {
@@ -3067,6 +3079,9 @@
    "oen": {
     "Thumb Tacks S206": "Thumb Tacks S206",
     "Push Pin Warna": "Push Pin Warna"
+   },
+   "oimg": {
+    "Thumb Tacks S206": "138d50d9098a1a3966a52d7d56419d66"
    }
   },
   "07-09": {
@@ -3518,7 +3533,13 @@
    "oen": {
     "Astar PF509 (warna, 50 set)": "Astar PF509 (warna, 50 set)",
     "Kijo PP8421 (6 pcs)": "Kijo PP8421 (6 pcs)"
-   }
+   },
+   "oimg": {
+    "Astar PF509 (warna, 50 set)": "d3d087c7661d164e2b235a8dcbd6e664"
+   },
+   "gal": [
+    "a382199852682f93e6271d85feeb86b4"
+   ]
   },
   "08-12": {
    "n": "Tali Hijau",
@@ -3624,7 +3645,15 @@
     "Yosogo 500W (putih)": "White, self-adhesive"
    },
    "d": "Pelekat cincin untuk menguatkan lubang kertas fail dan buku loose-leaf",
-   "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books"
+   "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books",
+   "oimg": {
+    "Astar RT1100 (lutsinar)": "56236b45fccb1f63927502f4a453a732",
+    "Astar RW1000 (putih)": "9626dd0a6b04ea61bf0e4c8801e865f3"
+   },
+   "gal": [
+    "6c468c99ed4b4b483ab3a978101f0bbb",
+    "e47bafc1b966b5cc573b2ecc44041879"
+   ]
   }
  },
  "newitems": {
