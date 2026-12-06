@@ -202,6 +202,26 @@
   "09-10": {
    "asset": "781f88b6b97f5dcc7fabb858263ebea5",
    "at": 1796293608681
+  },
+  "07-09": {
+   "asset": "ce82d882e738ab4e7f2edf468ed0fda0",
+   "at": 1796518841257
+  },
+  "07-10": {
+   "asset": "42b84b926eeae5baa48b09bfc14489d9",
+   "at": 1796518841257
+  },
+  "07-07": {
+   "asset": "2217101d62a301c2242eb591fe687a63",
+   "at": 1796518841257
+  },
+  "07-20": {
+   "asset": "86714e4f2aabec50b986cd6da5a19acc",
+   "at": 1796518841257
+  },
+  "08-10": {
+   "asset": "9a626f979e745ef9fb1d58a09451360a",
+   "at": 1796518841257
   }
  },
  "items": {
@@ -3013,7 +3033,15 @@
     "MAX DP-F2BN2 (2 lubang)": "MAX DP-F2BN2 (2 lubang)",
     "MAX DP-F2GF (2 lubang)": "MAX DP-F2GF (2 lubang)",
     "Kijo Corner Punch C-002": "Kijo Corner Punch C-002"
-   }
+   },
+   "oimg": {
+    "Astar OHP-1101 (1 lubang)": "2217101d62a301c2242eb591fe687a63",
+    "Astar P202 Colour Punch (2 lubang)": "f12b1a09b8d67a70917afcd4a7313b1e"
+   },
+   "gal": [
+    "766ce1e3b2ce0c36365af61704ba0069",
+    "0ac7ab3ba9e0d9d43acca4f37ce5ade3"
+   ]
   },
   "07-08": {
    "n": "Thumb Tack",
@@ -3080,6 +3108,13 @@
     "50mm": "50mm",
     "50mm warna": "50mm warna",
     "78mm": "78mm"
+   },
+   "oimg": {
+    "50mm": "ce82d882e738ab4e7f2edf468ed0fda0",
+    "78mm": "3781d59f0cf2e44cef19bb896d628c3d",
+    "31mm": "05ee3348676326bc805a48b43fe14292",
+    "28mm warna": "5b710cd2e7d012db0eef01075876f570",
+    "50mm warna": "29d5f5614be78bf601d1e0c913023a4e"
    }
   },
   "07-10": {
@@ -3129,6 +3164,9 @@
     "41mm": "41mm",
     "51mm": "51mm",
     "60mm": "60mm"
+   },
+   "oimg": {
+    "60mm": "42b84b926eeae5baa48b09bfc14489d9"
    }
   },
   "07-11": {
@@ -3452,7 +3490,17 @@
     "Sanko Star SKS-113": "Sanko Star SKS-113",
     "Prosun PS8050 (besi, pita kotak)": "Prosun PS8050 (besi, pita kotak)",
     "Prosun PS8051 (plastik, pita kotak)": "Prosun PS8051 (plastik, pita kotak)"
-   }
+   },
+   "oimg": {
+    "Astar TD187": "9a626f979e745ef9fb1d58a09451360a",
+    "Astar TD188": "ec0155667dfd2bf4b101421b5e8c1e80",
+    "Astar TD189": "c8508d69edd541439a6774ee10ccb797"
+   },
+   "gal": [
+    "4ccbec2ff7e2be97ae9664b4957c0b81",
+    "a236b8cc962a93868d964044bbed51d1",
+    "ddd54613ddf8ae2db947bacbd1b30cab"
+   ]
   },
   "08-11": {
    "n": "Paper Fastener",
@@ -3540,7 +3588,10 @@
     "Unicorn USR-10 (10 cop)": "Metal finish, holds 10 stamps"
    },
    "d": "Rak berpusing untuk menyimpan cop getah berpemegang",
-   "de": "Rotating rack for handle rubber stamps"
+   "de": "Rotating rack for handle rubber stamps",
+   "oimg": {
+    "Astar ZH-2016 (16 cop)": "86714e4f2aabec50b986cd6da5a19acc"
+   }
   },
   "07-21": {
    "n": "Reinforcement Ring",
