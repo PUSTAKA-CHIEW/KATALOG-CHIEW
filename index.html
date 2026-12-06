@@ -48,6 +48,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
 .hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
 .hero p{margin:0;font-size:18px;max-width:620px;font-weight:500}
 .search{display:flex;max-width:560px;margin-top:8px}
+.top .tsearch .wrap{display:block;min-height:0}.tsearch{border-top:1px solid var(--line);background:var(--paper);padding:10px 0}.tsearch .search{max-width:none;margin:0;gap:8px}.tsearch input{border:1px solid var(--line)}.tsx{font:inherit;font-size:18px;min-width:48px;border:1px solid var(--line);border-radius:4px;background:var(--field);color:var(--ink);cursor:pointer}.tsr{max-height:calc(100vh - 150px);overflow:auto}.tsr:empty,.tsr .wrap:empty{display:none}.tsr .wrap{padding-top:12px;padding-bottom:16px}
 .cat-search{max-width:none;margin:0 0 20px}.cat-search input{border:1px solid var(--line);background:var(--field)}
 .search label{position:absolute;left:-9999px}
 .search input{flex:1;font:inherit;font-size:16px;padding:12px 14px;border:0;border-radius:4px;min-height:48px;color:var(--ink);background:var(--field)}
@@ -332,6 +333,10 @@ body.booting #app{visibility:hidden}body.booting::after{content:"";position:fixe
     </a>
     </div>
   </div>
+  <div class="tsearch" id="tSearch" hidden>
+    <div class="wrap"><div class="search"><label for="tq" data-i18n="searchLabel">Cari barang</label><input id="tq" type="text" enterkeyhint="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Cari barang"><button type="button" class="tsx" id="tsClose" aria-label="Tutup">✕</button></div></div>
+    <div class="tsr" id="tsr"><div class="wrap" id="tsrIn"></div></div>
+  </div>
 </header>
 
 <div class="drawer-bg" id="drawerBg" hidden></div>
@@ -583,7 +588,14 @@ const vis=c=>(editMode&&assetsApi)?c.items:c.items.filter(it=>!isHidden(it));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const app=document.getElementById('app');
 let query='',focusQ=false;
-document.getElementById('searchBtn').addEventListener('click',()=>{const h=location.hash.slice(1);if(!h||h==='utama'){const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center'});q.focus();return;}}focusQ=true;location.hash='utama';});
+(function(){const P=document.getElementById('tSearch'),I=document.getElementById('tq'),R=document.getElementById('tsrIn');
+function draw(){const v=I.value.trim();if(!v){R.innerHTML='';return;}const o=query;query=v;try{R.innerHTML=searchResults();}finally{query=o;}}
+window.closeTopSearch=function(){P.hidden=true;};
+document.getElementById('searchBtn').addEventListener('click',()=>{if(!P.hidden){P.hidden=true;return;}P.hidden=false;I.placeholder=t('searchPh');draw();I.focus();});
+I.addEventListener('input',draw);I.addEventListener('keydown',e=>{if(e.key==='Escape')P.hidden=true;});
+document.getElementById('tsClose').addEventListener('click',()=>{P.hidden=true;});
+R.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))setTimeout(()=>{P.hidden=true;},0);});
+window.addEventListener('hashchange',()=>{P.hidden=true;});})();
 const PHOTOS={"05-12":"img/05-12.jpg?v=20261129h","05-13":"img/05-13-20.jpg?v=20261129h","05-14":"img/05-14-s110.jpg?v=20261129h","05-15":"img/05-15.jpg?v=20261129h","05-16":"img/05-16.jpg?v=20261129h","05-17":"img/05-17.jpg?v=20261129h","02-01":"img/02-01.jpg?v=20261129h","02-02":"img/02-02.jpg?v=20261129h"}; // gambar tetap: kod -> fail dalam artifak
 let live={}, liveItems={}, pendingRefresh=false, dbApi=null, assetsApi=null, editMode=false;
 const busy={}, errs={};
