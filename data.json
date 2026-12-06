@@ -1986,7 +1986,9 @@
     "Unicorn 9g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
     "Unicorn 21g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
     "Unicorn 36g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
-    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nBekas daripada 58% bahan mentah berasaskan tumbuhan\nTanpa pelarut, penutup skru supaya gam tidak kering\nMelekat dengan cepat, kuat dan tahan lama; boleh dibasuh dengan air sejuk"
+    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nBekas daripada 58% bahan mentah berasaskan tumbuhan\nTanpa pelarut, penutup skru supaya gam tidak kering\nMelekat dengan cepat, kuat dan tahan lama; boleh dibasuh dengan air sejuk",
+    "UHU stic Magic 21g": "UHU stic Magic 21g\nGam berwarna biru semasa disapu, jernih bila kering\nBebas pelarut, penutup skru supaya gam tidak kering\nKesan gam boleh dibasuh dengan air sejuk",
+    "UHU stic 40g": "UHU stic 40g\nBebas pelarut, melekat cepat dan kuat\nUntuk kertas, kadbod, gambar, polistirena, label dan kain\nPenutup skru, kesan gam boleh dibasuh dengan air sejuk"
    },
    "ode": {
     "Artline 8g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
@@ -1995,7 +1997,9 @@
     "Unicorn 9g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
     "Unicorn 21g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
     "Unicorn 36g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
-    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nContainer from 58% plant-based raw materials\nSolvent free, screw cap prevents glue from drying out\nGlues fast, strong and durable; cold washable"
+    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nContainer from 58% plant-based raw materials\nSolvent free, screw cap prevents glue from drying out\nGlues fast, strong and durable; cold washable",
+    "UHU stic Magic 21g": "UHU stic Magic 21g\nGoes on blue, dries clear\nSolvent-free, screw cap stops the glue drying out\nCold-water washable",
+    "UHU stic 40g": "UHU stic 40g\nSolvent-free, fast and strong\nFor paper, card, photos, polystyrene, labels and fabric\nScrew cap, cold-water washable"
    },
    "at": 1796000000000
   },
@@ -2991,12 +2995,12 @@
     "Faster JSL-8818 Mini Tacker & Stapler": "9557546988183"
    },
    "od": {
-    "MAX TG-H": "MAX Gun Tacker TG-H\nGuna ubat stapler MAX 1208F",
+    "MAX TG-H": "MAX Mini Tacker TG-H\nGuna ubat stapler MAX 1208F (kaki 6 mm / 8 mm), muat 100 batang\nTermasuk 400 batang ubat 1208F\nUntuk pasang poster, kain, kanvas, papan dan kerja kraf\nTidak sesuai untuk kayu keras\nSaiz 151 × 25 × 131 mm, 210 g",
     "Faster JSL-8808 Mini Tacker": "Faster Mini Tacker S-F-8808",
     "Faster JSL-8818 Mini Tacker & Stapler": "Faster Mini Tacker and Stapler S-F-8818"
    },
    "ode": {
-    "MAX TG-H": "MAX Gun Tacker TG-H\nUses MAX 1208F staples",
+    "MAX TG-H": "MAX Mini Tacker TG-H\nUses MAX 1208F staples (6 mm / 8 mm legs), holds 100 staples\nIncludes 400 staples (1208F)\nFor posters, fabric, canvas, boards and crafts\nNot suitable for hardwood\nSize 151 × 25 × 131 mm, 210 g",
     "Faster JSL-8808 Mini Tacker": "Faster Mini Tacker S-F-8808",
     "Faster JSL-8818 Mini Tacker & Stapler": "Faster Mini Tacker and Stapler S-F-8818"
    },
@@ -3040,22 +3044,22 @@
    },
    "od": {
     "Astar OHP-1101 (1 lubang)": "Penebuk satu lubang Astar OHP-1101\nDiameter lubang 6.0 mm",
-    "Kangaro SHP-20 (1 lubang)": "Penebuk satu lubang Kangaro SHP-20, dengan floating punch",
+    "Kangaro SHP-20 (1 lubang)": "Penebuk satu lubang Kangaro SHP-20\nSehingga 20 helai (64 gsm), diameter lubang 4.5 mm\nFloating punch, ada ruang simpan sisa kertas\nPanjang 130 mm",
     "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 helai\nWarna rawak (4 warna)",
-    "Kangaro 480 (2 lubang)": "Penebuk dua lubang Kangaro 480",
-    "Kangaro 600 (2 lubang)": "Penebuk dua lubang Kangaro 600, jarak lubang 8 cm",
-    "Kangaro 700 (2 lubang)": "Penebuk dua lubang Kangaro 700, jarak lubang 8 cm",
+    "Kangaro 480 (2 lubang)": "Penebuk dua lubang Kangaro 480, semua besi\nSehingga 14 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nDulang sisa boleh ditanggal, penanda tengah kertas",
+    "Kangaro 600 (2 lubang)": "Penebuk dua lubang Kangaro 600\nSehingga 22 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nAtas plastik, tapak besi, dulang sisa boleh ditanggal",
+    "Kangaro 700 (2 lubang)": "Penebuk dua lubang Kangaro 700\nSehingga 36 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nBadan besi, ada guide bar dan dulang sisa boleh ditanggal",
     "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 helai",
     "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 helai",
     "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, untuk membulatkan bucu kertas/kad"
    },
    "ode": {
     "Astar OHP-1101 (1 lubang)": "Astar one hole punch OHP-1101\nHole diameter 6.0 mm",
-    "Kangaro SHP-20 (1 lubang)": "Kangaro one hole punch SHP-20, with floating punch",
+    "Kangaro SHP-20 (1 lubang)": "Kangaro SHP-20 single-hole punch\nUp to 20 sheets (64 gsm), 4.5 mm hole\nFloating punch, waste paper compartment\n130 mm long",
     "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 sheets\nRandom colour (4 colours)",
-    "Kangaro 480 (2 lubang)": "Kangaro 480 two hole punch",
-    "Kangaro 600 (2 lubang)": "Kangaro 600 two hole punch, 8 cm hole spacing",
-    "Kangaro 700 (2 lubang)": "Kangaro 700 two hole punch, 8 cm hole spacing",
+    "Kangaro 480 (2 lubang)": "Kangaro 480 two-hole punch, all metal\nUp to 14 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nRemovable waste tray, paper-centre indicator",
+    "Kangaro 600 (2 lubang)": "Kangaro 600 two-hole punch\nUp to 22 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nPlastic top, metal base, removable waste tray",
+    "Kangaro 700 (2 lubang)": "Kangaro 700 two-hole punch\nUp to 36 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nSteel body, guide bar, removable waste tray",
     "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 sheets",
     "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 sheets",
     "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, rounds paper/card corners"
@@ -3469,7 +3473,8 @@
     "Chunbe Latex LT112 (putih) 1000ml": "Gam latex PVA serba guna, tidak mudah terbakar",
     "Chunbe Handy Glue 2209SR 125ml": "Mudah digunakan, tahan lama, lutsinar",
     "ESI Clear Glue GC2040 40ml": "Tidak mudah terbakar, tidak toksik, lutsinar",
-    "Elite Roller Stationery Glue RSG50 50ml": "Kepala roller untuk sapuan luas"
+    "Elite Roller Stationery Glue RSG50 50ml": "Gam roller Elite RSG50, 50ml, jernih\nKepala roller untuk sapuan rata, tidak bocor\nCepat kering, tidak toksik\nUntuk sekolah, pejabat dan kraf",
+    "Elite Clear Glue ESG30 30ml": "Gam cecair jernih Elite ESG30, 30ml\nMuncung tepat untuk kertas, kadbod dan bahan ringan\nBotol PET boleh dikitar semula"
    },
    "oen": {
     "Folio Office Glue (jernih) 150g": "Folio Office Glue (jernih) 150g",
@@ -3486,6 +3491,10 @@
     "Elite Clear Glue ESG30 30ml": "Elite Clear Glue ESG30 30ml",
     "Elite Roller Stationery Glue RSG50 50ml": "Elite Roller Stationery Glue RSG50 50ml",
     "Hippo Glue 50ml": "Hippo Glue 50ml"
+   },
+   "ode": {
+    "Elite Clear Glue ESG30 30ml": "Elite ESG30 clear liquid glue, 30ml\nPrecise tip for paper, card and light materials\nRecyclable PET bottle",
+    "Elite Roller Stationery Glue RSG50 50ml": "Elite RSG50 roller glue, 50ml, clear\nRoller tip for even application, no-leak\nFast-drying, non-toxic\nFor school, office and crafts"
    }
   },
   "08-10": {
