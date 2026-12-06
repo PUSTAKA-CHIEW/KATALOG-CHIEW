@@ -3299,17 +3299,23 @@
    ],
    "od": {
     "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
-    "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
+    "3×6": "3 kaki × 6 kaki (90 × 180 cm)\nJenama Oren",
     "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
-    "Kain": "Bendera kain (cotton)"
+    "Kain": "Bendera kain (cotton) Kijo FM36\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
    },
    "ode": {
     "2×4": "2 ft × 4 ft (60 × 120 cm)",
-    "3×6": "3 ft × 6 ft (90 × 180 cm)",
+    "3×6": "3 ft × 6 ft (90 × 180 cm)\nOren brand",
     "2×8": "2 ft × 8 ft (60 × 240 cm)",
-    "Kain": "Cotton flag"
+    "Kain": "Kijo cotton flag FM36\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
    },
-   "ne": "Malaysian Flag"
+   "ne": "Malaysian Flag",
+   "ob": {
+    "2×4": "9555409500305",
+    "3×6": "9555409500299",
+    "2×8": "9555409500398",
+    "Kain": "9555299213118"
+   }
   },
   "07-16": {
    "n": "Bendera Selangor",
@@ -3322,17 +3328,23 @@
    ],
    "od": {
     "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
-    "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
+    "3×6": "3 kaki × 6 kaki (90 × 180 cm)\nJenama Oren",
     "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
-    "Kain": "Bendera kain (cotton)"
+    "Kain": "Bendera kain (cotton) Kijo\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
    },
    "ode": {
     "2×4": "2 ft × 4 ft (60 × 120 cm)",
-    "3×6": "3 ft × 6 ft (90 × 180 cm)",
+    "3×6": "3 ft × 6 ft (90 × 180 cm)\nOren brand",
     "2×8": "2 ft × 8 ft (60 × 240 cm)",
-    "Kain": "Cotton flag"
+    "Kain": "Kijo cotton flag\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
    },
-   "ne": "Selangor Flag"
+   "ne": "Selangor Flag",
+   "ob": {
+    "2×4": "18541",
+    "3×6": "18539",
+    "2×8": "18542",
+    "Kain": "9555299213873"
+   }
   },
   "07-17": {
    "n": "Bendera Negeri (Set)",
