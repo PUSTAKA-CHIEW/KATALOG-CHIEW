@@ -3407,8 +3407,10 @@
    "oc": {
     "Kasar (Simili)|10 keping": "A4SWH5S",
     "Kasar (Simili)|100 keping": "A4SWH100S",
-    "Licin (Mirrorcoat)|10 keping": "A4GSWH5S"
-   }
+    "Licin (Mirrorcoat)|10 keping": "A4GSWH5S",
+    "Licin (Mirrorcoat)|100 keping": "A4GSWH100S"
+   },
+   "br": "Writebest"
   },
   "08-07": {
    "n": "Getah",
