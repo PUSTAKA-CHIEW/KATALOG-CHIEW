@@ -1112,7 +1112,8 @@
    "at": 1796024704359,
    "ne": "Toner Cartridge",
    "deleted": true,
-   "br": "OKI"
+   "br": "OKI",
+   "hidden": true
   },
   "07-04": {
    "n": "Stapler",
