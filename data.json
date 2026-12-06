@@ -242,6 +242,14 @@
   "07-01": {
    "asset": "4653c7e29d34c3e0e8760d95f725e41a",
    "at": 1796544298780
+  },
+  "07-05": {
+   "asset": "f3b7f701d07f4afe4a3a1671d05c5945",
+   "at": 1796545309267
+  },
+  "04-03": {
+   "asset": "4d1c66bd482c7f5f610c6889f1c364d3",
+   "at": 1796545309267
   }
  },
  "items": {
@@ -2998,6 +3006,9 @@
     "MAX TG-H": "MAX TG-H",
     "Faster JSL-8808 Mini Tacker": "Faster JSL-8808 Mini Tacker",
     "Faster JSL-8818 Mini Tacker & Stapler": "Faster JSL-8818 Mini Tacker & Stapler"
+   },
+   "oimg": {
+    "MAX TG-H": "f3b7f701d07f4afe4a3a1671d05c5945"
    }
   },
   "07-07": {
@@ -3062,7 +3073,9 @@
    },
    "oimg": {
     "Astar OHP-1101 (1 lubang)": "2217101d62a301c2242eb591fe687a63",
-    "Astar P202 Colour Punch (2 lubang)": "f12b1a09b8d67a70917afcd4a7313b1e"
+    "Astar P202 Colour Punch (2 lubang)": "f12b1a09b8d67a70917afcd4a7313b1e",
+    "MAX DP-F2GF (2 lubang)": "6000f9aaebf9d3aca9e15761076d0c00",
+    "MAX DP-F2BN2 (2 lubang)": "a71bfaf3a855616107cc84b3576e59e2"
    },
    "gal": [
     "766ce1e3b2ce0c36365af61704ba0069",
@@ -3592,6 +3605,9 @@
     "Ridata DVD-RW 4.7GB + casing": "Ridata DVD-RW 4.7GB + casing",
     "Sony CD-RW 700MB (10 pcs)": "Sony CD-RW 700MB (10 pcs)",
     "Casing CD": "Casing CD"
+   },
+   "oimg": {
+    "Casing CD": "4d1c66bd482c7f5f610c6889f1c364d3"
    }
   },
   "07-20": {
