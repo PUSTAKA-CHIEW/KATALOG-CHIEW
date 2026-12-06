@@ -238,6 +238,10 @@
   "08-34": {
    "asset": "bcb9cd1bb49db3c287ca98763eeb573d",
    "at": 1796528236426
+  },
+  "07-01": {
+   "asset": "4653c7e29d34c3e0e8760d95f725e41a",
+   "at": 1796544298780
   }
  },
  "items": {
@@ -2957,6 +2961,10 @@
    "oen": {
     "Putih": "Putih",
     "Warna": "Warna"
+   },
+   "oimg": {
+    "Putih": "4653c7e29d34c3e0e8760d95f725e41a",
+    "Warna": "ca6fe40b9c7ff385ce7f564e8fbe1a10"
    }
   },
   "07-05": {
