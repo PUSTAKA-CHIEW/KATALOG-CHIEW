@@ -234,6 +234,10 @@
   "07-08": {
    "asset": "138d50d9098a1a3966a52d7d56419d66",
    "at": 1796519847783
+  },
+  "08-34": {
+   "asset": "bcb9cd1bb49db3c287ca98763eeb573d",
+   "at": 1796528236426
   }
  },
  "items": {
@@ -1952,7 +1956,8 @@
     "Artline 40g": "3e09078b6cb3b7ad561b63761c8c865a",
     "Unicorn 9g": "ac10709b9909d3ba615464a2927aa22c",
     "Unicorn 21g": "09b55567241d4c07f9943200e297268c",
-    "Unicorn 36g": "569932212d79c1f16292646015c820bc"
+    "Unicorn 36g": "569932212d79c1f16292646015c820bc",
+    "UHU stic ReNature 8.2g": "e4a3b0aa2ef68abb846e9b0e001a776a"
    },
    "ob": {
     "Artline 8g": "4974052845642",
@@ -1969,7 +1974,8 @@
     "Artline 40g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
     "Unicorn 9g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
     "Unicorn 21g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
-    "Unicorn 36g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar"
+    "Unicorn 36g": "Gam batang Unicorn, tidak toksik dan bebas pelarut\nUntuk kertas, kadbod dan gambar",
+    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nBekas daripada 58% bahan mentah berasaskan tumbuhan\nTanpa pelarut, penutup skru supaya gam tidak kering\nMelekat dengan cepat, kuat dan tahan lama; boleh dibasuh dengan air sejuk"
    },
    "ode": {
     "Artline 8g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
@@ -1977,7 +1983,8 @@
     "Artline 40g": "Artline glue stick for home, office and school\nEasy, clean and washable\nAcid free, suitable for paper and photos",
     "Unicorn 9g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
     "Unicorn 21g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
-    "Unicorn 36g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos"
+    "Unicorn 36g": "Unicorn glue stick, non-toxic and solvent free\nFor paper, cardboard and photos",
+    "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g\nContainer from 58% plant-based raw materials\nSolvent free, screw cap prevents glue from drying out\nGlues fast, strong and durable; cold washable"
    },
    "at": 1796000000000
   },
@@ -3654,6 +3661,40 @@
     "6c468c99ed4b4b483ab3a978101f0bbb",
     "e47bafc1b966b5cc573b2ecc44041879"
    ]
+  },
+  "08-34": {
+   "n": "Gam UHU (All Purpose)",
+   "ne": "UHU All Purpose Adhesive",
+   "br": "UHU",
+   "l1": "Saiz",
+   "o": [
+    "7ml",
+    "20ml",
+    "35ml"
+   ],
+   "oen": {
+    "7ml": "7ml",
+    "20ml": "20ml",
+    "35ml": "35ml"
+   },
+   "ob": {
+    "7ml": "40267647",
+    "20ml": "4026700407563",
+    "35ml": "4026700407594"
+   },
+   "od": {
+    "7ml": "UHU 40340, 7ml",
+    "20ml": "UHU 40756, 20ml",
+    "35ml": "UHU 40759, 35ml"
+   },
+   "ode": {
+    "7ml": "UHU 40340, 7ml",
+    "20ml": "UHU 40756, 20ml",
+    "35ml": "UHU 40759, 35ml"
+   },
+   "d": "Gam resin sintetik jernih untuk kegunaan serba guna\nCecair, jernih, cepat kering\nBoleh dilaraskan seketika, tidak mengedutkan kertas\nBuatan Jerman",
+   "de": "Crystal-clear synthetic resin adhesive for universal application\nLiquid, crystal clear, fast drying\nTemporarily adjustable, does not wrinkle paper\nMade in Germany",
+   "at": 1796528236426
   }
  },
  "newitems": {
@@ -3859,6 +3900,16 @@
    ],
    "cat": "pejabat",
    "at": 1796295871216
+  },
+  "08-34": {
+   "n": "Gam UHU (All Purpose)",
+   "o": [
+    "7ml",
+    "20ml",
+    "35ml"
+   ],
+   "cat": "pejabat",
+   "at": 1796528236426
   }
  },
  "layout": {
@@ -3970,6 +4021,7 @@
      "08-07",
      "08-08",
      "08-09",
+     "08-34",
      "08-10",
      "08-11",
      "07-21",
@@ -4783,6 +4835,11 @@
   "07-21": [
    "07-07",
    "08-11"
+  ],
+  "08-34": [
+   "08-08",
+   "08-09",
+   "08-21"
   ]
  }
 }
