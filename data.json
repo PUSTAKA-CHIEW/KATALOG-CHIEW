@@ -932,8 +932,8 @@
     "CL-57s Colour": "CL-57s Colour"
    },
    "at": 1795862344710,
-   "n": "Cartridge Canon",
-   "ne": "Canon Ink Cartridge",
+   "n": "Cartridge",
+   "ne": "Ink Cartridge",
    "oimg": {
     "CL-57s Colour": "f35e417c4ab04e8ca32258a9f5cfef8f",
     "PG-47 Black": "c0ca83c6bbf3438206e1fa32c51a116c"
@@ -962,8 +962,8 @@
     "HP 682 Warna": "HP 682 Colour"
    },
    "at": 1,
-   "n": "Cartridge HP",
-   "ne": "HP Ink Cartridge",
+   "n": "Cartridge",
+   "ne": "Ink Cartridge",
    "oimg": {
     "HP 680 Hitam": "fe5e2c23c150366aa5a96566c1d4574a",
     "HP 680 Warna": "d2755a10686f7ce6d68c656c0cfd407a",
@@ -998,8 +998,8 @@
     "BT-D60BK Hitam": "BT-D60BK Black"
    },
    "at": 1795862344710,
-   "n": "Dakwat Brother",
-   "ne": "Brother Ink Bottle",
+   "n": "Dakwat",
+   "ne": "Ink Bottle",
    "oimg": {
     "BT-D60BK Hitam": "d673834b9079b21b1c3c4a012a1fbe72",
     "BT5000 Magenta": "080f9a786d882c43e6dfb7e44c104f53",
@@ -1034,8 +1034,8 @@
     "003 Hitam": "003 Black"
    },
    "at": 1795862344710,
-   "n": "Dakwat Epson",
-   "ne": "Epson Ink Bottle",
+   "n": "Dakwat",
+   "ne": "Ink Bottle",
    "od": {
     "003 Cyan": "Botol dakwat Epson 003 tulen (Cyan), 65 ml\nKira-kira 7,500 halaman (warna)\nUntuk pencetak Epson EcoTank, cth. L1110, L3110, L3150, L3210, L3250, L5190",
     "003 Kuning": "Botol dakwat Epson 003 tulen (Kuning), 65 ml\nKira-kira 7,500 halaman (warna)\nUntuk pencetak Epson EcoTank, cth. L1110, L3110, L3150, L3210, L3250, L5190",
@@ -1057,8 +1057,8 @@
    }
   },
   "03-14": {
-   "n": "Dakwat Canon GI-790",
-   "ne": "Canon GI-790 Ink Bottle",
+   "n": "Dakwat GI-790",
+   "ne": "GI-790 Ink Bottle",
    "o": [
     "GI-790 Cyan",
     "GI-790 Kuning",
@@ -1093,12 +1093,12 @@
    "br": "Canon"
   },
   "03-08": {
-   "n": "Cartridge OKI",
+   "n": "Cartridge",
    "o": [
     "Nyatakan model"
    ],
    "at": 1796024704359,
-   "ne": "OKI Toner Cartridge",
+   "ne": "Toner Cartridge",
    "deleted": true,
    "br": "OKI"
   },
@@ -1684,7 +1684,6 @@
     "Pek (100 keping)": "Pack (100 pcs)",
     "Kotak (1000 keping)": "Box (1000 pcs)"
    },
-   "br": "LIBRARY POCKET",
    "d": "Library pocket, saiz 86 × 86 mm\nKod B28, 1000 keping sekotak",
    "de": "Library pocket, 86 × 86 mm\nCode B28, 1000 pieces per carton"
   },
@@ -2454,8 +2453,8 @@
    "ne": "Cutter Blades (Refill)"
   },
   "08-06": {
-   "n": "Correction Tape Paper Mate",
-   "ne": "Correction Tape Paper Mate",
+   "n": "Correction Tape",
+   "ne": "Correction Tape",
    "br": "Paper Mate",
    "l1": "Model",
    "o": [
@@ -2547,8 +2546,8 @@
    "at": 1796270269633
   },
   "08-05": {
-   "n": "Correction Pen Faber-Castell",
-   "ne": "Faber-Castell Correction Pen",
+   "n": "Correction Pen",
+   "ne": "Correction Pen",
    "br": "Faber-Castell",
    "o": [],
    "bc": "9556089004213",
@@ -2631,8 +2630,8 @@
    ]
   },
   "05-23": {
-   "n": "Dakwat Bantal Cop COLOP 801",
-   "ne": "COLOP Premium Stamp Pad Ink 801",
+   "n": "Dakwat Bantal Cop 801",
+   "ne": "Premium Stamp Pad Ink 801",
    "br": "COLOP",
    "o": [
     "Hitam",
@@ -2680,8 +2679,8 @@
    ]
   },
   "05-25": {
-   "n": "Bantal Dakwat Ganti COLOP (Spare Pad)",
-   "ne": "COLOP Spare Ink Pad",
+   "n": "Bantal Dakwat Ganti (Spare Pad)",
+   "ne": "Spare Ink Pad",
    "br": "COLOP",
    "l1": "Warna",
    "o": [
@@ -2760,8 +2759,8 @@
    }
   },
   "08-22": {
-   "n": "Correction Tape Plus",
-   "ne": "Correction Tape Plus",
+   "n": "Correction Tape",
+   "ne": "Correction Tape",
    "br": "Plus",
    "l1": "Model",
    "o": [
@@ -2791,8 +2790,8 @@
    "at": 1796277016157
   },
   "08-23": {
-   "n": "Correction Tape Faber-Castell",
-   "ne": "Correction Tape Faber-Castell",
+   "n": "Correction Tape",
+   "ne": "Correction Tape",
    "br": "Faber-Castell",
    "l1": "Model",
    "o": [
@@ -2834,13 +2833,13 @@
    "at": 1796277016157
   },
   "08-24": {
-   "n": "Cutting Mat Astar",
+   "n": "Cutting Mat",
    "o": [
     "A4",
     "A3"
    ],
    "at": 1796285541410,
-   "ne": "Astar Cutting Mat",
+   "ne": "Cutting Mat",
    "oimg": {
     "A4": "cdd63f0ba3b5b6c4a0cbf62f8f1c7148",
     "A3": "8e1fd4c01f1dc6846ad5a10b2fe7da29"
@@ -2869,8 +2868,8 @@
    "hidden": true
   },
   "08-25": {
-   "n": "Correction Pen Paper Mate",
-   "ne": "Paper Mate Correction Pen",
+   "n": "Correction Pen",
+   "ne": "Correction Pen",
    "br": "Paper Mate",
    "o": [],
    "bc": "8854556000302",
@@ -3663,8 +3662,8 @@
    ]
   },
   "08-34": {
-   "n": "Gam UHU (All Purpose)",
-   "ne": "UHU All Purpose Adhesive",
+   "n": "Gam All Purpose",
+   "ne": "All Purpose Adhesive",
    "br": "UHU",
    "l1": "Saiz",
    "o": [
@@ -3761,7 +3760,7 @@
    "at": 1795850679077
   },
   "03-14": {
-   "n": "Dakwat Canon GI-790",
+   "n": "Dakwat GI-790",
    "o": [
     "GI-790 Cyan",
     "GI-790 Kuning",
@@ -3817,7 +3816,7 @@
    "at": 1796270492700
   },
   "05-23": {
-   "n": "Dakwat Bantal Cop COLOP 801",
+   "n": "Dakwat Bantal Cop 801",
    "o": [
     "Hitam",
     "Biru",
@@ -3837,7 +3836,7 @@
    "at": 1796270616376
   },
   "05-25": {
-   "n": "Bantal Dakwat Ganti COLOP (Spare Pad)",
+   "n": "Bantal Dakwat Ganti (Spare Pad)",
    "o": [
     "Hitam",
     "Biru",
@@ -3847,7 +3846,7 @@
    "at": 1796274348132
   },
   "08-22": {
-   "n": "Correction Tape Plus",
+   "n": "Correction Tape",
    "o": [
     "Whiper MR WH-605",
     "Whiper MR Refill Double Value Pack (2 pcs)"
@@ -3856,7 +3855,7 @@
    "at": 1796277016157
   },
   "08-23": {
-   "n": "Correction Tape Faber-Castell",
+   "n": "Correction Tape",
    "o": [
     "Glide",
     "One Touch + Refill",
@@ -3867,7 +3866,7 @@
    "at": 1796277016157
   },
   "08-24": {
-   "n": "Cutting Mat Astar",
+   "n": "Cutting Mat",
    "o": [
     "A4 (A3002)",
     "A3 (A3003)"
@@ -3876,7 +3875,7 @@
    "at": 1796285007784
   },
   "08-25": {
-   "n": "Correction Pen Paper Mate",
+   "n": "Correction Pen",
    "o": [],
    "cat": "alat-tulis",
    "at": 1796287232075
@@ -3902,7 +3901,7 @@
    "at": 1796295871216
   },
   "08-34": {
-   "n": "Gam UHU (All Purpose)",
+   "n": "Gam All Purpose",
    "o": [
     "7ml",
     "20ml",
