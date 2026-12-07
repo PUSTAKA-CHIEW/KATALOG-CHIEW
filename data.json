@@ -1938,7 +1938,6 @@
   },
   "08-09": {
    "n": "Glue Stick",
-   "ne": "Glue Stick",
    "o": [
     "Artline 8g",
     "Artline 25g",
@@ -1950,6 +1949,26 @@
     "UHU stic Magic 21g",
     "UHU stic 40g"
    ],
+   "at": 1796619022672,
+   "ne": "Glue Stick",
+   "ob": {
+    "Artline 8g": "4974052845642",
+    "Artline 40g": "4974052845666",
+    "Unicorn 21g": "9557368061026",
+    "Unicorn 36g": "9557368061057",
+    "UHU stic ReNature 8.2g": "40267159",
+    "UHU stic Magic 21g": "40267791",
+    "UHU stic 40g": "40267708"
+   },
+   "oimg": {
+    "Artline 8g": "af90f515da9a3c859ec6c273674de9f7",
+    "Artline 25g": "a1d29c2f02225fcf826795fcdec965b5",
+    "Artline 40g": "3e09078b6cb3b7ad561b63761c8c865a",
+    "Unicorn 9g": "ac10709b9909d3ba615464a2927aa22c",
+    "Unicorn 21g": "09b55567241d4c07f9943200e297268c",
+    "Unicorn 36g": "569932212d79c1f16292646015c820bc",
+    "UHU stic ReNature 8.2g": "e4a3b0aa2ef68abb846e9b0e001a776a"
+   },
    "oen": {
     "Artline 8g": "Artline 8g",
     "Artline 25g": "Artline 25g",
@@ -1960,25 +1979,6 @@
     "UHU stic ReNature 8.2g": "UHU stic ReNature 8.2g",
     "UHU stic Magic 21g": "UHU stic Magic 21g",
     "UHU stic 40g": "UHU stic 40g"
-   },
-   "l1": "Jenama & Saiz",
-   "oimg": {
-    "Artline 8g": "af90f515da9a3c859ec6c273674de9f7",
-    "Artline 25g": "a1d29c2f02225fcf826795fcdec965b5",
-    "Artline 40g": "3e09078b6cb3b7ad561b63761c8c865a",
-    "Unicorn 9g": "ac10709b9909d3ba615464a2927aa22c",
-    "Unicorn 21g": "09b55567241d4c07f9943200e297268c",
-    "Unicorn 36g": "569932212d79c1f16292646015c820bc",
-    "UHU stic ReNature 8.2g": "e4a3b0aa2ef68abb846e9b0e001a776a"
-   },
-   "ob": {
-    "Artline 8g": "4974052845642",
-    "Artline 40g": "4974052845666",
-    "Unicorn 21g": "9557368061026",
-    "Unicorn 36g": "9557368061057",
-    "UHU stic ReNature 8.2g": "40267159",
-    "UHU stic Magic 21g": "40267791",
-    "UHU stic 40g": "40267708"
    },
    "od": {
     "Artline 8g": "Gam batang Artline, untuk rumah, pejabat dan sekolah\nMudah digunakan, bersih dan boleh dibasuh\nBebas asid, sesuai untuk kertas dan gambar",
@@ -2002,7 +2002,8 @@
     "UHU stic Magic 21g": "UHU stic Magic 21g\nGoes on blue, dries clear\nSolvent-free, screw cap stops the glue drying out\nCold-water washable",
     "UHU stic 40g": "UHU stic 40g\nSolvent-free, fast and strong\nFor paper, card, photos, polystyrene, labels and fabric\nScrew cap, cold-water washable"
    },
-   "at": 1796000000000
+   "br": "ARTLINE, UNICORN, UHU",
+   "l1": "Jenama & Saiz"
   },
   "04-01": {
    "n": "Laminat Film",
