@@ -3676,44 +3676,39 @@
   },
   "07-21": {
    "n": "Reinforcement Ring",
-   "ne": "Reinforcement Rings",
    "o": [
     "Astar RT1100 (lutsinar)",
-    "Astar RW1000 (putih)",
-    "Yosogo 500W (putih)"
+    "Astar RW1000 (putih)"
    ],
-   "oen": {
-    "Astar RT1100 (lutsinar)": "Astar RT1100 (lutsinar)",
-    "Astar RW1000 (putih)": "Astar RW1000 (putih)",
-    "Yosogo 500W (putih)": "Yosogo 500W (putih)"
-   },
+   "at": 1796614779604,
+   "ne": "Reinforcement Rings",
+   "gal": [
+    "6c468c99ed4b4b483ab3a978101f0bbb",
+    "e47bafc1b966b5cc573b2ecc44041879"
+   ],
    "ob": {
     "Astar RT1100 (lutsinar)": "9555078902745",
-    "Astar RW1000 (putih)": "9555078902752",
-    "Yosogo 500W (putih)": "9556452305107"
+    "Astar RW1000 (putih)": "9555078902752"
    },
-   "l1": "Model",
-   "at": 1796295871216,
-   "od": {
-    "Astar RT1100 (lutsinar)": "Lutsinar, 400 keping",
-    "Astar RW1000 (putih)": "Putih, 400 keping",
-    "Yosogo 500W (putih)": "Putih, pelekat sendiri"
-   },
-   "ode": {
-    "Astar RT1100 (lutsinar)": "Transparent, 400 pcs",
-    "Astar RW1000 (putih)": "White, 400 pcs",
-    "Yosogo 500W (putih)": "White, self-adhesive"
-   },
-   "d": "Pelekat cincin untuk menguatkan lubang kertas fail dan buku loose-leaf",
-   "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books",
    "oimg": {
     "Astar RT1100 (lutsinar)": "56236b45fccb1f63927502f4a453a732",
     "Astar RW1000 (putih)": "9626dd0a6b04ea61bf0e4c8801e865f3"
    },
-   "gal": [
-    "6c468c99ed4b4b483ab3a978101f0bbb",
-    "e47bafc1b966b5cc573b2ecc44041879"
-   ]
+   "oen": {
+    "Astar RT1100 (lutsinar)": "Astar RT1100 (lutsinar)",
+    "Astar RW1000 (putih)": "Astar RW1000 (putih)"
+   },
+   "od": {
+    "Astar RT1100 (lutsinar)": "Lutsinar, 400 keping",
+    "Astar RW1000 (putih)": "Putih, 400 keping"
+   },
+   "ode": {
+    "Astar RT1100 (lutsinar)": "Transparent, 400 pcs",
+    "Astar RW1000 (putih)": "White, 400 pcs"
+   },
+   "d": "Pelekat cincin untuk menguatkan lubang kertas fail dan buku loose-leaf",
+   "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books",
+   "l1": "Model"
   },
   "08-34": {
    "n": "Gam All Purpose",
