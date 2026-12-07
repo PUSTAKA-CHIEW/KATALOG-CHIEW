@@ -1814,7 +1814,8 @@
    "l1": "Jenama & Saiz",
    "d": "Pita dua muka jenis tisu, gam pada kedua-dua belah\nKoyak kertas pelapik putih, kemudian tampal\nSesuai untuk lekat kertas, poster, kad dan kerja kraf",
    "de": "Double-sided tissue tape with adhesive on both sides\nPeel off the white liner, then stick\nFor paper, posters, cards and craft work",
-   "at": 1796000000000
+   "at": 1796000000000,
+   "br": "ESI, YK, Okada"
   },
   "10-03": {
    "n": "Masking Tape",
@@ -2074,7 +2075,8 @@
     "Adoro 65 × 95 mm": "2fe69675ee694c1a038990294c21a2e8",
     "Adoro 60 × 90 mm": "7e6799f92c4b7994134a2b58e14c8ce1",
     "Adoro 54 × 86 mm": "b5823bf2e089cfd4e9922b52b0bf0d8d"
-   }
+   },
+   "br": "Adoro, ProMaster"
   },
   "05-15": {
    "n": "Chop Getah Berpemegang (AE)",
@@ -2383,7 +2385,8 @@
    },
    "gal": [
     "dc182349dd46623cc022a96cfed9b655"
-   ]
+   ],
+   "br": "Lion, CBE"
   },
   "08-19": {
    "br": "SDI",
@@ -3016,7 +3019,8 @@
    },
    "oimg": {
     "MAX TG-H": "f3b7f701d07f4afe4a3a1671d05c5945"
-   }
+   },
+   "br": "MAX, Faster"
   },
   "07-07": {
    "n": "Hole Punch",
@@ -3092,7 +3096,8 @@
    "gal": [
     "766ce1e3b2ce0c36365af61704ba0069",
     "0ac7ab3ba9e0d9d43acca4f37ce5ade3"
-   ]
+   ],
+   "br": "Astar, Kangaro, MAX, Kijo"
   },
   "07-08": {
    "n": "Thumb Tack",
@@ -3121,7 +3126,8 @@
    },
    "oimg": {
     "Thumb Tacks S206": "b1644334d6fac019c932fb9f0f099329"
-   }
+   },
+   "br": "Penguin"
   },
   "07-09": {
    "n": "Paper Clip",
@@ -3168,7 +3174,8 @@
     "78mm": "3781d59f0cf2e44cef19bb896d628c3d",
     "28mm warna": "5b710cd2e7d012db0eef01075876f570",
     "50mm warna": "29d5f5614be78bf601d1e0c913023a4e"
-   }
+   },
+   "br": "Astar, Mitsuya"
   },
   "07-10": {
    "n": "Clip Hitam",
@@ -3220,7 +3227,8 @@
    },
    "oimg": {
     "60mm": "42b84b926eeae5baa48b09bfc14489d9"
-   }
+   },
+   "br": "DL Office, Astar"
   },
   "07-11": {
    "n": "Clip Besi",
@@ -3446,7 +3454,8 @@
     "Kijo Coklat 180g": "Kijo Coklat 180g",
     "DL Coklat 50g": "DL Coklat 50g",
     "DL Coklat 100g": "DL Coklat 100g"
-   }
+   },
+   "br": "Kijo, DL"
   },
   "08-08": {
    "n": "Gum",
@@ -3516,7 +3525,8 @@
    "ode": {
     "Elite Clear Glue ESG30 30ml": "Elite ESG30 clear liquid glue, 30ml\nPrecise tip for paper, card and light materials\nRecyclable PET bottle",
     "Elite Roller Stationery Glue RSG50 50ml": "Elite RSG50 roller glue, 50ml, clear\nRoller tip for even application, no-leak\nFast-drying, non-toxic\nFor school, office and crafts"
-   }
+   },
+   "br": "Folio, Chunbe, ESI, Elite, Hippo"
   },
   "08-10": {
    "n": "Tape Dispenser",
@@ -3572,7 +3582,8 @@
     "4ccbec2ff7e2be97ae9664b4957c0b81",
     "a236b8cc962a93868d964044bbed51d1",
     "ddd54613ddf8ae2db947bacbd1b30cab"
-   ]
+   ],
+   "br": "Astar, Sanko, Prosun"
   },
   "08-11": {
    "n": "Paper Fastener",
@@ -3596,7 +3607,8 @@
    },
    "gal": [
     "a382199852682f93e6271d85feeb86b4"
-   ]
+   ],
+   "br": "Astar, Kijo"
   },
   "08-12": {
    "n": "Tali Hijau",
@@ -3638,7 +3650,8 @@
    },
    "oimg": {
     "Casing CD": "4d1c66bd482c7f5f610c6889f1c364d3"
-   }
+   },
+   "br": "Ridata, Sony"
   },
   "07-20": {
    "n": "Stamp Rack (Rak Cop)",
