@@ -3680,7 +3680,7 @@
     "Astar RT1100 (lutsinar)",
     "Astar RW1000 (putih)"
    ],
-   "at": 1796614779604,
+   "at": 1796614797935,
    "ne": "Reinforcement Rings",
    "gal": [
     "6c468c99ed4b4b483ab3a978101f0bbb",
@@ -3706,6 +3706,7 @@
     "Astar RT1100 (lutsinar)": "Transparent, 400 pcs",
     "Astar RW1000 (putih)": "White, 400 pcs"
    },
+   "br": "ASTAR",
    "d": "Pelekat cincin untuk menguatkan lubang kertas fail dan buku loose-leaf",
    "de": "Self-adhesive rings to reinforce punched holes in file paper and loose-leaf books",
    "l1": "Model"
