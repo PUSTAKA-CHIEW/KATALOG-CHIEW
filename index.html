@@ -620,7 +620,9 @@ const descOf=it=>{const lv=liveItems[it.k]||{};return LANG==='en'?(lv.de||lv.d||
 const fullName=it=>{const b=brandOf(it),n=nameOf(it);return b&&!n.toLowerCase().startsWith(b.toLowerCase())?b+' '+n:n;};
 const nameOf=it=>(LANG==='en'&&nameEn(it))||nameMs(it);
 const fld=(it,f)=>(liveItems[it.k]&&liveItems[it.k][f])||(ITEMS[it.k]&&ITEMS[it.k][f])||'';
-const bcOf=it=>fld(it,'bc'), skuOf=it=>bcOf(it)||fld(it,'sku')||it.k;
+const bcOf=it=>fld(it,'bc'), skuOf=it=>bcOf(it)||fld(it,'sku')||autoNo(it)||it.k;
+const dispCode=it=>autoNo(it)||skuOf(it);
+function autoNo(it){try{if(isHidden(it)||isDel(it.k))return '';const c=CATS.find(cc=>cc.items.includes(it));if(!c)return '';const L=c.items.filter(x=>!isHidden(x)&&!isDel(x.k));const i=L.indexOf(it);return i<0?'':c.no+'-'+String(i+1).padStart(2,'0');}catch(e){return '';}}
 const objF=(it,f)=>(liveItems[it.k]&&liveItems[it.k][f])||(ITEMS[it.k]&&ITEMS[it.k][f])||it[f]||{};
 const obOf=it=>objF(it,'ob');
 const SEP='|';
@@ -691,7 +693,7 @@ function card(it,cat,showCat){
   const linked=!(editMode&&assetsApi);
   const imgBox=linked?`<a class="img" href="#p-${code}" tabindex="-1" aria-hidden="true">${img}${ex.tag?`<span class="tag">${tagL(ex.tag)}</span>`:''}</a>`:`<div class="img">${img}${ex.tag?`<span class="tag">${tagL(ex.tag)}</span>`:''}</div>`;
   return `<article class="card${isHidden(it)?' is-hidden':''}" data-k="${code}">${imgBox}${isHidden(it)?`<span class="hid-tag">${t('hiddenTag')}</span>`:''}
-  <div class="body"><div class="code">${t('code')} ${esc(skuOf(it))}</div>${brandOf(it)?`<div class="brand">${esc(brandOf(it))}</div>`:(slotFor(cat)?`<div class="brand" aria-hidden="true">&nbsp;</div>`:'')}<h3>${linked?`<a href="#p-${code}">${esc(name)}</a>`:esc(name)}</h3>${showCat?`<div class="from">${esc(cN(cat))}</div>`:''}
+  <div class="body"><div class="code">${t('code')} ${esc(dispCode(it))}</div>${brandOf(it)?`<div class="brand">${esc(brandOf(it))}</div>`:(slotFor(cat)?`<div class="brand" aria-hidden="true">&nbsp;</div>`:'')}<h3>${linked?`<a href="#p-${code}">${esc(name)}</a>`:esc(name)}</h3>${showCat?`<div class="from">${esc(cN(cat))}</div>`:''}
   ${opts.length?`<div class="optsum">${esc(t('nOpts',opts.length)+(o2Of(it).length?' × '+o2Of(it).length:'')+(o3Of(it).length?' × '+o3Of(it).length:''))}<span>${esc(opts.slice(0,3).map(o=>oLi(it,o).replace(/\s*\(.*\)$/,'')).join(' · '))}${opts.length>3?' …':''}</span></div>`:''}
   ${editMode&&assetsApi?editRow(code,photoOf(code),it):`<button class="btn add-mini" type="button" data-add="${code}">${opts.length?t('chooseAdd'):t('addMini')}</button>`}</div></article>`;
 }
@@ -779,7 +781,7 @@ function product(it,c){
       ${gal.length>1?`<div class="thumbs" role="group" aria-label="${t('photos')}">${gal.map((g,j)=>`<button type="button" data-gi="${j}" data-src="${esc(g.src)}" data-o="${esc(g.o)}" data-o2="${esc(g.o2||'')}" aria-pressed="${j===0}" aria-label="${g.o?esc(oLi(it,g.o)):g.o2?esc(o2Li(it,g.o2)):t('allPhoto')}"><img src="${esc(g.src)}" alt=""></button>`).join('')}</div>`:''}
       </div>
       <div class="info">
-        <div class="meta"><span>${t('code')} <span id="pdCode" data-base="${esc(skuOf(it))}">${esc(skuOf(it))}</span></span><span>·</span><a href="#${c.id}">${c.no} ${esc(cN(c))}</a></div>
+        <div class="meta"><span>${t('code')} <span id="pdCode" data-base="${esc(dispCode(it))}">${esc(dispCode(it))}</span></span><span>·</span><a href="#${c.id}">${c.no} ${esc(cN(c))}</a></div>
         ${brandOf(it)?`<div class="brand">${esc(brandOf(it))}</div>`:''}<h1>${esc(name)}</h1>
         ${descOf(it)?`<div class="desc">${esc(descOf(it))}</div>`:''}
         <div class="buy">
@@ -935,7 +937,7 @@ document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')
 function showGal(src,o){const im=document.getElementById('pdImg');if(im&&src)im.src=src;const ni=document.getElementById('pdNoImg');if(ni&&src)ni.hidden=true;
   document.querySelectorAll('.thumbs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.src===src)));}
 function curCombo(){const a=document.querySelector('input[name="opt"]:checked'),b=document.querySelector('input[name="opt2"]:checked');const o1=a?a.value:'',o2=b?b.value:'';return {o1,o2,combo:o1&&o2?o1+SEP+o2:o1};}
-function syncCode(it){const pc=document.getElementById('pdCode');if(pc&&it)pc.textContent=codeFor(it,curCombo().combo);}
+function syncCode(it){const pc=document.getElementById('pdCode');if(pc&&it){const cc=curCombo().combo;pc.textContent=cc?codeFor(it,cc):dispCode(it);}}
 app.addEventListener('change',e=>{const r=e.target.closest('input[name="opt"],input[name="opt2"],input[name="opt3"]');if(!r)return;const it=findByCode((location.hash.slice(3)))?.[0];
   syncCode(it);
   if(it&&(r.name==='opt'||r.name==='opt2')){const od=document.getElementById('odesc');if(od){const c=curCombo();od.textContent=odOf(it,c.o1,c.o2);}}
