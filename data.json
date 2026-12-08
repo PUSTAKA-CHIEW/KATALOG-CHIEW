@@ -3370,8 +3370,7 @@
   "07-16": {
    "n": "Bendera Selangor",
    "o": [
-    "Biasa",
-    "Kain",
+    "Kain 3×6",
     "2×4",
     "3×6",
     "2×8"
@@ -3380,20 +3379,26 @@
     "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
     "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
     "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
-    "Kain": "Bendera kain (cotton) Kijo\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
+    "Kain 3×6": "Bendera kain (cotton) Kijo\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
    },
    "ode": {
     "2×4": "2 ft × 4 ft (60 × 120 cm)",
     "3×6": "3 ft × 6 ft (90 × 180 cm)",
     "2×8": "2 ft × 8 ft (60 × 240 cm)",
-    "Kain": "Kijo cotton flag\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
+    "Kain 3×6": "Kijo cotton flag\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
    },
    "ne": "Selangor Flag",
    "ob": {
     "2×4": "18541",
     "3×6": "18539",
     "2×8": "18542",
-    "Kain": "9555299213873"
+    "Kain 3×6": "9555299213873"
+   },
+   "oimg": {
+    "Kain 3×6": "8f663af0958915a8357d0f17f52e1e8c",
+    "2×4": "8f663af0958915a8357d0f17f52e1e8c",
+    "3×6": "8f663af0958915a8357d0f17f52e1e8c",
+    "2×8": "8f663af0958915a8357d0f17f52e1e8c"
    }
   },
   "07-17": {
