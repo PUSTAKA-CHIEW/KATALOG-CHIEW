@@ -3441,7 +3441,6 @@
    "n": "Getah",
    "ne": "Rubber Bands",
    "o": [
-    "Kijo Warna 200g",
     "Kijo Coklat 180g",
     "DL Coklat 50g",
     "DL Coklat 100g"
@@ -3449,25 +3448,21 @@
    "at": 1796295871216,
    "l1": "Jenis",
    "ob": {
-    "Kijo Warna 200g": "9555299217895",
     "Kijo Coklat 180g": "9555299211848",
     "DL Coklat 50g": "6972854792063",
     "DL Coklat 100g": "6972854792070"
    },
    "od": {
-    "Kijo Warna 200g": "Getah warna Kijo RB200C, 200g",
     "Kijo Coklat 180g": "Getah coklat Kijo RB200, 180g",
     "DL Coklat 50g": "Getah coklat DL3201, 50g, getah asli",
     "DL Coklat 100g": "Getah coklat DL3202, 100g, getah asli"
    },
    "ode": {
-    "Kijo Warna 200g": "Kijo colour rubber bands RB200C, 200g",
     "Kijo Coklat 180g": "Kijo brown rubber bands RB200, 180g",
     "DL Coklat 50g": "DL brown rubber bands DL3201, 50g, natural rubber",
     "DL Coklat 100g": "DL brown rubber bands DL3202, 100g, natural rubber"
    },
    "oen": {
-    "Kijo Warna 200g": "Kijo Warna 200g",
     "Kijo Coklat 180g": "Kijo Coklat 180g",
     "DL Coklat 50g": "DL Coklat 50g",
     "DL Coklat 100g": "DL Coklat 100g"
