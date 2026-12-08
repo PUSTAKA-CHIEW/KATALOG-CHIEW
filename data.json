@@ -3655,14 +3655,12 @@
    "n": "Stamp Rack (Rak Cop)",
    "o": [
     "Astar ZH-2016 (16 cop)",
-    "Astar ZH-2114 (14 cop)",
     "Unicorn USR-10 (10 cop)"
    ],
    "at": 1796548601484,
    "ne": "Stamp Rack",
    "ob": {
     "Astar ZH-2016 (16 cop)": "9555078905913",
-    "Astar ZH-2114 (14 cop)": "9555078905937",
     "Unicorn USR-10 (10 cop)": "9557368047273"
    },
    "oimg": {
@@ -3674,11 +3672,9 @@
     "Unicorn USR-10 (10 cop)": "Unicorn USR-10 (10 cop)"
    },
    "od": {
-    "Astar ZH-2114 (14 cop)": "Warna rawak (4 warna)",
     "Unicorn USR-10 (10 cop)": "Rak besi, muat 10 cop"
    },
    "ode": {
-    "Astar ZH-2114 (14 cop)": "Random colour (4 colours)",
     "Unicorn USR-10 (10 cop)": "Metal finish, holds 10 stamps"
    },
    "br": "ASTAR, UNICORN",
