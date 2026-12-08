@@ -254,6 +254,18 @@
   "07-15": {
    "asset": "eadd2a8cf317fdd43669f6febeab336c",
    "at": 1796724776269
+  },
+  "07-16": {
+   "asset": "dc0af1073e92a262fff98608b60573c7",
+   "at": 1796726080160
+  },
+  "07-23": {
+   "asset": "1253151f11aecd97e7bfeca32ec214e1",
+   "at": 1796726080160
+  },
+  "04-08": {
+   "asset": "4d1c66bd482c7f5f610c6889f1c364d3",
+   "at": 1796726080160
   }
  },
  "items": {
@@ -1883,7 +1895,8 @@
    "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
    "at": 1796000000000,
-   "n": "Binding Tape 24mm"
+   "n": "Binding Tape 24mm",
+   "deleted": true
   },
   "10-06": {
    "br": "Tapeme",
@@ -1911,7 +1924,8 @@
    "d": "Pita kain (cloth tape) W/B, panjang 6 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 6 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
    "at": 1796000000000,
-   "n": "Binding Tape 36mm"
+   "n": "Binding Tape 36mm",
+   "deleted": true
   },
   "10-07": {
    "br": "Tapeme",
@@ -1939,7 +1953,8 @@
    "d": "Pita kain (cloth tape) W/B, panjang 7 ela setiap gulung\nKuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "W/B cloth binding tape, 7 yards per roll\nStrong and durable, tears by hand\nFor binding book spines, repairing files and packing",
    "at": 1796000000000,
-   "n": "Binding Tape 48mm"
+   "n": "Binding Tape 48mm",
+   "deleted": true
   },
   "08-09": {
    "n": "Glue Stick",
@@ -3029,81 +3044,63 @@
    "br": "MAX, Faster"
   },
   "07-07": {
-   "n": "Hole Punch",
-   "ne": "Hole Punch",
+   "n": "Hole Punch 2 Lubang",
+   "ne": "Two-Hole Punch",
    "o": [
-    "Astar OHP-1101 (1 lubang)",
-    "Kangaro SHP-20 (1 lubang)",
-    "Astar P202 Colour Punch (2 lubang)",
-    "Kangaro 480 (2 lubang)",
-    "Kangaro 600 (2 lubang)",
-    "Kangaro 700 (2 lubang)",
-    "MAX DP-F2BN2 (2 lubang)",
-    "MAX DP-F2GF (2 lubang)",
-    "Kijo Corner Punch C-002"
+    "Astar P202 Colour Punch",
+    "Kangaro 480",
+    "Kangaro 600",
+    "Kangaro 700",
+    "MAX DP-F2BN2",
+    "MAX DP-F2GF"
    ],
    "at": 1796295871216,
    "l1": "Model",
    "ob": {
-    "Astar OHP-1101 (1 lubang)": "9555078916131",
-    "Kangaro SHP-20 (1 lubang)": "8901238510397",
-    "Astar P202 Colour Punch (2 lubang)": "9555078900635",
-    "Kangaro 480 (2 lubang)": "8901238510663",
-    "Kangaro 600 (2 lubang)": "8901238510687",
-    "Kangaro 700 (2 lubang)": "8901238510113",
-    "MAX DP-F2BN2 (2 lubang)": "4902870867614",
-    "MAX DP-F2GF (2 lubang)": "4902870107628",
-    "Kijo Corner Punch C-002": "91213"
+    "Astar P202 Colour Punch": "9555078900635",
+    "Kangaro 480": "8901238510663",
+    "Kangaro 600": "8901238510687",
+    "Kangaro 700": "8901238510113",
+    "MAX DP-F2BN2": "4902870867614",
+    "MAX DP-F2GF": "4902870107628"
    },
    "od": {
-    "Astar OHP-1101 (1 lubang)": "Penebuk satu lubang Astar OHP-1101\nDiameter lubang 6.0 mm",
-    "Kangaro SHP-20 (1 lubang)": "Penebuk satu lubang Kangaro SHP-20\nSehingga 20 helai (64 gsm), diameter lubang 4.5 mm\nFloating punch, ada ruang simpan sisa kertas\nPanjang 130 mm",
-    "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 helai\nWarna rawak (4 warna)",
-    "Kangaro 480 (2 lubang)": "Penebuk dua lubang Kangaro 480, semua besi\nSehingga 14 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nDulang sisa boleh ditanggal, penanda tengah kertas",
-    "Kangaro 600 (2 lubang)": "Penebuk dua lubang Kangaro 600\nSehingga 22 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nAtas plastik, tapak besi, dulang sisa boleh ditanggal",
-    "Kangaro 700 (2 lubang)": "Penebuk dua lubang Kangaro 700\nSehingga 36 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nBadan besi, ada guide bar dan dulang sisa boleh ditanggal",
-    "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 helai",
-    "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 helai",
-    "Kijo Corner Punch C-002": "Kijo Corner Punch PC8764 (C-002), bucu bulat R5, untuk membulatkan bucu kertas/kad\nPanjang 10 cm, lebar 8 cm"
+    "Astar P202 Colour Punch": "Astar Colour Punch P202, 8 helai\nWarna rawak (4 warna)",
+    "Kangaro 480": "Penebuk dua lubang Kangaro 480, semua besi\nSehingga 14 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nDulang sisa boleh ditanggal, penanda tengah kertas",
+    "Kangaro 600": "Penebuk dua lubang Kangaro 600\nSehingga 22 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nAtas plastik, tapak besi, dulang sisa boleh ditanggal",
+    "Kangaro 700": "Penebuk dua lubang Kangaro 700\nSehingga 36 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nBadan besi, ada guide bar dan dulang sisa boleh ditanggal",
+    "MAX DP-F2BN2": "MAX Paper Punch DP-F2BN2, B Type, 13 helai",
+    "MAX DP-F2GF": "MAX Punch DP-F2GF, GF Type, 50 helai"
    },
    "ode": {
-    "Astar OHP-1101 (1 lubang)": "Astar one hole punch OHP-1101\nHole diameter 6.0 mm",
-    "Kangaro SHP-20 (1 lubang)": "Kangaro SHP-20 single-hole punch\nUp to 20 sheets (64 gsm), 4.5 mm hole\nFloating punch, waste paper compartment\n130 mm long",
-    "Astar P202 Colour Punch (2 lubang)": "Astar Colour Punch P202, 8 sheets\nRandom colour (4 colours)",
-    "Kangaro 480 (2 lubang)": "Kangaro 480 two-hole punch, all metal\nUp to 14 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nRemovable waste tray, paper-centre indicator",
-    "Kangaro 600 (2 lubang)": "Kangaro 600 two-hole punch\nUp to 22 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nPlastic top, metal base, removable waste tray",
-    "Kangaro 700 (2 lubang)": "Kangaro 700 two-hole punch\nUp to 36 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nSteel body, guide bar, removable waste tray",
-    "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 sheets",
-    "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 sheets",
-    "Kijo Corner Punch C-002": "Kijo Corner Punch PC8764 (C-002), R5 round corner, rounds paper/card corners\n10 cm long, 8 cm wide"
+    "Astar P202 Colour Punch": "Astar Colour Punch P202, 8 sheets\nRandom colour (4 colours)",
+    "Kangaro 480": "Kangaro 480 two-hole punch, all metal\nUp to 14 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nRemovable waste tray, paper-centre indicator",
+    "Kangaro 600": "Kangaro 600 two-hole punch\nUp to 22 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nPlastic top, metal base, removable waste tray",
+    "Kangaro 700": "Kangaro 700 two-hole punch\nUp to 36 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nSteel body, guide bar, removable waste tray",
+    "MAX DP-F2BN2": "MAX Paper Punch DP-F2BN2, B Type, 13 sheets",
+    "MAX DP-F2GF": "MAX Punch DP-F2GF, GF Type, 50 sheets"
    },
    "oen": {
-    "Astar OHP-1101 (1 lubang)": "Astar OHP-1101 (1 lubang)",
-    "Kangaro SHP-20 (1 lubang)": "Kangaro SHP-20 (1 lubang)",
-    "Astar P202 Colour Punch (2 lubang)": "Astar P202 Colour Punch (2 lubang)",
-    "Kangaro 480 (2 lubang)": "Kangaro 480 (2 lubang)",
-    "Kangaro 600 (2 lubang)": "Kangaro 600 (2 lubang)",
-    "Kangaro 700 (2 lubang)": "Kangaro 700 (2 lubang)",
-    "MAX DP-F2BN2 (2 lubang)": "MAX DP-F2BN2 (2 lubang)",
-    "MAX DP-F2GF (2 lubang)": "MAX DP-F2GF (2 lubang)",
-    "Kijo Corner Punch C-002": "Kijo Corner Punch C-002"
+    "Astar P202 Colour Punch": "Astar P202 Colour Punch",
+    "Kangaro 480": "Kangaro 480",
+    "Kangaro 600": "Kangaro 600",
+    "Kangaro 700": "Kangaro 700",
+    "MAX DP-F2BN2": "MAX DP-F2BN2",
+    "MAX DP-F2GF": "MAX DP-F2GF"
    },
    "oimg": {
-    "Astar OHP-1101 (1 lubang)": "2217101d62a301c2242eb591fe687a63",
-    "Astar P202 Colour Punch (2 lubang)": "f12b1a09b8d67a70917afcd4a7313b1e",
-    "MAX DP-F2GF (2 lubang)": "6000f9aaebf9d3aca9e15761076d0c00",
-    "MAX DP-F2BN2 (2 lubang)": "a71bfaf3a855616107cc84b3576e59e2",
-    "Kijo Corner Punch C-002": "1253151f11aecd97e7bfeca32ec214e1",
-    "Kangaro 700 (2 lubang)": "d517ab11eefd0041a4a7d676500777a8",
-    "Kangaro 600 (2 lubang)": "e8ee03334ba6385699514d780efb4dc2",
-    "Kangaro 480 (2 lubang)": "e27c94772dac7787b3e6cc184330491f",
-    "Kangaro SHP-20 (1 lubang)": "3036b0ee1509c44fb714404a8aa82131"
+    "Astar P202 Colour Punch": "f12b1a09b8d67a70917afcd4a7313b1e",
+    "Kangaro 480": "e27c94772dac7787b3e6cc184330491f",
+    "Kangaro 600": "e8ee03334ba6385699514d780efb4dc2",
+    "Kangaro 700": "d517ab11eefd0041a4a7d676500777a8",
+    "MAX DP-F2BN2": "a71bfaf3a855616107cc84b3576e59e2",
+    "MAX DP-F2GF": "6000f9aaebf9d3aca9e15761076d0c00"
    },
    "gal": [
     "766ce1e3b2ce0c36365af61704ba0069",
     "0ac7ab3ba9e0d9d43acca4f37ce5ade3"
    ],
-   "br": "Astar, Kangaro, MAX, Kijo"
+   "br": "Astar, Kangaro, MAX"
   },
   "07-08": {
    "n": "Thumb Tack",
@@ -3133,7 +3130,7 @@
    "oimg": {
     "Thumb Tacks S206": "b1644334d6fac019c932fb9f0f099329"
    },
-   "br": "Penguin"
+   "br": "Penguin, Astar"
   },
   "07-09": {
    "n": "Paper Clip",
@@ -3700,23 +3697,18 @@
    "ne": "CD / DVD",
    "o": [
     "Ridata DVD-RW 4.7GB + casing",
-    "Sony CD-RW 700MB (10 pcs)",
-    "Casing CD"
+    "Sony CD-RW 700MB (10 pcs)"
    ],
    "ob": {
     "Ridata DVD-RW 4.7GB + casing": "93495",
-    "Sony CD-RW 700MB (10 pcs)": "14001",
-    "Casing CD": "90305"
+    "Sony CD-RW 700MB (10 pcs)": "14001"
    },
    "at": 1796295871216,
    "oen": {
     "Ridata DVD-RW 4.7GB + casing": "Ridata DVD-RW 4.7GB + casing",
-    "Sony CD-RW 700MB (10 pcs)": "Sony CD-RW 700MB (10 pcs)",
-    "Casing CD": "Casing CD"
+    "Sony CD-RW 700MB (10 pcs)": "Sony CD-RW 700MB (10 pcs)"
    },
-   "oimg": {
-    "Casing CD": "4d1c66bd482c7f5f610c6889f1c364d3"
-   },
+   "oimg": {},
    "br": "Ridata, Sony"
   },
   "07-20": {
@@ -3826,6 +3818,114 @@
    "o": [],
    "at": 1796724814950,
    "deleted": true
+  },
+  "10-11": {
+   "n": "Binding Tape",
+   "ne": "Binding Tape",
+   "br": "Tapeme",
+   "l1": "Saiz",
+   "l2": "Warna",
+   "o": [
+    "24mm",
+    "36mm",
+    "48mm"
+   ],
+   "oen": {
+    "24mm": "24mm",
+    "36mm": "36mm",
+    "48mm": "48mm"
+   },
+   "o2": [
+    "Hitam",
+    "Biru",
+    "Kuning",
+    "Merah",
+    "Hijau"
+   ],
+   "o2en": {
+    "Hitam": "Black",
+    "Biru": "Blue",
+    "Kuning": "Yellow",
+    "Merah": "Red",
+    "Hijau": "Green"
+   },
+   "oc": {
+    "24mm|Hitam": "9551001130155",
+    "24mm|Biru": "9551001130209",
+    "24mm|Kuning": "9551001130254",
+    "24mm|Merah": "9551001130308",
+    "24mm|Hijau": "9551001130353",
+    "36mm|Hitam": "9551001130162",
+    "36mm|Biru": "9551001130216",
+    "36mm|Kuning": "9551001130261",
+    "36mm|Merah": "9551001130315",
+    "36mm|Hijau": "9551001130360",
+    "48mm|Hitam": "9551001130179",
+    "48mm|Biru": "9551001130223",
+    "48mm|Kuning": "9551001130278",
+    "48mm|Merah": "9551001130322",
+    "48mm|Hijau": "9551001130377"
+   },
+   "od": {
+    "24mm": "Pita kain (cloth tape) lebar 24mm, panjang 6 ela setiap gulung",
+    "36mm": "Pita kain (cloth tape) lebar 36mm, panjang 6 ela setiap gulung",
+    "48mm": "Pita kain (cloth tape) lebar 48mm, panjang 7 ela setiap gulung"
+   },
+   "ode": {
+    "24mm": "Cloth binding tape 24mm wide, 6 yards per roll",
+    "36mm": "Cloth binding tape 36mm wide, 6 yards per roll",
+    "48mm": "Cloth binding tape 48mm wide, 7 yards per roll"
+   },
+   "d": "Pita kain (cloth tape), kuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
+   "de": "Cloth binding tape, strong and durable, tears by hand\nFor binding book spines, repairing files and packing",
+   "at": 1796726080160
+  },
+  "07-22": {
+   "n": "Hole Punch 1 Lubang",
+   "ne": "Single-Hole Punch",
+   "br": "Astar, Kangaro",
+   "o": [
+    "Astar OHP-1101",
+    "Kangaro SHP-20"
+   ],
+   "at": 1796726080160,
+   "oen": {
+    "Astar OHP-1101": "Astar OHP-1101",
+    "Kangaro SHP-20": "Kangaro SHP-20"
+   },
+   "ob": {
+    "Astar OHP-1101": "9555078916131",
+    "Kangaro SHP-20": "8901238510397"
+   },
+   "oimg": {
+    "Astar OHP-1101": "2217101d62a301c2242eb591fe687a63",
+    "Kangaro SHP-20": "3036b0ee1509c44fb714404a8aa82131"
+   },
+   "od": {
+    "Astar OHP-1101": "Penebuk satu lubang Astar OHP-1101\nDiameter lubang 6.0 mm",
+    "Kangaro SHP-20": "Penebuk satu lubang Kangaro SHP-20\nSehingga 20 helai (64 gsm), diameter lubang 4.5 mm\nFloating punch, ada ruang simpan sisa kertas\nPanjang 130 mm"
+   },
+   "ode": {
+    "Astar OHP-1101": "Astar one hole punch OHP-1101\nHole diameter 6.0 mm",
+    "Kangaro SHP-20": "Kangaro SHP-20 single-hole punch\nUp to 20 sheets (64 gsm), 4.5 mm hole\nFloating punch, waste paper compartment\n130 mm long"
+   }
+  },
+  "07-23": {
+   "n": "Corner Punch",
+   "ne": "Corner Punch",
+   "br": "Kijo",
+   "o": [],
+   "bc": "91213",
+   "at": 1796726080160,
+   "d": "Kijo Corner Punch PC8764 (C-002), bucu bulat R5, untuk membulatkan bucu kertas/kad\nPanjang 10 cm, lebar 8 cm",
+   "de": "Kijo Corner Punch PC8764 (C-002), R5 round corner, rounds paper/card corners\n10 cm long, 8 cm wide"
+  },
+  "04-08": {
+   "n": "Casing CD",
+   "ne": "CD Case",
+   "o": [],
+   "bc": "90305",
+   "at": 1796726080160
   }
  },
  "newitems": {
@@ -4041,6 +4141,37 @@
    ],
    "cat": "pejabat",
    "at": 1796528236426
+  },
+  "10-11": {
+   "n": "Binding Tape",
+   "o": [
+    "24mm",
+    "36mm",
+    "48mm"
+   ],
+   "cat": "tape",
+   "at": 1796726080160
+  },
+  "07-22": {
+   "n": "Hole Punch 1 Lubang",
+   "o": [
+    "Astar OHP-1101",
+    "Kangaro SHP-20"
+   ],
+   "cat": "pejabat",
+   "at": 1796726080160
+  },
+  "07-23": {
+   "n": "Corner Punch",
+   "o": [],
+   "cat": "pejabat",
+   "at": 1796726080160
+  },
+  "04-08": {
+   "n": "Casing CD",
+   "o": [],
+   "cat": "komputer",
+   "at": 1796726080160
   }
  },
  "layout": {
@@ -4101,6 +4232,7 @@
      "03-08",
      "04-02",
      "04-03",
+     "04-08",
      "04-04",
      "04-05",
      "04-06",
@@ -4137,6 +4269,8 @@
      "07-05",
      "07-06",
      "07-07",
+     "07-22",
+     "07-23",
      "07-08",
      "07-09",
      "07-10",
@@ -4205,9 +4339,7 @@
      "10-02",
      "10-03",
      "10-04",
-     "10-05",
-     "10-06",
-     "10-07",
+     "10-11",
      "10-08",
      "10-09",
      "10-10"
@@ -4435,9 +4567,7 @@
   ],
   "02-11": [
    "02-10",
-   "10-05",
-   "10-06",
-   "10-07"
+   "10-11"
   ],
   "02-12": [
    "05-01",
@@ -4868,21 +4998,6 @@
    "10-02",
    "10-01"
   ],
-  "10-05": [
-   "10-06",
-   "10-07",
-   "02-11"
-  ],
-  "10-06": [
-   "10-05",
-   "10-07",
-   "02-11"
-  ],
-  "10-07": [
-   "10-05",
-   "10-06",
-   "02-11"
-  ],
   "08-01": [
    "08-02",
    "08-03",
@@ -4971,6 +5086,9 @@
    "08-08",
    "08-09",
    "08-21"
+  ],
+  "10-11": [
+   "02-11"
   ]
  }
 }
