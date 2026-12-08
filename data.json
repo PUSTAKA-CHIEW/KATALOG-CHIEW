@@ -240,8 +240,8 @@
    "at": 1796528236426
   },
   "07-01": {
-   "asset": "4653c7e29d34c3e0e8760d95f725e41a",
-   "at": 1796544298780
+   "asset": "5493b5ef89b3742c911b0dd8a9707255",
+   "at": 1796721657356
   },
   "07-05": {
    "asset": "f3b7f701d07f4afe4a3a1671d05c5945",
@@ -2983,8 +2983,8 @@
     "Warna": "Warna"
    },
    "oimg": {
-    "Putih": "4653c7e29d34c3e0e8760d95f725e41a",
-    "Warna": "ca6fe40b9c7ff385ce7f564e8fbe1a10"
+    "Putih": "5493b5ef89b3742c911b0dd8a9707255",
+    "Warna": "cbca9be25e1201df1043d80ab92e95ab"
    }
   },
   "07-05": {
@@ -3089,7 +3089,7 @@
     "Astar P202 Colour Punch (2 lubang)": "f12b1a09b8d67a70917afcd4a7313b1e",
     "MAX DP-F2GF (2 lubang)": "6000f9aaebf9d3aca9e15761076d0c00",
     "MAX DP-F2BN2 (2 lubang)": "a71bfaf3a855616107cc84b3576e59e2",
-    "Kijo Corner Punch C-002": "e5748464c0b039d0549fc48def1b8b08",
+    "Kijo Corner Punch C-002": "1253151f11aecd97e7bfeca32ec214e1",
     "Kangaro 700 (2 lubang)": "d517ab11eefd0041a4a7d676500777a8",
     "Kangaro 600 (2 lubang)": "e8ee03334ba6385699514d780efb4dc2",
     "Kangaro 480 (2 lubang)": "e27c94772dac7787b3e6cc184330491f",
@@ -3316,6 +3316,11 @@
     "No 1": "No 1",
     "No 4": "No 4",
     "No 6": "No 6"
+   },
+   "oimg": {
+    "No 1": "5e9c8bdc171b7955ea9cf9a47136a954",
+    "No 4": "d9f4e8a1111da1028b6193ef804e2f5c",
+    "No 6": "39e33d6396bc3e672bddf192fb54af1d"
    }
   },
   "07-15": {
@@ -3345,6 +3350,9 @@
     "3×6": "9555409500299",
     "2×8": "9555409500398",
     "Kain": "9555299213118"
+   },
+   "oimg": {
+    "Kain": "958afe107ab4e0bf539c29d010c66b4d"
    }
   },
   "07-16": {
@@ -3467,7 +3475,10 @@
     "DL Coklat 50g": "DL Coklat 50g",
     "DL Coklat 100g": "DL Coklat 100g"
    },
-   "br": "Kijo, DL"
+   "br": "Kijo, DL",
+   "oimg": {
+    "Kijo Coklat 180g": "494dedaf3198408d3a006bbd5638bfe9"
+   }
   },
   "08-08": {
    "n": "Gum",
@@ -3615,7 +3626,8 @@
     "Kijo PP8421 (6 pcs)": "Kijo PP8421 (6 pcs)"
    },
    "oimg": {
-    "Astar PF509 (warna, 50 set)": "d3d087c7661d164e2b235a8dcbd6e664"
+    "Astar PF509 (warna, 50 set)": "d3d087c7661d164e2b235a8dcbd6e664",
+    "Kijo PP8421 (6 pcs)": "ddb6d01e7996d4b045e53c9869dcf1b0"
    },
    "gal": [
     "a382199852682f93e6271d85feeb86b4"
