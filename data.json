@@ -3106,31 +3106,26 @@
    "n": "Thumb Tack",
    "ne": "Thumb Tacks",
    "o": [
-    "Thumb Tacks S206",
-    "Push Pin Warna"
+    "Thumb Tacks S206"
    ],
    "at": 1796295871216,
    "l1": "Jenis",
    "ob": {
-    "Thumb Tacks S206": "9555489504446",
-    "Push Pin Warna": "9555078902875"
+    "Thumb Tacks S206": "9555489504446"
    },
    "od": {
-    "Thumb Tacks S206": "Thumb tacks S206\nKotak Penguin / Giraffe Brand / Mitsuya",
-    "Push Pin Warna": "Push pin campuran warna"
+    "Thumb Tacks S206": "Thumb tacks S206\nKotak Penguin / Giraffe Brand / Mitsuya"
    },
    "ode": {
-    "Thumb Tacks S206": "Thumb tacks S206\nPenguin / Giraffe Brand / Mitsuya box",
-    "Push Pin Warna": "Mixed colour push pins"
+    "Thumb Tacks S206": "Thumb tacks S206\nPenguin / Giraffe Brand / Mitsuya box"
    },
    "oen": {
-    "Thumb Tacks S206": "Thumb Tacks S206",
-    "Push Pin Warna": "Push Pin Warna"
+    "Thumb Tacks S206": "Thumb Tacks S206"
    },
    "oimg": {
     "Thumb Tacks S206": "b1644334d6fac019c932fb9f0f099329"
    },
-   "br": "Penguin, Astar"
+   "br": "Penguin"
   },
   "07-09": {
    "n": "Paper Clip",
@@ -3522,9 +3517,9 @@
     "Folio White Glue (putih) 230g",
     "Folio White Glue (putih) 1000g",
     "Chunbe 5505GE (jernih) 1000ml",
-    "Chunbe Latex LT112 (putih) 1000ml",
+    "Chunbe Latex LT1126 (putih) 1000ml",
     "Chunbe Handy Glue 2209SR 125ml",
-    "Chunbe Water Glue 5806 170ml",
+    "Chunbe Water Glue 5506 170ml",
     "ESI Clear Glue GC2040 40ml",
     "Elite Clear Glue ESG30 30ml",
     "Elite Roller Stationery Glue RSG50 50ml",
@@ -3544,7 +3539,9 @@
     "ESI Clear Glue GC2040 40ml": "9556030000677",
     "Elite Clear Glue ESG30 30ml": "9557109007191",
     "Elite Roller Stationery Glue RSG50 50ml": "9557109006101",
-    "Hippo Glue 50ml": "9556452000859"
+    "Hippo Glue 50ml": "9556452000859",
+    "Chunbe Latex LT1126 (putih) 1000ml": "9556456002231",
+    "Chunbe Water Glue 5506 170ml": "9556456002200"
    },
    "od": {
     "Folio Office Glue (jernih) 150g": "FCG150",
@@ -3554,11 +3551,11 @@
     "Folio White Glue (putih) 230g": "FWG230, untuk PVC, kertas, kayu, polistirena, papan",
     "Folio White Glue (putih) 1000g": "FWG1000, untuk PVC, kertas, kayu, polistirena, papan",
     "Chunbe 5505GE (jernih) 1000ml": "Gam serba guna untuk pejabat, kilang dan rumah",
-    "Chunbe Latex LT112 (putih) 1000ml": "Gam latex PVA serba guna, tidak mudah terbakar",
     "Chunbe Handy Glue 2209SR 125ml": "Mudah digunakan, tahan lama, lutsinar",
     "ESI Clear Glue GC2040 40ml": "Tidak mudah terbakar, tidak toksik, lutsinar",
     "Elite Roller Stationery Glue RSG50 50ml": "Gam roller Elite RSG50, 50ml, jernih\nKepala roller untuk sapuan rata, tidak bocor\nCepat kering, tidak toksik\nUntuk sekolah, pejabat dan kraf",
-    "Elite Clear Glue ESG30 30ml": "Gam cecair jernih Elite ESG30, 30ml\nMuncung tepat untuk kertas, kadbod dan bahan ringan\nBotol PET boleh dikitar semula"
+    "Elite Clear Glue ESG30 30ml": "Gam cecair jernih Elite ESG30, 30ml\nMuncung tepat untuk kertas, kadbod dan bahan ringan\nBotol PET boleh dikitar semula",
+    "Chunbe Latex LT1126 (putih) 1000ml": "Gam latex PVA serba guna, tidak mudah terbakar"
    },
    "oen": {
     "Folio Office Glue (jernih) 150g": "Folio Office Glue (jernih) 150g",
@@ -3568,13 +3565,13 @@
     "Folio White Glue (putih) 230g": "Folio White Glue (putih) 230g",
     "Folio White Glue (putih) 1000g": "Folio White Glue (putih) 1000g",
     "Chunbe 5505GE (jernih) 1000ml": "Chunbe 5505GE (jernih) 1000ml",
-    "Chunbe Latex LT112 (putih) 1000ml": "Chunbe Latex LT112 (putih) 1000ml",
     "Chunbe Handy Glue 2209SR 125ml": "Chunbe Handy Glue 2209SR 125ml",
-    "Chunbe Water Glue 5806 170ml": "Chunbe Water Glue 5806 170ml",
     "ESI Clear Glue GC2040 40ml": "ESI Clear Glue GC2040 40ml",
     "Elite Clear Glue ESG30 30ml": "Elite Clear Glue ESG30 30ml",
     "Elite Roller Stationery Glue RSG50 50ml": "Elite Roller Stationery Glue RSG50 50ml",
-    "Hippo Glue 50ml": "Hippo Glue 50ml"
+    "Hippo Glue 50ml": "Hippo Glue 50ml",
+    "Chunbe Latex LT1126 (putih) 1000ml": "Chunbe Latex LT112 (putih) 1000ml",
+    "Chunbe Water Glue 5506 170ml": "Chunbe Water Glue 5806 170ml"
    },
    "ode": {
     "Elite Clear Glue ESG30 30ml": "Elite ESG30 clear liquid glue, 30ml\nPrecise tip for paper, card and light materials\nRecyclable PET bottle",
@@ -3926,6 +3923,51 @@
    "o": [],
    "bc": "90305",
    "at": 1796726080160
+  },
+  "07-24": {
+   "n": "Push Pin",
+   "ne": "Push Pin",
+   "br": "Astar",
+   "l1": "Warna",
+   "o": [
+    "Merah",
+    "Oren",
+    "Kuning",
+    "Hijau Tua",
+    "Biru Muda",
+    "Biru Tua",
+    "Putih",
+    "Hitam",
+    "Coklat",
+    "Campuran"
+   ],
+   "oen": {
+    "Merah": "Red",
+    "Oren": "Orange",
+    "Kuning": "Yellow",
+    "Hijau Tua": "Dark Green",
+    "Biru Muda": "Light Blue",
+    "Biru Tua": "Dark Blue",
+    "Putih": "White",
+    "Hitam": "Black",
+    "Coklat": "Brown",
+    "Campuran": "Mixed"
+   },
+   "ob": {
+    "Merah": "9555078918395",
+    "Oren": "9555078918425",
+    "Kuning": "9555078918418",
+    "Hijau Tua": "9555078918371",
+    "Biru Muda": "9555078918364",
+    "Biru Tua": "9555078918357",
+    "Putih": "9555078918401",
+    "Hitam": "9555078902882",
+    "Coklat": "9555078918388",
+    "Campuran": "9555078902875"
+   },
+   "d": "Astar Push Pin MP6363, kepala bulat berwarna\n100 biji sebalang",
+   "de": "Astar Push Pin MP6363, round coloured heads\n100 pcs per tub",
+   "at": 1796727145375
   }
  },
  "newitems": {
@@ -4172,6 +4214,23 @@
    "o": [],
    "cat": "komputer",
    "at": 1796726080160
+  },
+  "07-24": {
+   "n": "Push Pin",
+   "o": [
+    "Merah",
+    "Oren",
+    "Kuning",
+    "Hijau Tua",
+    "Biru Muda",
+    "Biru Tua",
+    "Putih",
+    "Hitam",
+    "Coklat",
+    "Campuran"
+   ],
+   "cat": "pejabat",
+   "at": 1796727145375
   }
  },
  "layout": {
@@ -4272,6 +4331,7 @@
      "07-22",
      "07-23",
      "07-08",
+     "07-24",
      "07-09",
      "07-10",
      "07-11",
