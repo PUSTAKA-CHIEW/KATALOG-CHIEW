@@ -1137,28 +1137,28 @@
    "de": "Uses No.10 staples"
   },
   "07-02": {
-   "n": "White Board Duster",
+   "n": "Pemadam Papan Putih",
    "o": [
     "RX.T-29",
     "T-136",
     "T-189"
    ],
-   "at": 1796295871216,
-   "br": "Boho",
+   "at": 1796694609195,
    "ne": "Whiteboard Eraser",
-   "l1": "Model",
    "ob": {
     "RX.T-29": "RX.T-29",
     "T-136": "T-136",
     "T-189": "5144"
    },
-   "d": "Pemadam papan putih Boho dengan magnet",
-   "de": "Boho whiteboard eraser with magnet",
    "oen": {
     "RX.T-29": "RX.T-29",
     "T-136": "T-136",
     "T-189": "T-189"
-   }
+   },
+   "br": "Boho",
+   "d": "Pemadam papan putih Boho dengan magnet",
+   "de": "Boho whiteboard eraser with magnet",
+   "l1": "Model"
   },
   "05-01": {
    "n": "Marker",
