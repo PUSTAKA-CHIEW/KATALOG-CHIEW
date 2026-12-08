@@ -2969,12 +2969,12 @@
     "Warna": "9555299212203"
    },
    "od": {
-    "Putih": "Kijo School White Chalk CW400, 400g",
-    "Warna": "Kijo kapur warna 8799, campuran warna, 100 batang (405g)"
+    "Putih": "Kijo School White Chalk CW400G, 400g",
+    "Warna": "Kijo kapur warna CC8799, campuran warna, 100 batang (405g)"
    },
    "ode": {
-    "Putih": "Kijo School White Chalk CW400, 400g",
-    "Warna": "Kijo colour chalk 8799, mixed colours, 100 pcs (405g)"
+    "Putih": "Kijo School White Chalk CW400G, 400g",
+    "Warna": "Kijo colour chalk CC8799, mixed colours, 100 pcs (405g)"
    },
    "d": "Kapur sekolah Kijo, kurang habuk (dust free)\nDiperbuat daripada kalsium karbonat",
    "de": "Kijo school chalk, dust free\nMade of calcium carbonate",
@@ -3060,7 +3060,7 @@
     "Kangaro 700 (2 lubang)": "Penebuk dua lubang Kangaro 700\nSehingga 36 helai (64 gsm), diameter lubang 5.5 mm\nJarak lubang 80 mm\nBadan besi, ada guide bar dan dulang sisa boleh ditanggal",
     "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 helai",
     "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 helai",
-    "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, untuk membulatkan bucu kertas/kad"
+    "Kijo Corner Punch C-002": "Kijo Corner Punch PC8764 (C-002), bucu bulat R5, untuk membulatkan bucu kertas/kad\nPanjang 10 cm, lebar 8 cm"
    },
    "ode": {
     "Astar OHP-1101 (1 lubang)": "Astar one hole punch OHP-1101\nHole diameter 6.0 mm",
@@ -3071,7 +3071,7 @@
     "Kangaro 700 (2 lubang)": "Kangaro 700 two-hole punch\nUp to 36 sheets (64 gsm), 5.5 mm holes\n80 mm hole distance\nSteel body, guide bar, removable waste tray",
     "MAX DP-F2BN2 (2 lubang)": "MAX Paper Punch DP-F2BN2, B Type, 13 sheets",
     "MAX DP-F2GF (2 lubang)": "MAX Punch DP-F2GF, GF Type, 50 sheets",
-    "Kijo Corner Punch C-002": "Kijo Corner Punch 8764 C-002, rounds paper/card corners"
+    "Kijo Corner Punch C-002": "Kijo Corner Punch PC8764 (C-002), R5 round corner, rounds paper/card corners\n10 cm long, 8 cm wide"
    },
    "oen": {
     "Astar OHP-1101 (1 lubang)": "Astar OHP-1101 (1 lubang)",
@@ -3321,12 +3321,22 @@
     "No 1": "5e9c8bdc171b7955ea9cf9a47136a954",
     "No 4": "d9f4e8a1111da1028b6193ef804e2f5c",
     "No 6": "39e33d6396bc3e672bddf192fb54af1d"
+   },
+   "od": {
+    "No 1": "Tali kapas Kijo No. 1 (Cotton Twines / tali pos)",
+    "No 4": "Tali kapas Kijo No. 4 (Cotton Twines / tali pos)",
+    "No 6": "Tali kapas Kijo No. 6 (Cotton Twines / tali pos)"
+   },
+   "ode": {
+    "No 1": "Kijo Cotton Twines No. 1 (parcel string)",
+    "No 4": "Kijo Cotton Twines No. 4 (parcel string)",
+    "No 6": "Kijo Cotton Twines No. 6 (parcel string)"
    }
   },
   "07-15": {
    "n": "Bendera Malaysia",
    "o": [
-    "Kain",
+    "Kain 3×6",
     "2×4",
     "3×6",
     "2×8"
@@ -3334,27 +3344,27 @@
    "od": {
     "2×4": "2 kaki × 4 kaki (60 × 120 cm)",
     "3×6": "3 kaki × 6 kaki (90 × 180 cm)",
-    "2×8": "2 kaki × 8 kaki (60 × 240 cm)",
-    "Kain": "Bendera kain (cotton) Kijo FM36\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
+    "2×8": "2 kaki × 8 kaki (60 × 240 cm)\nBendera menegak, hujung bercabang",
+    "Kain 3×6": "Bendera kain (cotton) Kijo FM36\n3 kaki × 6 kaki (90 × 180 cm)\nBuatan Malaysia"
    },
    "ode": {
     "2×4": "2 ft × 4 ft (60 × 120 cm)",
     "3×6": "3 ft × 6 ft (90 × 180 cm)",
-    "2×8": "2 ft × 8 ft (60 × 240 cm)",
-    "Kain": "Kijo cotton flag FM36\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
+    "2×8": "2 ft × 8 ft (60 × 240 cm)\nVertical banner flag, swallow-tail end",
+    "Kain 3×6": "Kijo cotton flag FM36\n3 ft × 6 ft (90 × 180 cm)\nMade in Malaysia"
    },
    "ne": "Malaysian Flag",
    "ob": {
     "2×4": "9555409500305",
     "3×6": "9555409500299",
     "2×8": "9555409500398",
-    "Kain": "9555299213118"
+    "Kain 3×6": "9555299213118"
    },
    "oimg": {
-    "Kain": "958afe107ab4e0bf539c29d010c66b4d",
     "3×6": "f1be169421dd6f5216bf08b09f25074c",
     "2×4": "137d93fb116cc0b825621b28fd88d4dc",
-    "2×8": "0bde7ab301e27872af248058503af2b3"
+    "2×8": "0bde7ab301e27872af248058503af2b3",
+    "Kain 3×6": "958afe107ab4e0bf539c29d010c66b4d"
    }
   },
   "07-16": {
@@ -3463,12 +3473,12 @@
     "DL Coklat 100g": "6972854792070"
    },
    "od": {
-    "Kijo Coklat 180g": "Getah coklat Kijo RB200, 180g",
+    "Kijo Coklat 180g": "Getah coklat Kijo RB200, 180g, saiz 40mm",
     "DL Coklat 50g": "Getah coklat DL3201, 50g, getah asli",
     "DL Coklat 100g": "Getah coklat DL3202, 100g, getah asli"
    },
    "ode": {
-    "Kijo Coklat 180g": "Kijo brown rubber bands RB200, 180g",
+    "Kijo Coklat 180g": "Kijo brown rubber band RB200, 180g, 40mm",
     "DL Coklat 50g": "DL brown rubber bands DL3201, 50g, natural rubber",
     "DL Coklat 100g": "DL brown rubber bands DL3202, 100g, natural rubber"
    },
@@ -3634,7 +3644,15 @@
    "gal": [
     "a382199852682f93e6271d85feeb86b4"
    ],
-   "br": "Astar, Kijo"
+   "br": "Astar, Kijo",
+   "od": {
+    "Astar PF509 (warna, 50 set)": "Astar PF509, warna, 50 set",
+    "Kijo PP8421 (6 pcs)": "Kijo Paper Fastener 8421, 6 pcs sepek, enam warna pastel"
+   },
+   "ode": {
+    "Astar PF509 (warna, 50 set)": "Astar PF509, coloured, 50 sets",
+    "Kijo PP8421 (6 pcs)": "Kijo Paper Fastener 8421, 6 pcs per pack, six pastel colours"
+   }
   },
   "08-12": {
    "n": "Tali Hijau",
