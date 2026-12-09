@@ -1775,31 +1775,74 @@
    "ne": "Sellotape",
    "br": "Loytape, ESI",
    "o": [
-    "12mm",
-    "18mm",
-    "24mm"
+    "Loytape 12mm",
+    "Loytape 18mm",
+    "Loytape 24mm",
+    "ESI 12mm",
+    "ESI 18mm",
+    "ESI 24mm"
    ],
-   "l1": "Lebar",
+   "l1": "Jenama & Lebar",
    "o2": [
+    "15m",
     "40m",
-    "15m"
+    "40 ela"
    ],
    "l2": "Panjang",
    "o2en": {
+    "15m": "15m",
     "40m": "40m",
-    "15m": "15m"
+    "40 ela": "40 yards"
    },
    "oc": {
-    "12mm|40m": "9556104025766",
-    "12mm|15m": "9556104035093",
-    "18mm|40m": "9556104025797",
-    "18mm|15m": "9556104035109",
-    "24mm|40m": "9556104025827",
-    "24mm|15m": "9556104035116"
+    "Loytape 12mm|40m": "9556104025766",
+    "Loytape 12mm|15m": "9556104035093",
+    "Loytape 18mm|40m": "9556104025797",
+    "Loytape 18mm|15m": "9556104035109",
+    "Loytape 24mm|40m": "9556104025827",
+    "Loytape 24mm|15m": "9556104035116",
+    "ESI 12mm|15m": "9556030115128",
+    "ESI 18mm|15m": "9556030115180",
+    "ESI 24mm|15m": "9556030115241",
+    "ESI 12mm|40 ela": "9556030135126"
    },
-   "d": "Pita selulosa Loytape, jernih dan mudah dikoyak dengan tangan\nFilem selulosa daripada pulpa kayu, gam getah yang melekat pada kebanyakan permukaan\nSesuai untuk balut hadiah, tutup beg plastik, kotak kecil dan kerja pejabat harian",
-   "de": "Loytape cellulose tape, clear and easy to tear by hand\nCellulose film made from wood pulp with a rubber adhesive that sticks to most surfaces\nFor gift wrapping, sealing plastic bags, small boxes and everyday office use",
-   "at": 1796000000000
+   "d": "Pita pelekat jernih, mudah dikoyak dengan tangan\nSesuai untuk balut hadiah, tutup beg plastik, kotak kecil dan kerja pejabat harian",
+   "de": "Clear adhesive tape, easy to tear by hand\nFor gift wrapping, sealing plastic bags, small boxes and everyday office use",
+   "at": 1796000000000,
+   "oen": {
+    "Loytape 12mm": "Loytape 12mm",
+    "Loytape 18mm": "Loytape 18mm",
+    "Loytape 24mm": "Loytape 24mm",
+    "ESI 12mm": "ESI 12mm",
+    "ESI 18mm": "ESI 18mm",
+    "ESI 24mm": "ESI 24mm"
+   },
+   "ox": [
+    "Loytape 12mm|40 ela",
+    "Loytape 18mm|40 ela",
+    "Loytape 24mm|40 ela",
+    "ESI 12mm|40m",
+    "ESI 18mm|40m",
+    "ESI 18mm|40 ela",
+    "ESI 24mm|40m",
+    "ESI 24mm|40 ela"
+   ],
+   "od": {
+    "Loytape 12mm": "Pita selulosa Loytape, boleh terbiodegradasi, mudah dikoyak dengan tangan",
+    "Loytape 18mm": "Pita selulosa Loytape, boleh terbiodegradasi, mudah dikoyak dengan tangan",
+    "Loytape 24mm": "Pita selulosa Loytape, boleh terbiodegradasi, mudah dikoyak dengan tangan",
+    "ESI 12mm": "ESI Stationery Tape, pita pelekat jernih",
+    "ESI 18mm": "ESI Stationery Tape, pita pelekat jernih",
+    "ESI 24mm": "ESI Stationery Tape, pita pelekat jernih"
+   },
+   "ode": {
+    "Loytape 12mm": "Loytape cellulose tape, biodegradable, easy to tear by hand",
+    "Loytape 18mm": "Loytape cellulose tape, biodegradable, easy to tear by hand",
+    "Loytape 24mm": "Loytape cellulose tape, biodegradable, easy to tear by hand",
+    "ESI 12mm": "ESI Stationery Tape, clear adhesive tape",
+    "ESI 18mm": "ESI Stationery Tape, clear adhesive tape",
+    "ESI 24mm": "ESI Stationery Tape, clear adhesive tape"
+   }
   },
   "10-02": {
    "n": "Double Side Tape",
