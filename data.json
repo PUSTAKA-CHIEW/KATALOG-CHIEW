@@ -4026,12 +4026,12 @@
     "Diterima": "9556283005801"
    },
    "od": {
-    "Keluar": "Buku Surat-Surat Keluar, Aero B133",
-    "Diterima": "Buku Rekod Surat-Surat Yang Diterima, Aero B580"
+    "Keluar": "Buku Surat-Surat Keluar, Aero B133\n2 × 50 keping",
+    "Diterima": "Buku Rekod Surat-Surat Yang Diterima, Aero B580\n200 muka surat"
    },
    "ode": {
-    "Keluar": "Outgoing Letters Book, Aero B133",
-    "Diterima": "Received Letters Record Book, Aero B580"
+    "Keluar": "Outgoing Letters Book, Aero B133\n2 × 50 sheets",
+    "Diterima": "Received Letters Record Book, Aero B580\n200 pages"
    },
    "at": 1796784681028
   },
@@ -4057,7 +4057,15 @@
     "B222-100": "9556283000400",
     "B222-200": "9556283000417"
    },
-   "at": 1796784681028
+   "at": 1796784681028,
+   "od": {
+    "B222-100": "Aero B222-100, 200 muka surat",
+    "B222-200": "Aero B222-200, 400 muka surat"
+   },
+   "ode": {
+    "B222-100": "Aero B222-100, 200 pages",
+    "B222-200": "Aero B222-200, 400 pages"
+   }
   },
   "08-38": {
    "n": "Buku Pelawat",
@@ -4101,8 +4109,8 @@
    "ne": "Stock Book",
    "br": "Aero",
    "bc": "9556283000479",
-   "d": "Aero B2-100",
-   "de": "Aero B2-100",
+   "d": "Aero B2-100, 200 muka surat",
+   "de": "Aero B2-100, 200 pages",
    "at": 1796784681028
   },
   "08-41": {
@@ -4119,8 +4127,8 @@
    "ne": "Resource Centre Book Register",
    "br": "Aero",
    "bc": "9556283002886",
-   "d": "Aero B288",
-   "de": "Aero B288",
+   "d": "Daftar Buku-Buku Pusat Sumber Sekolah, Aero B288",
+   "de": "School Resource Centre Book Register, Aero B288",
    "at": 1796784681028
   },
   "10-08": {
@@ -4140,6 +4148,63 @@
    "at": 1796784681028,
    "d": "Kad Tarikh Dipulangkan (Date Due) untuk buku perpustakaan\n200 keping sebungkus",
    "de": "Date Due card for library books\n200 pieces per pack"
+  },
+  "08-29": {
+   "n": "Despatch Book",
+   "br": "Uni, Aero",
+   "l1": "Jenama",
+   "o": [
+    "Uni SDP-106",
+    "Aero B2212"
+   ],
+   "oen": {
+    "Uni SDP-106": "Uni SDP-106",
+    "Aero B2212": "Aero B2212"
+   },
+   "ob": {
+    "Uni SDP-106": "9557950612001",
+    "Aero B2212": "9556283001056"
+   },
+   "od": {
+    "Uni SDP-106": "Uni Despatch Book SDP-106, 6\" × 8\", 200 muka surat",
+    "Aero B2212": "Aero Despatch Book B2212, kulit biru"
+   },
+   "ode": {
+    "Uni SDP-106": "Uni Despatch Book SDP-106, 6\" × 8\", 200 pages",
+    "Aero B2212": "Aero Despatch Book B2212, blue cover"
+   },
+   "at": 1796790200484
+  },
+  "08-28": {
+   "n": "Buku Kedatangan Murid",
+   "ne": "Student Attendance Book",
+   "br": "Uni",
+   "bc": "9557950617044",
+   "d": "Uni Jadual Kedatangan S704, kulit biru\n40 muka surat (12 bulan)",
+   "de": "Uni Attendance Register S704, blue cover\n40 pages (12 months)",
+   "at": 1796790200484
+  },
+  "08-43": {
+   "n": "Wages Book",
+   "br": "Uni",
+   "bc": "9557950610021",
+   "d": "Uni Wages Book S-WB 1002, 100 muka surat",
+   "de": "Uni Wages Book S-WB 1002, 100 pages",
+   "at": 1796790200484
+  },
+  "08-44": {
+   "n": "Cheque Record Book",
+   "br": "Uni",
+   "bc": "9557950001034",
+   "d": "Uni Cheque Record Book SCRB103, 200 muka surat",
+   "de": "Uni Cheque Record Book SCRB103, 200 pages",
+   "at": 1796790200484
+  },
+  "08-45": {
+   "n": "Buku Kemasukan Sekolah",
+   "ne": "School Admission Book",
+   "br": "Aero",
+   "at": 1796790200484
   }
  },
  "newitems": {
@@ -4461,6 +4526,24 @@
    "o": [],
    "cat": "buku",
    "at": 1796784681028
+  },
+  "08-43": {
+   "n": "Wages Book",
+   "o": [],
+   "cat": "buku",
+   "at": 1796790200484
+  },
+  "08-44": {
+   "n": "Cheque Record Book",
+   "o": [],
+   "cat": "buku",
+   "at": 1796790200484
+  },
+  "08-45": {
+   "n": "Buku Kemasukan Sekolah",
+   "o": [],
+   "cat": "buku",
+   "at": 1796790200484
   }
  },
  "layout": {
@@ -4654,7 +4737,10 @@
      "08-39",
      "08-40",
      "08-41",
-     "08-42"
+     "08-42",
+     "08-43",
+     "08-44",
+     "08-45"
     ]
    },
    "names": {},
