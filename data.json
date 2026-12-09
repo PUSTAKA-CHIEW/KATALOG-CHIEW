@@ -2397,14 +2397,25 @@
    "at": 1796203803586,
    "br": "ABBA",
    "ob": {
-    "2 inci": "9557225101476"
+    "2 inci": "9557225101476",
+    "3 inci": "9557225100066"
    },
    "od": {
-    "2 inci": "ABBA 406 Silver, 2 inci"
+    "2 inci": "ABBA 406 Silver, 2 inci",
+    "3 inci": "ABBA 404 Silver, 3 inci"
    },
    "ode": {
-    "2 inci": "ABBA 406 Silver, 2 inch"
-   }
+    "2 inci": "ABBA 406 Silver, 2 inch",
+    "3 inci": "ABBA 404 Silver, 3 inch"
+   },
+   "oen": {
+    "2 inci": "2 inch",
+    "3 inci": "3 inch"
+   },
+   "ne": "Black Lever Arch File",
+   "l1": "Saiz",
+   "d": "Fail lever arch untuk kertas A4/F4, mekanisme Extra Strong, kulit kalis air\n1 kotak = 24 pcs",
+   "de": "Lever arch file for A4/F4 paper, Extra Strong mechanism, water resistant cover\n1 box = 24 pcs"
   },
   "09-03": {
    "br": "LION",
@@ -2626,7 +2637,10 @@
     "Hitam": "949682bb968be442d9744f532ca45f4f"
    },
    "bc": "12675",
-   "at": 1796270269633
+   "at": 1796270269633,
+   "d": "Fail cincin 2D kecil (VCD cover), kapasiti 40 mm",
+   "de": "Small 2D ring file (VCD cover), 40 mm capacity",
+   "br": "EASTERN FILE"
   },
   "08-05": {
    "n": "Correction Pen",
