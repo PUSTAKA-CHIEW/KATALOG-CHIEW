@@ -1773,7 +1773,7 @@
   "10-01": {
    "n": "Selotape",
    "ne": "Sellotape",
-   "br": "Loytape",
+   "br": "Loytape, ESI",
    "o": [
     "12mm",
     "18mm",
@@ -1808,39 +1808,33 @@
     "ESI 12mm × 10y",
     "ESI 18mm × 10y",
     "ESI 24mm × 10y",
-    "YK 6mm × 8m",
-    "YK 36mm × 8m",
-    "YK 48mm × 8m",
-    "Okada 48mm"
+    "Oriental 36mm × 8m",
+    "Oriental 48mm × 8m"
    ],
    "oen": {
     "ESI 12mm × 10y": "ESI 12mm × 10y",
     "ESI 18mm × 10y": "ESI 18mm × 10y",
     "ESI 24mm × 10y": "ESI 24mm × 10y",
-    "YK 6mm × 8m": "YK 6mm × 8m",
-    "YK 36mm × 8m": "YK 36mm × 8m",
-    "YK 48mm × 8m": "YK 48mm × 8m",
-    "Okada 48mm": "Okada 48mm"
+    "Oriental 36mm × 8m": "Oriental 36mm × 8m",
+    "Oriental 48mm × 8m": "Oriental 48mm × 8m"
    },
    "ob": {
     "ESI 12mm × 10y": "9556030110123",
     "ESI 18mm × 10y": "9556030110185",
     "ESI 24mm × 10y": "9556030110246",
-    "YK 6mm × 8m": "9504",
-    "YK 36mm × 8m": "DST-36M8",
-    "YK 48mm × 8m": "DST-48M8",
-    "Okada 48mm": "91115"
+    "Oriental 36mm × 8m": "DST-36M8",
+    "Oriental 48mm × 8m": "DST-48M8"
    },
    "l1": "Jenama & Saiz",
    "d": "Pita dua muka jenis tisu, gam pada kedua-dua belah\nKoyak kertas pelapik putih, kemudian tampal\nSesuai untuk lekat kertas, poster, kad dan kerja kraf",
    "de": "Double-sided tissue tape with adhesive on both sides\nPeel off the white liner, then stick\nFor paper, posters, cards and craft work",
    "at": 1796000000000,
-   "br": "ESI, YK, Okada"
+   "br": "ESI, Oriental Tape"
   },
   "10-03": {
    "n": "Masking Tape",
    "ne": "Masking Tape",
-   "br": "YK Visko",
+   "br": "Oriental Tape",
    "o": [
     "12mm × 18y",
     "18mm × 18y",
@@ -3589,44 +3583,29 @@
    "o": [
     "Astar TD187",
     "Astar TD188",
-    "Astar TD189",
-    "Sanko Star SKS-113",
-    "Prosun PS8050 (besi, pita kotak)",
-    "Prosun PS8051 (plastik, pita kotak)"
+    "Astar TD189"
    ],
    "at": 1796295871216,
    "l1": "Model",
    "ob": {
     "Astar TD187": "9555078929643",
     "Astar TD188": "9555078929650",
-    "Astar TD189": "9555078929667",
-    "Sanko Star SKS-113": "9555026308889",
-    "Prosun PS8050 (besi, pita kotak)": "6971274770019",
-    "Prosun PS8051 (plastik, pita kotak)": "6971274770057"
+    "Astar TD189": "9555078929667"
    },
    "od": {
     "Astar TD187": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (4 warna)",
     "Astar TD188": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (3 warna)",
-    "Astar TD189": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (3 warna)",
-    "Sanko Star SKS-113": "Heavy weight, tapak getah tidak licin, pisau boleh diganti",
-    "Prosun PS8050 (besi, pita kotak)": "Pemotong pita kotak besi, untuk pita sehingga 2\" lebar, teras 3\"",
-    "Prosun PS8051 (plastik, pita kotak)": "Pemotong pita kotak plastik, untuk pita sehingga 2\" lebar, teras 3\""
+    "Astar TD189": "Untuk pita lebar kurang 0.98 in, teras 1.02 / 2.99 in\nWarna rawak (3 warna)"
    },
    "ode": {
     "Astar TD187": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (4 colours)",
     "Astar TD188": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (3 colours)",
-    "Astar TD189": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (3 colours)",
-    "Sanko Star SKS-113": "Heavy weight, non-slip rubber base, replaceable blade",
-    "Prosun PS8050 (besi, pita kotak)": "Metal packing tape dispenser, for tape up to 2\" wide, 3\" core",
-    "Prosun PS8051 (plastik, pita kotak)": "Plastic packing tape dispenser, for tape up to 2\" wide, 3\" core"
+    "Astar TD189": "For tape under 0.98 in wide, 1.02 / 2.99 in core\nRandom colour (3 colours)"
    },
    "oen": {
     "Astar TD187": "Astar TD187",
     "Astar TD188": "Astar TD188",
-    "Astar TD189": "Astar TD189",
-    "Sanko Star SKS-113": "Sanko Star SKS-113",
-    "Prosun PS8050 (besi, pita kotak)": "Prosun PS8050 (besi, pita kotak)",
-    "Prosun PS8051 (plastik, pita kotak)": "Prosun PS8051 (plastik, pita kotak)"
+    "Astar TD189": "Astar TD189"
    },
    "oimg": {
     "Astar TD187": "9a626f979e745ef9fb1d58a09451360a",
@@ -3638,7 +3617,7 @@
     "a236b8cc962a93868d964044bbed51d1",
     "ddd54613ddf8ae2db947bacbd1b30cab"
    ],
-   "br": "Astar, Sanko, Prosun"
+   "br": "Astar"
   },
   "08-11": {
    "n": "Paper Fastener",
