@@ -4008,6 +4008,139 @@
    "d": "Astar Push Pin MP6363, kepala bulat berwarna\n100 biji sebalang",
    "de": "Astar Push Pin MP6363, round coloured heads\n100 pcs per tub",
    "at": 1796727145375
+  },
+  "08-35": {
+   "n": "Buku Surat",
+   "ne": "Letter Record Book",
+   "br": "Aero",
+   "l1": "Jenis",
+   "o": [
+    "Keluar",
+    "Diterima"
+   ],
+   "oen": {
+    "Keluar": "Outgoing",
+    "Diterima": "Received"
+   },
+   "ob": {
+    "Keluar": "9556283001339",
+    "Diterima": "9556283005801"
+   },
+   "od": {
+    "Keluar": "Buku Surat-Surat Keluar, Aero B133",
+    "Diterima": "Buku Rekod Surat-Surat Yang Diterima, Aero B580"
+   },
+   "ode": {
+    "Keluar": "Outgoing Letters Book, Aero B133",
+    "Diterima": "Received Letters Record Book, Aero B580"
+   },
+   "at": 1796784681028
+  },
+  "08-36": {
+   "n": "Buku Daftar Stok Buku Cek",
+   "ne": "Cheque Book Stock Register",
+   "at": 1796784681028
+  },
+  "08-37": {
+   "n": "Buku Kedatangan Guru",
+   "ne": "Teacher Attendance Book",
+   "br": "Aero",
+   "l1": "Model",
+   "o": [
+    "B222-100",
+    "B222-200"
+   ],
+   "oen": {
+    "B222-100": "B222-100",
+    "B222-200": "B222-200"
+   },
+   "ob": {
+    "B222-100": "9556283000400",
+    "B222-200": "9556283000417"
+   },
+   "at": 1796784681028
+  },
+  "08-38": {
+   "n": "Buku Pelawat",
+   "ne": "Visitor Book",
+   "at": 1796784681028
+  },
+  "08-39": {
+   "n": "Buku Daftar Pekerja",
+   "ne": "Employee Register Book",
+   "br": "Aero",
+   "l1": "Tebal",
+   "o": [
+    "20 Folio",
+    "30 Folio",
+    "40 Folio"
+   ],
+   "oen": {
+    "20 Folio": "20 Folio",
+    "30 Folio": "30 Folio",
+    "40 Folio": "40 Folio"
+   },
+   "ob": {
+    "20 Folio": "9556283000141",
+    "30 Folio": "9556283060039",
+    "40 Folio": "9556283060046"
+   },
+   "od": {
+    "20 Folio": "Aero B600-20",
+    "30 Folio": "Aero B600-30",
+    "40 Folio": "Aero B600-40"
+   },
+   "ode": {
+    "20 Folio": "Aero B600-20",
+    "30 Folio": "Aero B600-30",
+    "40 Folio": "Aero B600-40"
+   },
+   "at": 1796784681028
+  },
+  "08-40": {
+   "n": "Buku Stok",
+   "ne": "Stock Book",
+   "br": "Aero",
+   "bc": "9556283000479",
+   "d": "Aero B2-100",
+   "de": "Aero B2-100",
+   "at": 1796784681028
+  },
+  "08-41": {
+   "n": "Buku Skim Pinjaman Buku Teks",
+   "ne": "Textbook Loan Scheme Book",
+   "br": "Aero",
+   "bc": "9556283000431",
+   "d": "Aero B4, 100 muka surat",
+   "de": "Aero B4, 100 pages",
+   "at": 1796784681028
+  },
+  "08-42": {
+   "n": "Daftar Buku Pusat Sumber",
+   "ne": "Resource Centre Book Register",
+   "br": "Aero",
+   "bc": "9556283002886",
+   "d": "Aero B288",
+   "de": "Aero B288",
+   "at": 1796784681028
+  },
+  "10-08": {
+   "n": "Kad Pinjaman",
+   "ne": "Library Loan Card",
+   "bc": "10691",
+   "o": [],
+   "at": 1796784681028,
+   "d": "Kad pinjaman buku perpustakaan\nRuangan: Nama Pengarang, Judul, Tarikh Pulangan, Nama Peminjam, Darjah / Tingkatan\n100 keping sebungkus",
+   "de": "Library book loan card\nFields: Author, Title, Return Date, Borrower Name, Class / Form\n100 pieces per pack"
+  },
+  "10-09": {
+   "n": "Kad Pulangan",
+   "ne": "Library Return Card",
+   "bc": "10690",
+   "o": [],
+   "at": 1796784681028,
+   "d": "Kad Tarikh Dipulangkan (Date Due) untuk buku perpustakaan\n200 keping sebungkus",
+   "de": "Date Due card for library books\n200 pieces per pack"
   }
  },
  "newitems": {
@@ -4271,6 +4404,64 @@
    ],
    "cat": "pejabat",
    "at": 1796727145375
+  },
+  "08-35": {
+   "n": "Buku Surat",
+   "o": [
+    "Keluar",
+    "Diterima"
+   ],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-36": {
+   "n": "Buku Daftar Stok Buku Cek",
+   "o": [],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-37": {
+   "n": "Buku Kedatangan Guru",
+   "o": [
+    "B222-100",
+    "B222-200"
+   ],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-38": {
+   "n": "Buku Pelawat",
+   "o": [],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-39": {
+   "n": "Buku Daftar Pekerja",
+   "o": [
+    "20 Folio",
+    "30 Folio",
+    "40 Folio"
+   ],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-40": {
+   "n": "Buku Stok",
+   "o": [],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-41": {
+   "n": "Buku Skim Pinjaman Buku Teks",
+   "o": [],
+   "cat": "buku",
+   "at": 1796784681028
+  },
+  "08-42": {
+   "n": "Daftar Buku Pusat Sumber",
+   "o": [],
+   "cat": "buku",
+   "at": 1796784681028
   }
  },
  "layout": {
@@ -4449,10 +4640,10 @@
      "08-02",
      "08-03",
      "08-04",
-     "08-22",
-     "08-23",
-     "08-24",
-     "08-25",
+     "08-35",
+     "08-36",
+     "08-37",
+     "08-38",
      "08-26",
      "08-27",
      "08-28",
@@ -4460,7 +4651,11 @@
      "08-30",
      "08-31",
      "08-32",
-     "08-33"
+     "08-33",
+     "08-39",
+     "08-40",
+     "08-41",
+     "08-42"
     ]
    },
    "names": {},

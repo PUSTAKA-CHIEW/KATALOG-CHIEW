@@ -1098,7 +1098,7 @@ app.addEventListener('click',async e=>{
   delete busy[code];refresh();
 });
 let layoutMsg='';
-function nextCode(c){let m=0;for(const k in BYCODE){if(k.startsWith(c.no+'-')){const n=parseInt(k.slice(3),10);if(n>m)m=n;}}return c.no+'-'+String(m+1).padStart(2,'0');}
+function nextCode(c){const u=new Set(Object.keys(BYCODE).concat(Object.keys(BASE_CAT)));try{Object.keys(liveItems||{}).forEach(k=>u.add(k));}catch(e){}try{(liveNew||NEW_BAKED).forEach(x=>u.add(x.k));}catch(e){}let m=0;u.forEach(k=>{if(k.startsWith(c.no+'-')){const n=parseInt(k.slice(3),10);if(n>m)m=n;}});return c.no+'-'+String(m+1).padStart(2,'0');}
 app.addEventListener('click',async e=>{
   if(!(editMode&&assetsApi&&dbApi))return;
   const an=e.target.closest('[data-addnew]');
