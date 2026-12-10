@@ -294,6 +294,10 @@
   "08-28": {
    "asset": "ce28915f3b7bfbb62f25b4b7ad121657",
    "at": 1796890481195
+  },
+  "08-12": {
+   "asset": "6a622efe451f69b52f0fa875ab20ca0a",
+   "at": 1796893972814
   }
  },
  "items": {
@@ -3748,9 +3752,15 @@
     "8T": "55232",
     "10T": "TALIHIJAU10T"
    },
-   "d": "Balliner Treasury Tags OKK555, lebih kurang 100 utas sekotak",
-   "de": "Balliner treasury tags OKK555, approx. 100 pcs per box",
-   "at": 1796295871216
+   "d": "Balliner Tali Hijau (Treasury Tags) OKK555\nTali hijau dengan hujung besi di kedua-dua belah, untuk mengikat kertas atau dokumen yang telah ditebuk lubang\nLebih kurang 100 utas sekotak",
+   "de": "Balliner Green Treasury Tags OKK555\nGreen cord with metal ends on both sides, for fastening hole-punched papers and documents\nApprox. 100 pcs per box",
+   "at": 1796295871216,
+   "oimg": {
+    "6T": "ba0be79e83434cdc559b02888039e81c",
+    "7T": "59a352a86a0d6c2eb77f33d8d4796150",
+    "8T": "f866fdbdf8f06b828d7b7fc45de4ef69",
+    "10T": "bb81eeb1867640c0b6c062d3cb02f61b"
+   }
   },
   "04-03": {
    "n": "CD / DVD",
