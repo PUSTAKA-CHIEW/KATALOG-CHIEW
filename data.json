@@ -298,6 +298,10 @@
   "08-12": {
    "asset": "6a622efe451f69b52f0fa875ab20ca0a",
    "at": 1796893972814
+  },
+  "07-02": {
+   "asset": "c9797324e4a8ffab13d109b2c2c8b3e1",
+   "at": 1796896358990
   }
  },
  "items": {
@@ -1210,7 +1214,22 @@
    "br": "Boho",
    "d": "Pemadam papan putih Boho dengan magnet",
    "de": "Boho whiteboard eraser with magnet",
-   "l1": "Model"
+   "l1": "Model",
+   "oimg": {
+    "T-136": "c9797324e4a8ffab13d109b2c2c8b3e1",
+    "RX.T-29": "0aa6c1dec0eb023e5c887ab67ca29933",
+    "T-189": "19c9a97d4349a4615d5bbe06ea702393"
+   },
+   "od": {
+    "RX.T-29": "Boho RX.T-29, ada magnet\nWarna: hijau, biru, merah",
+    "T-136": "Boho T-136, ada magnet\nWarna: biru, kuning, merah",
+    "T-189": "Boho T-189 (saiz besar), ada magnet\nWarna: merah jambu, biru"
+   },
+   "ode": {
+    "RX.T-29": "Boho RX.T-29, with magnet\nColours: green, blue, red",
+    "T-136": "Boho T-136, with magnet\nColours: blue, yellow, red",
+    "T-189": "Boho T-189 (large), with magnet\nColours: pink, blue"
+   }
   },
   "05-01": {
    "n": "Marker",
