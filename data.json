@@ -274,6 +274,22 @@
   "07-24": {
    "asset": "439e98e0b821d1ceae2c805db929bfee",
    "at": 1796806384903
+  },
+  "08-44": {
+   "asset": "28d5b5ee34babb17ae58bf7ffdc58eb9",
+   "at": 1796888256141
+  },
+  "08-29": {
+   "asset": "3ee9bed0684f4ed55ba462627d0efb86",
+   "at": 1796888256141
+  },
+  "10-08": {
+   "asset": "c02b9a89341afc741cfc3c4af8073559",
+   "at": 1796888256141
+  },
+  "10-09": {
+   "asset": "442d4b12e28047994f140c9240ffe3db",
+   "at": 1796888256141
   }
  },
  "items": {
@@ -4177,8 +4193,9 @@
    "bc": "10691",
    "o": [],
    "at": 1796784681028,
-   "d": "Kad pinjaman buku perpustakaan\nRuangan: Nama Pengarang, Judul, Tarikh Pulangan, Nama Peminjam, Darjah / Tingkatan\n100 keping sebungkus",
-   "de": "Library book loan card\nFields: Author, Title, Return Date, Borrower Name, Class / Form\n100 pieces per pack"
+   "d": "Kad pinjaman buku perpustakaan Uni CAP-100, saiz 3\" × 5\"\nRuangan: Nama Pengarang, Judul, Tarikh Pulangan, Nama Peminjam, Darjah / Tingkatan\n100 keping sebungkus",
+   "de": "Uni CAP-100 library book loan card, 3\" × 5\"\nFields: Author, Title, Return Date, Borrower Name, Class / Form\n100 pieces per pack",
+   "br": "Uni"
   },
   "10-09": {
    "n": "Kad Pulangan",
@@ -4186,8 +4203,9 @@
    "bc": "10690",
    "o": [],
    "at": 1796784681028,
-   "d": "Kad Tarikh Dipulangkan (Date Due) untuk buku perpustakaan\n200 keping sebungkus",
-   "de": "Date Due card for library books\n200 pieces per pack"
+   "d": "Kad Tarikh Dipulangkan (Date Due) untuk buku perpustakaan, Uni CAP-200, saiz 3\" × 5\"\n200 keping sebungkus",
+   "de": "Date Due card for library books, Uni CAP-200, 3\" × 5\"\n200 pieces per pack",
+   "br": "Uni"
   },
   "08-29": {
    "n": "Despatch Book",
@@ -4213,7 +4231,10 @@
     "Uni SDP-106": "Uni Despatch Book SDP-106, 6\" × 8\", 200 pages",
     "Aero B2212": "Aero Despatch Book B2212, blue cover"
    },
-   "at": 1796790200484
+   "at": 1796790200484,
+   "oimg": {
+    "Uni SDP-106": "3ee9bed0684f4ed55ba462627d0efb86"
+   }
   },
   "08-28": {
    "n": "Buku Kedatangan Murid",
