@@ -3760,7 +3760,20 @@
     "7T": "59a352a86a0d6c2eb77f33d8d4796150",
     "8T": "f866fdbdf8f06b828d7b7fc45de4ef69",
     "10T": "bb81eeb1867640c0b6c062d3cb02f61b"
-   }
+   },
+   "od": {
+    "6T": "Saiz 6 (nombor pada kotak), lebih kurang 100 utas",
+    "7T": "Saiz 7 (nombor pada kotak), lebih kurang 100 utas",
+    "8T": "Saiz 8 (nombor pada kotak), lebih kurang 100 utas",
+    "10T": "Saiz 10 (nombor pada kotak), lebih kurang 100 utas"
+   },
+   "ode": {
+    "6T": "Size 6 (number on the box), approx. 100 pcs",
+    "7T": "Size 7 (number on the box), approx. 100 pcs",
+    "8T": "Size 8 (number on the box), approx. 100 pcs",
+    "10T": "Size 10 (number on the box), approx. 100 pcs"
+   },
+   "l1": "Saiz"
   },
   "04-03": {
    "n": "CD / DVD",
