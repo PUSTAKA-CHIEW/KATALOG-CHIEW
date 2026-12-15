@@ -4004,7 +4004,14 @@
     "60mm|Hijau",
     "72mm|Kuning",
     "72mm|Hijau"
-   ]
+   ],
+   "oimg": {
+    "24mm|Merah": "19dcafb5023dcc9fe7c3b5626c929386",
+    "24mm|Kuning": "10342aeebec8f066086bd6c1acc3a166",
+    "24mm|Biru": "a9b97b29b3b549271f1fbc65c5bde2ff",
+    "24mm|Hitam": "1143f1fb2117a04f5e177d1c058af536",
+    "24mm|Hijau": "433b7bd54a4a7d80c767a4167a6087c7"
+   }
   },
   "07-22": {
    "n": "Hole Punch 1 Lubang",
