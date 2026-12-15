@@ -3930,12 +3930,16 @@
    "o": [
     "24mm",
     "36mm",
-    "48mm"
+    "48mm",
+    "60mm",
+    "72mm"
    ],
    "oen": {
     "24mm": "24mm",
     "36mm": "36mm",
-    "48mm": "48mm"
+    "48mm": "48mm",
+    "60mm": "60mm",
+    "72mm": "72mm"
    },
    "o2": [
     "Hitam",
@@ -3966,21 +3970,37 @@
     "48mm|Biru": "9551001130223",
     "48mm|Kuning": "9551001130278",
     "48mm|Merah": "9551001130322",
-    "48mm|Hijau": "9551001130377"
+    "48mm|Hijau": "9551001130377",
+    "60mm|Hitam": "9551001130186",
+    "72mm|Hitam": "9551001130193",
+    "72mm|Merah": "18647",
+    "72mm|Biru": "18647"
    },
    "od": {
     "24mm": "Pita kain (cloth tape) lebar 24mm, panjang 6 ela setiap gulung",
     "36mm": "Pita kain (cloth tape) lebar 36mm, panjang 6 ela setiap gulung",
-    "48mm": "Pita kain (cloth tape) lebar 48mm, panjang 7 ela setiap gulung"
+    "48mm": "Pita kain (cloth tape) lebar 48mm, panjang 7 ela setiap gulung",
+    "60mm": "Pita kain (cloth tape) lebar 60mm, panjang 7 ela setiap gulung",
+    "72mm": "Pita kain (cloth tape) lebar 72mm, panjang 7 ela setiap gulung"
    },
    "ode": {
     "24mm": "Cloth binding tape 24mm wide, 6 yards per roll",
     "36mm": "Cloth binding tape 36mm wide, 6 yards per roll",
-    "48mm": "Cloth binding tape 48mm wide, 7 yards per roll"
+    "48mm": "Cloth binding tape 48mm wide, 7 yards per roll",
+    "60mm": "Cloth binding tape 60mm wide, 7 yards per roll",
+    "72mm": "Cloth binding tape 72mm wide, 7 yards per roll"
    },
    "d": "Pita kain (cloth tape), kuat dan tahan lama, boleh dikoyak dengan tangan\nSesuai untuk jilid tulang buku, baiki fail dan bungkusan",
    "de": "Cloth binding tape, strong and durable, tears by hand\nFor binding book spines, repairing files and packing",
-   "at": 1796726080160
+   "at": 1796726080160,
+   "ox": [
+    "60mm|Biru",
+    "60mm|Kuning",
+    "60mm|Merah",
+    "60mm|Hijau",
+    "72mm|Kuning",
+    "72mm|Hijau"
+   ]
   },
   "07-22": {
    "n": "Hole Punch 1 Lubang",
@@ -4533,7 +4553,9 @@
    "o": [
     "24mm",
     "36mm",
-    "48mm"
+    "48mm",
+    "60mm",
+    "72mm"
    ],
    "cat": "tape",
    "at": 1796726080160
