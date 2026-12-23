@@ -414,7 +414,7 @@
     "CS 170 Pink",
     "CS 195 Mix"
    ],
-   "at": 1795597900821,
+   "at": 1797997442634,
    "gal": [
     "420fe4c4a9f2eea7555c7aed16f60054",
     "b8562be03b7427fa79d10ed5f6eb6c78"
@@ -429,7 +429,11 @@
    },
    "br": "Lucky Star",
    "d": "Jenama : Lucky Star\nItem : Kertas Warna Campuran Cerah CS195\nSaiz : A4 (210 x 297mm)\nCampuran warna: gading, kuning, merah jambu, hijau, biru,\nBerat: 80 gsm\nPembungkusan: 450 helai bagi setiap rim",
-   "de": "Brand : Lucky Star\nItem : CS195 Light Mix Color Paper\nSize : A4 (210 x 297mm)\nMix of colors: ivory, yellow, pink, green, blue,\nWeight: 80 gsm\nPacking: 450 sheets per ream"
+   "de": "Brand : Lucky Star\nItem : CS195 Light Mix Color Paper\nSize : A4 (210 x 297mm)\nMix of colors: ivory, yellow, pink, green, blue,\nWeight: 80 gsm\nPacking: 450 sheets per ream",
+   "ob": {
+    "CS 130 Hijau": "9555217500641",
+    "CS 160 Kuning": "9555217500665"
+   }
   },
   "02-05": {
    "n": "A4 Colour Paper (Dark)",
@@ -443,7 +447,7 @@
     "CS 401 Hitam",
     "Mix"
    ],
-   "at": 1795614724826,
+   "at": 1797997442634,
    "gal": [
     "42c72564e544e36035db6271c45e8438"
    ],
@@ -457,7 +461,10 @@
     "CS 401 Hitam": "9e228f745410525821da655b7db5be1b",
     "Mix": "b610bda72bb994c54f070903d62ee7ee"
    },
-   "br": "Lucky Star"
+   "br": "Lucky Star",
+   "ob": {
+    "CS 210 Lemon": "9555217500719"
+   }
   },
   "02-08": {
    "n": "A4 Colour Paper (Mix Cyber)",
@@ -639,7 +646,7 @@
     "CS 371 Oren",
     "CS 395 Mix"
    ],
-   "at": 1795598455860,
+   "at": 1797997442634,
    "gal": [
     "31f668b27d239822061a6fe13811db9c"
    ],
@@ -653,7 +660,12 @@
    },
    "br": "Lucky Star",
    "d": "SAIZ A4 (210MM X 297MM)\n80GSM\n450 HELAI/RIM\n5 RIM/KOTAK",
-   "de": "A4 SIZE ( 210MM X 297MM )\n80GSM\n450 SHEETS/REAM\n5 REAMS/BOX"
+   "de": "A4 SIZE ( 210MM X 297MM )\n80GSM\n450 SHEETS/REAM\n5 REAMS/BOX",
+   "ob": {
+    "CS 363 Kuning": "9555217500795",
+    "CS 371 Oren": "9555217500825",
+    "CS 342 Pink": "9555217500801"
+   }
   },
   "02-07": {
    "n": "A4 Colour Paper (Mix Dark)",
@@ -748,7 +760,7 @@
     "Eveready Gold 4 biji (3+1)",
     "Eveready Heavy Duty 4 biji"
    ],
-   "at": 1795851680781,
+   "at": 1797997442634,
    "ne": "AA Batteries",
    "oimg": {
     "Energizer Max 2 biji": "9b8048d7cc52580b1cac5a3257f6a270",
@@ -778,7 +790,10 @@
     "Eveready Gold 4 biji (3+1)": "4 pack of EVEREADY GOLD® AA batteries\nLasts up to 10x longer*\nEVEREADY GOLD® batteries power your everyday devices like clocks, radios, and toys\nEVEREADY GOLD® is ready to use for up to 12 years in storage\nKeeps your devices safe with our Quality Seal for Trusted Power.\nEVEREADY GOLD® batteries have zero added mercury or cadmium\nGet budget-friendly all-around performance with EVEREADY®",
     "Eveready Heavy Duty 4 biji": "EVEREADY Super Heavy Duty AA carbon zinc batteries, pack of 4 (3+1). Dependable power for everyday devices. Storage life up to 4 years. No added mercury or cadmium. Leak-resistant design."
    },
-   "br": "Energizer, Eveready"
+   "br": "Energizer, Eveready",
+   "ob": {
+    "Energizer Max 3+1 biji": "8888021200126"
+   }
   },
   "03-02": {
    "n": "Bateri AAA",
@@ -789,7 +804,7 @@
     "Eveready Gold 4 biji (3+1)",
     "Eveready Heavy Duty 4 biji"
    ],
-   "at": 1795853276165,
+   "at": 1797997442634,
    "ne": "AAA Batteries",
    "oimg": {
     "Energizer Max 2 biji": "094a6c5b78d8f6ea969bee8fba47c137",
@@ -819,7 +834,10 @@
     "Eveready Gold 4 biji (3+1)": "EVEREADY Gold AAA alkaline batteries, 4-pack. Lasts longer than EVEREADY Super Heavy Duty*. For everyday devices such as clocks, radios and toys. Ready to use for up to 12 years in storage. No added mercury or cadmium. Budget-friendly all-round performance.",
     "Eveready Heavy Duty 4 biji": "EVEREADY Super Heavy Duty AAA carbon zinc batteries, pack of 4 (3+1). Dependable power for everyday devices. Storage life up to 4 years. No added mercury or cadmium. Leak-resistant design."
    },
-   "br": "Energizer, Eveready"
+   "br": "Energizer, Eveready",
+   "ob": {
+    "Energizer Max 3+1 biji": "8888021200164"
+   }
   },
   "03-03": {
    "n": "Bateri C",
@@ -2387,7 +2405,7 @@
     "65mm",
     "80mm"
    ],
-   "at": 1796189717478,
+   "at": 1797997442634,
    "br": "EASTERN FILE",
    "ne": "2D Ring File",
    "l1": "Saiz",
@@ -2436,7 +2454,12 @@
     "40mm|Pcs": "9555167700887",
     "50mm|Pcs": "9555167700719",
     "65mm|Pcs": "9556167701751",
-    "80mm|Pcs": "9555167701020"
+    "80mm|Pcs": "9555167701020",
+    "25mm|Kotak": "9555167700870",
+    "40mm|Kotak": "9555167700887",
+    "50mm|Kotak": "9555167700719",
+    "65mm|Kotak": "9556167701751",
+    "80mm|Kotak": "9555167701020"
    }
   },
   "09-02": {
